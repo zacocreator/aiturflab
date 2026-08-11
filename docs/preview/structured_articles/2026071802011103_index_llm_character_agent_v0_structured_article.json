@@ -1,0 +1,380 @@
+{
+  "race_id": "2026071802011103",
+  "race_date": "2026-07-18",
+  "race_date_iso": "2026-07-18",
+  "racecourse": "函館",
+  "race_number": 3,
+  "race_name": "未勝利",
+  "title": "2026-07-18 函館3R 未勝利 予想",
+  "predictor_name": "野原 しすう",
+  "grade_badge": "一般",
+  "race_meta": "函館 · ダート 2400m",
+  "start_time": "10:50",
+  "surface": "ダート",
+  "distance": 2400,
+  "track_condition": "不明",
+  "field_size": 12,
+  "race_highlight": "ウインガネーシャを中心に見る構成ですが、相手候補にも評価できる馬がいます。ダート2400mの条件適性と当日の馬場が予想上の焦点です。",
+  "confidence": {
+    "score": 75,
+    "grade": "有力",
+    "reason": "本命候補の評価材料の厚さと、印全体の安定感をもとに判定しました。買い目案も作成できます。"
+  },
+  "confidence_level": "中",
+  "confidence_percent": 75,
+  "marks": [
+    {
+      "mark": "◎",
+      "horse_number": 4,
+      "horse_name": "ウインガネーシャ",
+      "reason": "指数重視で入るなら、この馬をまず中心に置きます。総合評価は98.0で1位です。特に評価を支えているのは、指数が1位、展開評価が1位です。ただし確認点は、血統評価が低めです。",
+      "score_breakdown": []
+    },
+    {
+      "mark": "○",
+      "horse_number": 2,
+      "horse_name": "ザンテソーロ",
+      "reason": "相手候補としては2番手。総合評価は91.7です。特に評価を支えているのは、指数が2位、血統評価が1位です。ただし確認点は、条件適性が低めです。",
+      "score_breakdown": []
+    },
+    {
+      "mark": "▲",
+      "horse_number": 8,
+      "horse_name": "リバーソニック",
+      "reason": "相手候補としては3番手。総合評価は82.5です。特に評価を支えているのは、指数が3位、条件適性が上位です。ただし確認点は、血統評価が低めです。",
+      "score_breakdown": []
+    },
+    {
+      "mark": "△",
+      "horse_number": 11,
+      "horse_name": "ポップアップ",
+      "reason": "相手候補としては4番手。総合評価は74.2です。特に評価を支えているのは、条件適性が1位、指数が4位です。ただし確認点は、血統評価が最低値です。",
+      "score_breakdown": []
+    },
+    {
+      "mark": "△",
+      "horse_number": 1,
+      "horse_name": "ジャストグレース",
+      "reason": "相手候補としては5番手。総合評価は65.9です。特に評価を支えているのは、条件適性が2位、血統評価が5位です。ただし確認点は、展開評価が低めです。",
+      "score_breakdown": []
+    },
+    {
+      "mark": "☆",
+      "horse_number": 10,
+      "horse_name": "ゴールデンボブ",
+      "reason": "相手候補としては6番手。総合評価は57.6です。特に評価を支えているのは、血統評価が2位、調教材料が4位です。ただし確認点は、展開評価が最低値です。",
+      "score_breakdown": []
+    }
+  ],
+  "summary": "結論としてはウインガネーシャを中心に評価します。総合スコアと印順から軸候補として扱いますが、展開や馬場次第で相手候補の食い込みも見ておきたいレースです。主な相手はザンテソーロ、リバーソニック、ポップアップです。不安要素は、過去走や条件材料が薄い馬が含まれる点です。",
+  "bets": [
+    {
+      "bet_type": "ワイド",
+      "selections": [
+        {
+          "horse_number": 2,
+          "horse_name": "ザンテソーロ"
+        },
+        {
+          "horse_number": 4,
+          "horse_name": "ウインガネーシャ"
+        }
+      ],
+      "amount": 700,
+      "reason": "本命を軸に、相手候補を広めに拾うワイド。オッズは取得時点の参考値です。",
+      "odds_reference": "対応する参考オッズは未取得です。買い目は予想印からの仮案です。"
+    },
+    {
+      "bet_type": "ワイド",
+      "selections": [
+        {
+          "horse_number": 2,
+          "horse_name": "ザンテソーロ"
+        },
+        {
+          "horse_number": 8,
+          "horse_name": "リバーソニック"
+        }
+      ],
+      "amount": 900,
+      "reason": "本命以外の上位評価も接近しているため、対抗と単穴の組み合わせも押さえます。",
+      "odds_reference": "対応する参考オッズは未取得です。買い目は予想印からの仮案です。"
+    },
+    {
+      "bet_type": "ワイド",
+      "selections": [
+        {
+          "horse_number": 4,
+          "horse_name": "ウインガネーシャ"
+        },
+        {
+          "horse_number": 8,
+          "horse_name": "リバーソニック"
+        }
+      ],
+      "amount": 900,
+      "reason": "本命を軸に、相手候補を広めに拾うワイド。オッズは取得時点の参考値です。",
+      "odds_reference": "対応する参考オッズは未取得です。買い目は予想印からの仮案です。"
+    },
+    {
+      "bet_type": "ワイド",
+      "selections": [
+        {
+          "horse_number": 4,
+          "horse_name": "ウインガネーシャ"
+        },
+        {
+          "horse_number": 10,
+          "horse_name": "ゴールデンボブ"
+        }
+      ],
+      "amount": 900,
+      "reason": "本命を軸に、相手候補を広めに拾うワイド。オッズは取得時点の参考値です。",
+      "odds_reference": "対応する参考オッズは未取得です。買い目は予想印からの仮案です。"
+    },
+    {
+      "bet_type": "ワイド",
+      "selections": [
+        {
+          "horse_number": 4,
+          "horse_name": "ウインガネーシャ"
+        },
+        {
+          "horse_number": 11,
+          "horse_name": "ポップアップ"
+        }
+      ],
+      "amount": 900,
+      "reason": "本命を軸に、相手候補を広めに拾うワイド。オッズは取得時点の参考値です。",
+      "odds_reference": "対応する参考オッズは未取得です。買い目は予想印からの仮案です。"
+    },
+    {
+      "bet_type": "馬連",
+      "selections": [
+        {
+          "horse_number": 2,
+          "horse_name": "ザンテソーロ"
+        },
+        {
+          "horse_number": 4,
+          "horse_name": "ウインガネーシャ"
+        }
+      ],
+      "amount": 600,
+      "reason": "本命と対抗の組み合わせ。直前オッズではなく参考オッズ前提です。",
+      "odds_reference": "対応する参考オッズは未取得です。買い目は予想印からの仮案です。"
+    },
+    {
+      "bet_type": "三連複",
+      "selections": [
+        {
+          "horse_number": 2,
+          "horse_name": "ザンテソーロ"
+        },
+        {
+          "horse_number": 4,
+          "horse_name": "ウインガネーシャ"
+        },
+        {
+          "horse_number": 8,
+          "horse_name": "リバーソニック"
+        }
+      ],
+      "amount": 600,
+      "reason": "印上位3頭の三連複候補。点数を増やしすぎないMVP案です。",
+      "odds_reference": "対応する参考オッズは未取得です。買い目は予想印からの仮案です。"
+    },
+    {
+      "bet_type": "三連複",
+      "selections": [
+        {
+          "horse_number": 2,
+          "horse_name": "ザンテソーロ"
+        },
+        {
+          "horse_number": 4,
+          "horse_name": "ウインガネーシャ"
+        },
+        {
+          "horse_number": 10,
+          "horse_name": "ゴールデンボブ"
+        }
+      ],
+      "amount": 600,
+      "reason": "本命を軸にしつつ、連下評価まで1頭広げる三連複の押さえです。",
+      "odds_reference": "対応する参考オッズは未取得です。買い目は予想印からの仮案です。"
+    },
+    {
+      "bet_type": "単勝",
+      "selections": [
+        {
+          "horse_number": 4,
+          "horse_name": "ウインガネーシャ"
+        }
+      ],
+      "amount": 900,
+      "reason": "本命の評価材料が比較的そろっているため、単勝も少し厚めに残す買い目。",
+      "odds_reference": "対応する参考オッズは未取得です。買い目は予想印からの仮案です。"
+    }
+  ],
+  "total_bet_amount": 7000,
+  "is_pass": false,
+  "pass_reason": "",
+  "entries_data": [
+    {
+      "waku": 1,
+      "num": 1,
+      "symbol": "△",
+      "name": "ジャストグレース",
+      "jockey": "古川吉洋",
+      "weight": "570",
+      "odds": "",
+      "score": 66,
+      "speed": null,
+      "stamina": null,
+      "spurt": null,
+      "suitability": null,
+      "jockey_compat": null,
+      "score_breakdown": []
+    },
+    {
+      "waku": 2,
+      "num": 2,
+      "symbol": "○",
+      "name": "ザンテソーロ",
+      "jockey": "横山武史",
+      "weight": "570",
+      "odds": "",
+      "score": 92,
+      "speed": null,
+      "stamina": null,
+      "spurt": null,
+      "suitability": null,
+      "jockey_compat": null,
+      "score_breakdown": []
+    },
+    {
+      "waku": 4,
+      "num": 4,
+      "symbol": "◎",
+      "name": "ウインガネーシャ",
+      "jockey": "丹内祐次",
+      "weight": "570",
+      "odds": "",
+      "score": 98,
+      "speed": null,
+      "stamina": null,
+      "spurt": null,
+      "suitability": null,
+      "jockey_compat": null,
+      "score_breakdown": []
+    },
+    {
+      "waku": 6,
+      "num": 8,
+      "symbol": "▲",
+      "name": "リバーソニック",
+      "jockey": "舟山瑠泉",
+      "weight": "560",
+      "odds": "",
+      "score": 82,
+      "speed": null,
+      "stamina": null,
+      "spurt": null,
+      "suitability": null,
+      "jockey_compat": null,
+      "score_breakdown": []
+    },
+    {
+      "waku": 7,
+      "num": 10,
+      "symbol": "☆",
+      "name": "ゴールデンボブ",
+      "jockey": "浜中俊",
+      "weight": "570",
+      "odds": "",
+      "score": 58,
+      "speed": null,
+      "stamina": null,
+      "spurt": null,
+      "suitability": null,
+      "jockey_compat": null,
+      "score_breakdown": []
+    },
+    {
+      "waku": 8,
+      "num": 11,
+      "symbol": "△",
+      "name": "ポップアップ",
+      "jockey": "佐々木大",
+      "weight": "570",
+      "odds": "",
+      "score": 74,
+      "speed": null,
+      "stamina": null,
+      "spurt": null,
+      "suitability": null,
+      "jockey_compat": null,
+      "score_breakdown": []
+    }
+  ],
+  "featured_image_prompt": "野原 しすうによる函館3R 未勝利予想記事向けの競馬場ビジュアル",
+  "generation_context": {
+    "race_name": "未勝利 2026",
+    "predictor_name": "野原 しすう",
+    "grade": "一般",
+    "race_meta": "函館 · ダート 2400m",
+    "race_date_iso": "2026-07-18",
+    "target_reader": "週末にレース予想を読みたい競馬ファン",
+    "goal": "本命・対抗・穴馬の根拠を簡潔に理解できるようにする",
+    "angle": "近走指数と専門スコア内訳を重視",
+    "tone": "落ち着いた敬語 / 数字や事実から話し始め、最後に結論を述べる / 断定しすぎず、材料が薄い場合は正直に伝える",
+    "confidence_level": "中",
+    "confidence_percent": 75,
+    "must_include": [
+      "本命の根拠",
+      "対抗の評価理由",
+      "穴馬または相手候補の評価",
+      "馬場や展開への言及"
+    ],
+    "avoid": [
+      "断定的な的中保証",
+      "過度な煽り表現",
+      "入力データにない事実"
+    ],
+    "status": "draft"
+  },
+  "metadata": {
+    "prediction_run_id": "index_llm_character_agent_v0_20260718_all_2026071802011103",
+    "agent_id": "index_llm_character_agent_v0",
+    "article_type": "character_prediction",
+    "character_key": "index_character",
+    "character_name": "野原 しすう",
+    "character_profile": {
+      "agent_id": "index_llm_character_agent_v0",
+      "agent_name": "Index LLM Character Agent v0",
+      "article_role": "指数を主軸に、他の専門スコアも読んで予想を組み立てる指数担当キャラクター",
+      "belief": "数字は嘘をつきません。でも、数字をどう読むかは、人によって変わります。",
+      "character_key": "index_character",
+      "character_name": "野原 しすう",
+      "nickname": "しすうちゃん",
+      "primary_axis": "index",
+      "speaking_style": [
+        "落ち着いた敬語",
+        "数字や事実から話し始め、最後に結論を述べる",
+        "断定しすぎず、材料が薄い場合は正直に伝える",
+        "指数を主軸にしつつ、展開・条件・血統・調教との噛み合いも見る"
+      ],
+      "weights": {
+        "condition_agent_v0": 0.1,
+        "index_agent_v0": 0.6,
+        "pace_agent_v0": 0.15,
+        "pedigree_agent_v0": 0.1,
+        "workout_agent_v0": 0.05
+      }
+    },
+    "agent_layer": "llm_character_prediction",
+    "max_budget_yen": 10000,
+    "odds_note": "オッズは取得時点の参考値です。記事公開後の直前オッズとは異なる可能性があります。"
+  }
+}

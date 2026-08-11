@@ -1,0 +1,129 @@
+﻿{
+  "agent_id": "index_character_agent_v0",
+  "source_prediction_run_id": "racecard_prediction_flow_test_2026071102010911_20260714",
+  "prediction_run_id": null,
+  "saved": false,
+  "race_count": 1,
+  "runner_count": 13,
+  "mark_counts": {
+    "(none)": 7,
+    "△": 4,
+    "○": 1,
+    "◎": 1
+  },
+  "score_min": 12.186,
+  "score_max": 85.774,
+  "score_avg": 50.265,
+  "confidence_avg": 0.736,
+  "sample_races": [
+    {
+      "race_id": "2026071102010911",
+      "runners": [
+        {
+          "horse_no": 7,
+          "horse_name": "インパクトシー",
+          "mark": "◎",
+          "rank": 1,
+          "score": 85.774,
+          "confidence": 0.91,
+          "positive_reasons": [
+            "index_rank=1",
+            "multi_agent_agreement=0.40",
+            "high_character_confidence=0.91"
+          ],
+          "negative_reasons": []
+        },
+        {
+          "horse_no": 8,
+          "horse_name": "インヴォーグ",
+          "mark": "○",
+          "rank": 2,
+          "score": 68.891,
+          "confidence": 0.822,
+          "positive_reasons": [
+            "index_top3=3",
+            "multi_agent_agreement=0.60",
+            "high_character_confidence=0.82"
+          ],
+          "negative_reasons": []
+        },
+        {
+          "horse_no": 6,
+          "horse_name": "ショウナンサムデイ",
+          "mark": "△",
+          "rank": 3,
+          "score": 62.901,
+          "confidence": 0.72,
+          "positive_reasons": [
+            "high_character_confidence=0.72"
+          ],
+          "negative_reasons": []
+        },
+        {
+          "horse_no": 3,
+          "horse_name": "ダンツファイター",
+          "mark": "△",
+          "rank": 4,
+          "score": 62.064,
+          "confidence": 0.78,
+          "positive_reasons": [
+            "multi_agent_agreement=0.40",
+            "high_character_confidence=0.78"
+          ],
+          "negative_reasons": []
+        },
+        {
+          "horse_no": 13,
+          "horse_name": "ピンクジン",
+          "mark": "△",
+          "rank": 5,
+          "score": 59.393,
+          "confidence": 0.78,
+          "positive_reasons": [
+            "multi_agent_agreement=0.40",
+            "high_character_confidence=0.78"
+          ],
+          "negative_reasons": []
+        },
+        {
+          "horse_no": 10,
+          "horse_name": "ウイントレメンデス",
+          "mark": "△",
+          "rank": 6,
+          "score": 55.557,
+          "confidence": 0.78,
+          "positive_reasons": [
+            "multi_agent_agreement=0.40",
+            "high_character_confidence=0.78"
+          ],
+          "negative_reasons": []
+        },
+        {
+          "horse_no": 1,
+          "horse_name": "カテリーナ",
+          "mark": null,
+          "rank": 7,
+          "score": 52.491,
+          "confidence": 0.584,
+          "positive_reasons": [
+            "index_top3=2",
+            "multi_agent_agreement=0.40"
+          ],
+          "negative_reasons": []
+        },
+        {
+          "horse_no": 11,
+          "horse_name": "ソリダリティ",
+          "mark": null,
+          "rank": 8,
+          "score": 52.245,
+          "confidence": 0.736,
+          "positive_reasons": [
+            "high_character_confidence=0.74"
+          ],
+          "negative_reasons": []
+        }
+      ]
+    }
+  ]
+}

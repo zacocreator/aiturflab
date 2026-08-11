@@ -1,0 +1,804 @@
+﻿{
+  "quick_validation_run": {
+    "quick_validation_run_id": "quick_validation_racecard_flow_test_2026071102010911_20260714",
+    "prediction_run_id": "racecard_prediction_flow_test_2026071102010911_20260714",
+    "quick_result_snapshot_id": "quick_result_2026071102010911_0B12_20260713151404",
+    "race_id": "2026071102010911",
+    "validation_version": "quick_validation_v0.1.0",
+    "status": "succeeded",
+    "started_at": "2026-07-13T15:39:21.770961+00:00",
+    "finished_at": "2026-07-13T15:39:21.770961+00:00",
+    "error_message": null,
+    "created_at": "2026-07-13T15:39:21.770961+00:00",
+    "updated_at": "2026-07-13T15:39:21.770961+00:00"
+  },
+  "quick_validation_result": {
+    "quick_validation_run_id": "quick_validation_racecard_flow_test_2026071102010911_20260714",
+    "race_id": "2026071102010911",
+    "prediction_run_id": "racecard_prediction_flow_test_2026071102010911_20260714",
+    "quick_result_snapshot_id": "quick_result_2026071102010911_0B12_20260713151404",
+    "top_pick_horse_id": "2022101230",
+    "top_pick_finish_position": 7,
+    "top_pick_win": 0,
+    "top_pick_place": 0,
+    "marked_horses_in_top3": 2,
+    "winner_mark": "△",
+    "marks_hit_summary_json": "{\"marked_count\": 5, \"marked_horses_in_top3\": 2, \"marked_place_roi\": 0.76, \"marked_win_roi\": 0.9, \"matched_prediction_count\": 13, \"quick_result_runner_count\": 13, \"top_pick_place\": 0, \"top_pick_win\": 0, \"winner_mark\": \"△\", \"winner_mark_name\": \"delta\", \"winner_mark_unicode_escape\": \"\\\\u25b3\"}",
+    "quick_review_summary": "速報判定: 本命は届かず。印内から2頭が3着以内。",
+    "validation_version": "quick_validation_v0.1.0",
+    "created_at": "2026-07-13T15:39:21.770961+00:00",
+    "marks_hit_summary": {
+      "marked_count": 5,
+      "marked_horses_in_top3": 2,
+      "marked_place_roi": 0.76,
+      "marked_win_roi": 0.9,
+      "matched_prediction_count": 13,
+      "quick_result_runner_count": 13,
+      "top_pick_place": 0,
+      "top_pick_win": 0,
+      "winner_mark": "△",
+      "winner_mark_name": "delta",
+      "winner_mark_unicode_escape": "\\u25b3"
+    },
+    "winner_mark_name": "delta",
+    "winner_mark_unicode_escape": "\\u25b3"
+  },
+  "predictions": [
+    {
+      "horse_id": "2021101485",
+      "horse_no": 1,
+      "mark": null,
+      "predicted_rank": null,
+      "confidence": 0.0,
+      "evaluation_summary": "agent=workout_agent_v0, rank=unknown, score=unknown, confidence=0.000",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2020103354",
+      "horse_no": 2,
+      "mark": null,
+      "predicted_rank": null,
+      "confidence": 0.0,
+      "evaluation_summary": "agent=workout_agent_v0, rank=unknown, score=unknown, confidence=0.000",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2022104145",
+      "horse_no": 8,
+      "mark": null,
+      "predicted_rank": null,
+      "confidence": 0.0,
+      "evaluation_summary": "agent=workout_agent_v0, rank=unknown, score=unknown, confidence=0.000",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2022105777",
+      "horse_no": 9,
+      "mark": null,
+      "predicted_rank": null,
+      "confidence": 0.0,
+      "evaluation_summary": "agent=workout_agent_v0, rank=unknown, score=unknown, confidence=0.000",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2019105462",
+      "horse_no": 11,
+      "mark": null,
+      "predicted_rank": null,
+      "confidence": 0.0,
+      "evaluation_summary": "agent=workout_agent_v0, rank=unknown, score=unknown, confidence=0.000",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2021105412",
+      "horse_no": 12,
+      "mark": null,
+      "predicted_rank": null,
+      "confidence": 0.0,
+      "evaluation_summary": "agent=workout_agent_v0, rank=unknown, score=unknown, confidence=0.000",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2021101485",
+      "horse_no": 1,
+      "mark": "◎",
+      "predicted_rank": 1,
+      "confidence": 0.8,
+      "evaluation_summary": "agent=condition_agent_v0, rank=1, score=69.805, confidence=0.800",
+      "mark_name": "honmei",
+      "mark_unicode_escape": "\\u25ce"
+    },
+    {
+      "horse_id": "2022102982",
+      "horse_no": 3,
+      "mark": "◎",
+      "predicted_rank": 1,
+      "confidence": 0.9,
+      "evaluation_summary": "agent=pace_agent_v0, rank=1, score=66.553, confidence=0.900, expected_pace=fast",
+      "mark_name": "honmei",
+      "mark_unicode_escape": "\\u25ce"
+    },
+    {
+      "horse_id": "2022101230",
+      "horse_no": 7,
+      "mark": "◎",
+      "predicted_rank": 1,
+      "confidence": 1.0,
+      "evaluation_summary": "agent=index_agent_v0, rank=1, score=78.928, confidence=1.000, value=0.000",
+      "mark_name": "honmei",
+      "mark_unicode_escape": "\\u25ce"
+    },
+    {
+      "horse_id": "2021106193",
+      "horse_no": 10,
+      "mark": "◎",
+      "predicted_rank": 1,
+      "confidence": 0.7,
+      "evaluation_summary": "agent=workout_agent_v0, rank=1, score=72.613, confidence=0.700, workout_course=WOOD",
+      "mark_name": "honmei",
+      "mark_unicode_escape": "\\u25ce"
+    },
+    {
+      "horse_id": "2019105462",
+      "horse_no": 11,
+      "mark": "◎",
+      "predicted_rank": 1,
+      "confidence": 0.9,
+      "evaluation_summary": "agent=pedigree_agent_v0, rank=1, score=50.718, confidence=0.900",
+      "mark_name": "honmei",
+      "mark_unicode_escape": "\\u25ce"
+    },
+    {
+      "horse_id": "2021101485",
+      "horse_no": 1,
+      "mark": "△",
+      "predicted_rank": 2,
+      "confidence": 0.56,
+      "evaluation_summary": "agent=index_agent_v0, rank=2, score=71.374, confidence=0.560, value=0.000",
+      "mark_name": "delta",
+      "mark_unicode_escape": "\\u25b3"
+    },
+    {
+      "horse_id": "2022102982",
+      "horse_no": 3,
+      "mark": "○",
+      "predicted_rank": 2,
+      "confidence": 0.7,
+      "evaluation_summary": "agent=workout_agent_v0, rank=2, score=71.013, confidence=0.700, workout_course=WOOD",
+      "mark_name": "taikou",
+      "mark_unicode_escape": "\\u25cb"
+    },
+    {
+      "horse_id": "2022101230",
+      "horse_no": 7,
+      "mark": "○",
+      "predicted_rank": 2,
+      "confidence": 0.6,
+      "evaluation_summary": "agent=condition_agent_v0, rank=2, score=67.017, confidence=0.600",
+      "mark_name": "taikou",
+      "mark_unicode_escape": "\\u25cb"
+    },
+    {
+      "horse_id": "2022104145",
+      "horse_no": 8,
+      "mark": "○",
+      "predicted_rank": 2,
+      "confidence": 0.9,
+      "evaluation_summary": "agent=pace_agent_v0, rank=2, score=64.715, confidence=0.900, expected_pace=fast",
+      "mark_name": "taikou",
+      "mark_unicode_escape": "\\u25cb"
+    },
+    {
+      "horse_id": "2021105412",
+      "horse_no": 12,
+      "mark": "○",
+      "predicted_rank": 2,
+      "confidence": 0.9,
+      "evaluation_summary": "agent=pedigree_agent_v0, rank=2, score=50.176, confidence=0.900",
+      "mark_name": "taikou",
+      "mark_unicode_escape": "\\u25cb"
+    },
+    {
+      "horse_id": "2022104145",
+      "horse_no": 8,
+      "mark": "△",
+      "predicted_rank": 3,
+      "confidence": 0.88,
+      "evaluation_summary": "agent=index_agent_v0, rank=3, score=70.672, confidence=0.880, value=0.000",
+      "mark_name": "delta",
+      "mark_unicode_escape": "\\u25b3"
+    },
+    {
+      "horse_id": "2022104145",
+      "horse_no": 8,
+      "mark": "▲",
+      "predicted_rank": 3,
+      "confidence": 0.9,
+      "evaluation_summary": "agent=pedigree_agent_v0, rank=3, score=49.686, confidence=0.900",
+      "mark_name": "value",
+      "mark_unicode_escape": "\\u25b2"
+    },
+    {
+      "horse_id": "2021106193",
+      "horse_no": 10,
+      "mark": "▲",
+      "predicted_rank": 3,
+      "confidence": 0.5,
+      "evaluation_summary": "agent=condition_agent_v0, rank=3, score=61.925, confidence=0.500",
+      "mark_name": "value",
+      "mark_unicode_escape": "\\u25b2"
+    },
+    {
+      "horse_id": "2020106966",
+      "horse_no": 13,
+      "mark": "▲",
+      "predicted_rank": 3,
+      "confidence": 0.9,
+      "evaluation_summary": "agent=pace_agent_v0, rank=3, score=61.726, confidence=0.900, expected_pace=fast",
+      "mark_name": "value",
+      "mark_unicode_escape": "\\u25b2"
+    },
+    {
+      "horse_id": "2020106966",
+      "horse_no": 13,
+      "mark": "▲",
+      "predicted_rank": 3,
+      "confidence": 0.7,
+      "evaluation_summary": "agent=workout_agent_v0, rank=3, score=70.373, confidence=0.700, workout_course=WOOD",
+      "mark_name": "value",
+      "mark_unicode_escape": "\\u25b2"
+    },
+    {
+      "horse_id": "2022103245",
+      "horse_no": 5,
+      "mark": "△",
+      "predicted_rank": 4,
+      "confidence": 0.6,
+      "evaluation_summary": "agent=condition_agent_v0, rank=4, score=60.160, confidence=0.600",
+      "mark_name": "delta",
+      "mark_unicode_escape": "\\u25b3"
+    },
+    {
+      "horse_id": "2022105801",
+      "horse_no": 6,
+      "mark": "△",
+      "predicted_rank": 4,
+      "confidence": 0.8,
+      "evaluation_summary": "agent=index_agent_v0, rank=4, score=70.545, confidence=0.800, value=0.000",
+      "mark_name": "delta",
+      "mark_unicode_escape": "\\u25b3"
+    },
+    {
+      "horse_id": "2022105801",
+      "horse_no": 6,
+      "mark": "△",
+      "predicted_rank": 4,
+      "confidence": 0.9,
+      "evaluation_summary": "agent=pace_agent_v0, rank=4, score=58.410, confidence=0.900, expected_pace=fast",
+      "mark_name": "delta",
+      "mark_unicode_escape": "\\u25b3"
+    },
+    {
+      "horse_id": "2022101230",
+      "horse_no": 7,
+      "mark": "△",
+      "predicted_rank": 4,
+      "confidence": 0.7,
+      "evaluation_summary": "agent=workout_agent_v0, rank=4, score=70.053, confidence=0.700, workout_course=WOOD",
+      "mark_name": "delta",
+      "mark_unicode_escape": "\\u25b3"
+    },
+    {
+      "horse_id": "2020106966",
+      "horse_no": 13,
+      "mark": "△",
+      "predicted_rank": 4,
+      "confidence": 0.9,
+      "evaluation_summary": "agent=pedigree_agent_v0, rank=4, score=48.037, confidence=0.900",
+      "mark_name": "delta",
+      "mark_unicode_escape": "\\u25b3"
+    },
+    {
+      "horse_id": "2022102982",
+      "horse_no": 3,
+      "mark": "△",
+      "predicted_rank": 5,
+      "confidence": 0.8,
+      "evaluation_summary": "agent=index_agent_v0, rank=5, score=68.425, confidence=0.800, value=0.000",
+      "mark_name": "delta",
+      "mark_unicode_escape": "\\u25b3"
+    },
+    {
+      "horse_id": "2022103245",
+      "horse_no": 5,
+      "mark": "△",
+      "predicted_rank": 5,
+      "confidence": 0.9,
+      "evaluation_summary": "agent=pedigree_agent_v0, rank=5, score=47.687, confidence=0.900",
+      "mark_name": "delta",
+      "mark_unicode_escape": "\\u25b3"
+    },
+    {
+      "horse_id": "2022105801",
+      "horse_no": 6,
+      "mark": "△",
+      "predicted_rank": 5,
+      "confidence": 0.5,
+      "evaluation_summary": "agent=condition_agent_v0, rank=5, score=59.236, confidence=0.500",
+      "mark_name": "delta",
+      "mark_unicode_escape": "\\u25b3"
+    },
+    {
+      "horse_id": "2022105801",
+      "horse_no": 6,
+      "mark": "△",
+      "predicted_rank": 5,
+      "confidence": 0.7,
+      "evaluation_summary": "agent=workout_agent_v0, rank=5, score=66.213, confidence=0.700, workout_course=HANRO",
+      "mark_name": "delta",
+      "mark_unicode_escape": "\\u25b3"
+    },
+    {
+      "horse_id": "2021106193",
+      "horse_no": 10,
+      "mark": "△",
+      "predicted_rank": 5,
+      "confidence": 0.9,
+      "evaluation_summary": "agent=pace_agent_v0, rank=5, score=55.568, confidence=0.900, expected_pace=fast",
+      "mark_name": "delta",
+      "mark_unicode_escape": "\\u25b3"
+    },
+    {
+      "horse_id": "2020103354",
+      "horse_no": 2,
+      "mark": null,
+      "predicted_rank": 6,
+      "confidence": 0.9,
+      "evaluation_summary": "agent=pedigree_agent_v0, rank=6, score=47.613, confidence=0.900",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2021102256",
+      "horse_no": 4,
+      "mark": null,
+      "predicted_rank": 6,
+      "confidence": 0.7,
+      "evaluation_summary": "agent=workout_agent_v0, rank=6, score=65.893, confidence=0.700, workout_course=HANRO",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2022101230",
+      "horse_no": 7,
+      "mark": null,
+      "predicted_rank": 6,
+      "confidence": 0.9,
+      "evaluation_summary": "agent=pace_agent_v0, rank=6, score=54.733, confidence=0.900, expected_pace=fast",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2019105462",
+      "horse_no": 11,
+      "mark": null,
+      "predicted_rank": 6,
+      "confidence": 0.6,
+      "evaluation_summary": "agent=condition_agent_v0, rank=6, score=56.105, confidence=0.600",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2020106966",
+      "horse_no": 13,
+      "mark": null,
+      "predicted_rank": 6,
+      "confidence": 0.8,
+      "evaluation_summary": "agent=index_agent_v0, rank=6, score=67.513, confidence=0.800, value=0.000",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2021102256",
+      "horse_no": 4,
+      "mark": null,
+      "predicted_rank": 7,
+      "confidence": 0.5,
+      "evaluation_summary": "agent=condition_agent_v0, rank=7, score=55.053, confidence=0.500",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2022103245",
+      "horse_no": 5,
+      "mark": null,
+      "predicted_rank": 7,
+      "confidence": 0.5,
+      "evaluation_summary": "agent=workout_agent_v0, rank=7, score=38.907, confidence=0.500, workout_course=HANRO",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2022105777",
+      "horse_no": 9,
+      "mark": null,
+      "predicted_rank": 7,
+      "confidence": 0.9,
+      "evaluation_summary": "agent=pace_agent_v0, rank=7, score=52.923, confidence=0.900, expected_pace=fast",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2021106193",
+      "horse_no": 10,
+      "mark": null,
+      "predicted_rank": 7,
+      "confidence": 0.9,
+      "evaluation_summary": "agent=pedigree_agent_v0, rank=7, score=47.105, confidence=0.900",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2019105462",
+      "horse_no": 11,
+      "mark": null,
+      "predicted_rank": 7,
+      "confidence": 0.84,
+      "evaluation_summary": "agent=index_agent_v0, rank=7, score=67.186, confidence=0.840, value=0.000",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2020103354",
+      "horse_no": 2,
+      "mark": null,
+      "predicted_rank": 8,
+      "confidence": 0.9,
+      "evaluation_summary": "agent=pace_agent_v0, rank=8, score=52.697, confidence=0.900, expected_pace=fast",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2021102256",
+      "horse_no": 4,
+      "mark": null,
+      "predicted_rank": 8,
+      "confidence": 0.9,
+      "evaluation_summary": "agent=pedigree_agent_v0, rank=8, score=46.834, confidence=0.900",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2022104145",
+      "horse_no": 8,
+      "mark": null,
+      "predicted_rank": 8,
+      "confidence": 0.5,
+      "evaluation_summary": "agent=condition_agent_v0, rank=8, score=54.837, confidence=0.500",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2021106193",
+      "horse_no": 10,
+      "mark": null,
+      "predicted_rank": 8,
+      "confidence": 0.8,
+      "evaluation_summary": "agent=index_agent_v0, rank=8, score=66.481, confidence=0.800, value=0.000",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2022102982",
+      "horse_no": 3,
+      "mark": null,
+      "predicted_rank": 9,
+      "confidence": 0.5,
+      "evaluation_summary": "agent=condition_agent_v0, rank=9, score=54.542, confidence=0.500",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2022102982",
+      "horse_no": 3,
+      "mark": null,
+      "predicted_rank": 9,
+      "confidence": 0.9,
+      "evaluation_summary": "agent=pedigree_agent_v0, rank=9, score=42.634, confidence=0.900",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2022105777",
+      "horse_no": 9,
+      "mark": null,
+      "predicted_rank": 9,
+      "confidence": 0.76,
+      "evaluation_summary": "agent=index_agent_v0, rank=9, score=65.910, confidence=0.760, value=0.000",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2019105462",
+      "horse_no": 11,
+      "mark": null,
+      "predicted_rank": 9,
+      "confidence": 0.9,
+      "evaluation_summary": "agent=pace_agent_v0, rank=9, score=50.694, confidence=0.900, expected_pace=fast",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2022103245",
+      "horse_no": 5,
+      "mark": null,
+      "predicted_rank": 10,
+      "confidence": 0.92,
+      "evaluation_summary": "agent=index_agent_v0, rank=10, score=65.483, confidence=0.920, value=0.000",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2022103245",
+      "horse_no": 5,
+      "mark": null,
+      "predicted_rank": 10,
+      "confidence": 0.8,
+      "evaluation_summary": "agent=pace_agent_v0, rank=10, score=48.177, confidence=0.800, expected_pace=fast",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2022105801",
+      "horse_no": 6,
+      "mark": null,
+      "predicted_rank": 10,
+      "confidence": 0.3,
+      "evaluation_summary": "agent=pedigree_agent_v0, rank=10, score=41.260, confidence=0.300",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2022105777",
+      "horse_no": 9,
+      "mark": null,
+      "predicted_rank": 10,
+      "confidence": 0.6,
+      "evaluation_summary": "agent=condition_agent_v0, rank=10, score=53.665, confidence=0.600",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2020103354",
+      "horse_no": 2,
+      "mark": null,
+      "predicted_rank": 11,
+      "confidence": 0.6,
+      "evaluation_summary": "agent=index_agent_v0, rank=11, score=59.620, confidence=0.600, value=0.000",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2021102256",
+      "horse_no": 4,
+      "mark": null,
+      "predicted_rank": 11,
+      "confidence": 0.9,
+      "evaluation_summary": "agent=pace_agent_v0, rank=11, score=47.411, confidence=0.900, expected_pace=fast",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2022105777",
+      "horse_no": 9,
+      "mark": null,
+      "predicted_rank": 11,
+      "confidence": 0.9,
+      "evaluation_summary": "agent=pedigree_agent_v0, rank=11, score=40.896, confidence=0.900",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2020106966",
+      "horse_no": 13,
+      "mark": null,
+      "predicted_rank": 11,
+      "confidence": 0.8,
+      "evaluation_summary": "agent=condition_agent_v0, rank=11, score=53.320, confidence=0.800",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2021101485",
+      "horse_no": 1,
+      "mark": null,
+      "predicted_rank": 12,
+      "confidence": 0.9,
+      "evaluation_summary": "agent=pace_agent_v0, rank=12, score=41.633, confidence=0.900, expected_pace=fast",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2020103354",
+      "horse_no": 2,
+      "mark": null,
+      "predicted_rank": 12,
+      "confidence": 0.5,
+      "evaluation_summary": "agent=condition_agent_v0, rank=12, score=53.241, confidence=0.500",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2021102256",
+      "horse_no": 4,
+      "mark": null,
+      "predicted_rank": 12,
+      "confidence": 0.96,
+      "evaluation_summary": "agent=index_agent_v0, rank=12, score=57.945, confidence=0.960, value=0.000",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2022101230",
+      "horse_no": 7,
+      "mark": null,
+      "predicted_rank": 12,
+      "confidence": 0.3,
+      "evaluation_summary": "agent=pedigree_agent_v0, rank=12, score=40.511, confidence=0.300",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2021101485",
+      "horse_no": 1,
+      "mark": null,
+      "predicted_rank": 13,
+      "confidence": 0.9,
+      "evaluation_summary": "agent=pedigree_agent_v0, rank=13, score=33.449, confidence=0.900",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2021105412",
+      "horse_no": 12,
+      "mark": null,
+      "predicted_rank": 13,
+      "confidence": 0.3,
+      "evaluation_summary": "agent=condition_agent_v0, rank=13, score=38.992, confidence=0.300",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2021105412",
+      "horse_no": 12,
+      "mark": null,
+      "predicted_rank": 13,
+      "confidence": 0.68,
+      "evaluation_summary": "agent=index_agent_v0, rank=13, score=56.473, confidence=0.680, value=0.000",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2021105412",
+      "horse_no": 12,
+      "mark": null,
+      "predicted_rank": 13,
+      "confidence": 0.9,
+      "evaluation_summary": "agent=pace_agent_v0, rank=13, score=41.337, confidence=0.900, expected_pace=fast",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    }
+  ],
+  "quick_result_runners": [
+    {
+      "horse_no": 1,
+      "horse_id": "2021101485",
+      "horse_name": "カテリーナ",
+      "finish_position": 1,
+      "popularity": 2,
+      "win_odds": 4.5
+    },
+    {
+      "horse_no": 3,
+      "horse_id": "2022102982",
+      "horse_name": "ダンツファイター",
+      "finish_position": 2,
+      "popularity": 3,
+      "win_odds": 4.8
+    },
+    {
+      "horse_no": 2,
+      "horse_id": "2020103354",
+      "horse_name": "アイスグリーン",
+      "finish_position": 3,
+      "popularity": 8,
+      "win_odds": 47.1
+    },
+    {
+      "horse_no": 6,
+      "horse_id": "2022105801",
+      "horse_name": "ショウナンサムデイ",
+      "finish_position": 4,
+      "popularity": 7,
+      "win_odds": 18.4
+    },
+    {
+      "horse_no": 13,
+      "horse_id": "2020106966",
+      "horse_name": "ピンクジン",
+      "finish_position": 5,
+      "popularity": 9,
+      "win_odds": 59.7
+    },
+    {
+      "horse_no": 8,
+      "horse_id": "2022104145",
+      "horse_name": "インヴォーグ",
+      "finish_position": 6,
+      "popularity": 4,
+      "win_odds": 5.1
+    },
+    {
+      "horse_no": 7,
+      "horse_id": "2022101230",
+      "horse_name": "インパクトシー",
+      "finish_position": 7,
+      "popularity": 1,
+      "win_odds": 3.5
+    },
+    {
+      "horse_no": 12,
+      "horse_id": "2021105412",
+      "horse_name": "ウィープディライト",
+      "finish_position": 8,
+      "popularity": 12,
+      "win_odds": 77.2
+    },
+    {
+      "horse_no": 10,
+      "horse_id": "2021106193",
+      "horse_name": "ウイントレメンデス",
+      "finish_position": 9,
+      "popularity": 6,
+      "win_odds": 11.9
+    },
+    {
+      "horse_no": 5,
+      "horse_id": "2022103245",
+      "horse_name": "ミッキージュエリー",
+      "finish_position": 10,
+      "popularity": 5,
+      "win_odds": 8.4
+    },
+    {
+      "horse_no": 4,
+      "horse_id": "2021102256",
+      "horse_name": "ノーブルスカイ",
+      "finish_position": 11,
+      "popularity": 13,
+      "win_odds": 77.8
+    },
+    {
+      "horse_no": 9,
+      "horse_id": "2022105777",
+      "horse_name": "ドゥカート",
+      "finish_position": 12,
+      "popularity": 10,
+      "win_odds": 61.4
+    },
+    {
+      "horse_no": 11,
+      "horse_id": "2019105462",
+      "horse_name": "ソリダリティ",
+      "finish_position": 13,
+      "popularity": 11,
+      "win_odds": 73.4
+    }
+  ]
+}

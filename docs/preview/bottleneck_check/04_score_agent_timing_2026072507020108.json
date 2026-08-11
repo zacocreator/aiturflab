@@ -1,0 +1,52 @@
+[
+  {
+    "step": "load_racecard_targets",
+    "elapsed_seconds": 0.002,
+    "runner_count": 8
+  },
+  {
+    "step": "index_agent_v0_full_preview",
+    "elapsed_seconds": 0.008,
+    "output_runner_count": 8,
+    "scored_runner_count": null,
+    "unknown_count": null,
+    "market_data_available": true,
+    "value_score_policy": "enabled_from_odds_snapshots"
+  },
+  {
+    "step": "condition_agent_v0",
+    "elapsed_seconds": 0.177,
+    "output_runner_count": 8,
+    "scored_runner_count": 8,
+    "unknown_count": 0,
+    "market_data_available": null,
+    "value_score_policy": null
+  },
+  {
+    "step": "pace_agent_v0",
+    "elapsed_seconds": 0.18,
+    "output_runner_count": 8,
+    "scored_runner_count": 8,
+    "unknown_count": 0,
+    "market_data_available": null,
+    "value_score_policy": null
+  },
+  {
+    "step": "pedigree_agent_v0",
+    "elapsed_seconds": 8.21,
+    "output_runner_count": 8,
+    "scored_runner_count": 8,
+    "unknown_count": 0,
+    "market_data_available": null,
+    "value_score_policy": null
+  },
+  {
+    "step": "workout_agent_v0",
+    "elapsed_seconds": 0.003,
+    "output_runner_count": 8,
+    "scored_runner_count": 5,
+    "unknown_count": 3,
+    "market_data_available": null,
+    "value_score_policy": null
+  }
+]

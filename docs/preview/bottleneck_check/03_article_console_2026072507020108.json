@@ -1,0 +1,16 @@
+﻿{
+  "generated": [
+    {
+      "race_id": "2026072507020108",
+      "json_path": "E:\\keiba-media-platform\\docs\\preview\\bottleneck_check\\2026072507020108_index_llm_character_agent_v0_structured_article.json",
+      "markdown_path": "E:\\keiba-media-platform\\docs\\preview\\bottleneck_check\\2026072507020108_index_llm_character_agent_v0_structured_article.md",
+      "total_bet_amount": 10000,
+      "confidence": {
+        "score": 86,
+        "grade": "��������������",
+        "reason": "�{�����̕]���ޗ��̌����ƁA��S�̂̈��芴���Ƃɔ��肵�܂����B�����ڈĂ�쐬�ł��܂��B"
+      },
+      "is_pass": false
+    }
+  ]
+}

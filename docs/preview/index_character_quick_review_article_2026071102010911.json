@@ -1,0 +1,284 @@
+{
+  "quick_validation": {
+    "quick_validation_run_id": "quick_validation_index_character_flow_test_2026071102010911_20260715",
+    "prediction_run_id": "index_character_flow_test_2026071102010911_20260715",
+    "agent_id": "index_character_agent_v0",
+    "quick_result_snapshot_id": "quick_result_2026071102010911_0B12_20260713151404",
+    "race_id": "2026071102010911",
+    "validation_version": "quick_validation_v0.1.0",
+    "status": "succeeded",
+    "created_at": "2026-07-15T04:29:51.545586+00:00"
+  },
+  "race": {
+    "race_id": "2026071102010911",
+    "date": "2026-07-11",
+    "course_name": "Hakodate",
+    "race_number": 11,
+    "race_name": "五稜郭ステークス",
+    "surface": "17",
+    "distance": 1800,
+    "track_condition": "2"
+  },
+  "result_summary": {
+    "top_pick_horse_id": "2022101230",
+    "top_pick_finish_position": 7,
+    "top_pick_win": 0,
+    "top_pick_place": 0,
+    "marked_horses_in_top3": 1,
+    "winner_mark": null,
+    "winner_mark_name": null,
+    "quick_review_summary": "速報判定: 本命は届かず。印内から1頭が3着以内。",
+    "details": {
+      "marked_count": 6,
+      "marked_horses_in_top3": 1,
+      "marked_place_roi": 0.3167,
+      "marked_win_roi": 0.0,
+      "matched_prediction_count": 13,
+      "quick_result_runner_count": 13,
+      "top_pick_place": 0,
+      "top_pick_win": 0,
+      "winner_mark": null,
+      "winner_mark_name": null,
+      "winner_mark_unicode_escape": ""
+    }
+  },
+  "marked_predictions": [
+    {
+      "mark": "◎",
+      "mark_name": "honmei",
+      "horse_id": "2022101230",
+      "horse_no": 7,
+      "horse_name": "インパクトシー",
+      "predicted_rank": 1,
+      "finish_position": 7,
+      "hit_win": 0,
+      "hit_place": 0,
+      "popularity": 1,
+      "win_odds": 3.5,
+      "confidence": 0.91,
+      "strength_score": 85.774,
+      "value_score": null,
+      "evaluation_summary": "character_score=85.774, rank=1, confidence=0.910, coverage=1.000, agreement=0.400",
+      "positive_reasons": [
+        "index_rank=1",
+        "multi_agent_agreement=0.40",
+        "high_character_confidence=0.91"
+      ],
+      "negative_reasons": [],
+      "result_status": "0"
+    },
+    {
+      "mark": "○",
+      "mark_name": "taikou",
+      "horse_id": "2022104145",
+      "horse_no": 8,
+      "horse_name": "インヴォーグ",
+      "predicted_rank": 2,
+      "finish_position": 6,
+      "hit_win": 0,
+      "hit_place": 0,
+      "popularity": 4,
+      "win_odds": 5.1,
+      "confidence": 0.822,
+      "strength_score": 68.891,
+      "value_score": null,
+      "evaluation_summary": "character_score=68.891, rank=2, confidence=0.822, coverage=0.800, agreement=0.600",
+      "positive_reasons": [
+        "index_top3=3",
+        "multi_agent_agreement=0.60",
+        "high_character_confidence=0.82"
+      ],
+      "negative_reasons": [],
+      "result_status": "0"
+    },
+    {
+      "mark": "△",
+      "mark_name": "delta",
+      "horse_id": "2022105801",
+      "horse_no": 6,
+      "horse_name": "ショウナンサムデイ",
+      "predicted_rank": 3,
+      "finish_position": 4,
+      "hit_win": 0,
+      "hit_place": 0,
+      "popularity": 7,
+      "win_odds": 18.4,
+      "confidence": 0.72,
+      "strength_score": 62.901,
+      "value_score": null,
+      "evaluation_summary": "character_score=62.901, rank=3, confidence=0.720, coverage=1.000, agreement=0.000",
+      "positive_reasons": [
+        "high_character_confidence=0.72"
+      ],
+      "negative_reasons": [],
+      "result_status": "0"
+    },
+    {
+      "mark": "△",
+      "mark_name": "delta",
+      "horse_id": "2022102982",
+      "horse_no": 3,
+      "horse_name": "ダンツファイター",
+      "predicted_rank": 4,
+      "finish_position": 2,
+      "hit_win": 0,
+      "hit_place": 1,
+      "popularity": 3,
+      "win_odds": 4.8,
+      "confidence": 0.78,
+      "strength_score": 62.064,
+      "value_score": null,
+      "evaluation_summary": "character_score=62.064, rank=4, confidence=0.780, coverage=1.000, agreement=0.400",
+      "positive_reasons": [
+        "multi_agent_agreement=0.40",
+        "high_character_confidence=0.78"
+      ],
+      "negative_reasons": [],
+      "result_status": "0"
+    },
+    {
+      "mark": "△",
+      "mark_name": "delta",
+      "horse_id": "2020106966",
+      "horse_no": 13,
+      "horse_name": "ピンクジン",
+      "predicted_rank": 5,
+      "finish_position": 5,
+      "hit_win": 0,
+      "hit_place": 0,
+      "popularity": 9,
+      "win_odds": 59.7,
+      "confidence": 0.78,
+      "strength_score": 59.393,
+      "value_score": null,
+      "evaluation_summary": "character_score=59.393, rank=5, confidence=0.780, coverage=1.000, agreement=0.400",
+      "positive_reasons": [
+        "multi_agent_agreement=0.40",
+        "high_character_confidence=0.78"
+      ],
+      "negative_reasons": [],
+      "result_status": "0"
+    },
+    {
+      "mark": "△",
+      "mark_name": "delta",
+      "horse_id": "2021106193",
+      "horse_no": 10,
+      "horse_name": "ウイントレメンデス",
+      "predicted_rank": 6,
+      "finish_position": 9,
+      "hit_win": 0,
+      "hit_place": 0,
+      "popularity": 6,
+      "win_odds": 11.9,
+      "confidence": 0.78,
+      "strength_score": 55.557,
+      "value_score": null,
+      "evaluation_summary": "character_score=55.557, rank=6, confidence=0.780, coverage=1.000, agreement=0.400",
+      "positive_reasons": [
+        "multi_agent_agreement=0.40",
+        "high_character_confidence=0.78"
+      ],
+      "negative_reasons": [],
+      "result_status": "0"
+    }
+  ],
+  "top_finishers": [
+    {
+      "horse_no": 1,
+      "horse_id": "2021101485",
+      "horse_name": "カテリーナ",
+      "finish_position": 1,
+      "popularity": 2,
+      "win_odds": 4.5,
+      "status": "0"
+    },
+    {
+      "horse_no": 3,
+      "horse_id": "2022102982",
+      "horse_name": "ダンツファイター",
+      "finish_position": 2,
+      "popularity": 3,
+      "win_odds": 4.8,
+      "status": "0"
+    },
+    {
+      "horse_no": 2,
+      "horse_id": "2020103354",
+      "horse_name": "アイスグリーン",
+      "finish_position": 3,
+      "popularity": 8,
+      "win_odds": 47.1,
+      "status": "0"
+    },
+    {
+      "horse_no": 6,
+      "horse_id": "2022105801",
+      "horse_name": "ショウナンサムデイ",
+      "finish_position": 4,
+      "popularity": 7,
+      "win_odds": 18.4,
+      "status": "0"
+    },
+    {
+      "horse_no": 13,
+      "horse_id": "2020106966",
+      "horse_name": "ピンクジン",
+      "finish_position": 5,
+      "popularity": 9,
+      "win_odds": 59.7,
+      "status": "0"
+    }
+  ],
+  "payouts": [
+    {
+      "bet_type": "EXACTA",
+      "selection_key": "01|03",
+      "payout": 2200
+    },
+    {
+      "bet_type": "PLACE",
+      "selection_key": "01",
+      "payout": 190
+    },
+    {
+      "bet_type": "PLACE",
+      "selection_key": "02",
+      "payout": 690
+    },
+    {
+      "bet_type": "PLACE",
+      "selection_key": "03",
+      "payout": 190
+    },
+    {
+      "bet_type": "QUINELLA",
+      "selection_key": "01|03",
+      "payout": 1110
+    },
+    {
+      "bet_type": "TRIFECTA",
+      "selection_key": "01|03|02",
+      "payout": 32140
+    },
+    {
+      "bet_type": "TRIO",
+      "selection_key": "01|02|03",
+      "payout": 8740
+    },
+    {
+      "bet_type": "WIN",
+      "selection_key": "01",
+      "payout": 450
+    }
+  ],
+  "article_context": {
+    "has_honmei": true,
+    "honmei_finish_position": 7,
+    "honmei_hit_win": false,
+    "honmei_hit_place": false,
+    "marked_horses_in_top3": 1,
+    "winner_mark_name": null,
+    "review_tone": "partial_hit"
+  }
+}

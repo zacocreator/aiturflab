@@ -1,0 +1,403 @@
+{
+  "race_id": "2026071803020706",
+  "race_date": "2026-07-18",
+  "race_date_iso": "2026-07-18",
+  "racecourse": "福島",
+  "race_number": 6,
+  "race_name": "未勝利",
+  "title": "2026-07-18 福島6R 未勝利 予想",
+  "predictor_name": "野原 しすう",
+  "grade_badge": "一般",
+  "race_meta": "福島 · ダート 1700m",
+  "start_time": "13:00",
+  "surface": "ダート",
+  "distance": 1700,
+  "track_condition": "不明",
+  "field_size": 15,
+  "race_highlight": "15頭立ての多頭数で、ダート1700mへの適性と位置取りが焦点になります。印上位だけでなく、相手候補の拾い方も重要なレースです。",
+  "confidence": {
+    "score": 73,
+    "grade": "有力",
+    "reason": "本命候補の評価材料の厚さと、印全体の安定感をもとに判定しました。買い目案も作成できます。"
+  },
+  "confidence_level": "中",
+  "confidence_percent": 73,
+  "marks": [
+    {
+      "mark": "◎",
+      "horse_number": 5,
+      "horse_name": "カシマライフウ",
+      "reason": "指数重視で入るなら、この馬をまず中心に置きます。総合評価は98.0で1位です。特に評価を支えているのは、指数が1位、条件適性が上位です。ただし確認点は、血統評価が低めです。",
+      "score_breakdown": []
+    },
+    {
+      "mark": "○",
+      "horse_number": 7,
+      "horse_name": "コパノミラノ",
+      "reason": "相手候補としては2番手。総合評価は91.3です。特に評価を支えているのは、指数が上位、血統評価が上位です。ただし確認点は、展開評価が中位です。",
+      "score_breakdown": []
+    },
+    {
+      "mark": "▲",
+      "horse_number": 1,
+      "horse_name": "テンオンスゴールド",
+      "reason": "相手候補としては3番手。総合評価は84.6です。特に評価を支えているのは、血統評価が1位、指数が上位です。ただし確認点は、調教材料が低めです。",
+      "score_breakdown": []
+    },
+    {
+      "mark": "△",
+      "horse_number": 12,
+      "horse_name": "アデルフィー",
+      "reason": "相手候補としては4番手。総合評価は77.9です。特に評価を支えているのは、指数が上位、調教材料が上位です。ただし確認点は、血統評価が低めです。",
+      "score_breakdown": []
+    },
+    {
+      "mark": "△",
+      "horse_number": 13,
+      "horse_name": "オートカリテ",
+      "reason": "相手候補としては5番手。総合評価は71.1です。特に評価を支えているのは、展開評価が上位、指数が中位です。ただし確認点は、調教材料が低めです。",
+      "score_breakdown": []
+    },
+    {
+      "mark": "△",
+      "horse_number": 11,
+      "horse_name": "オーパパ",
+      "reason": "相手候補としては6番手。総合評価は65.4です。特に評価を支えているのは、展開評価が1位です。ただし確認点は、指数が低めです。",
+      "score_breakdown": []
+    },
+    {
+      "mark": "☆",
+      "horse_number": 2,
+      "horse_name": "スクイーズアウト",
+      "reason": "相手候補としては7番手。総合評価は58.7です。特に評価を支えているのは、調教材料が1位です。ただし確認点は、指数が中位です。",
+      "score_breakdown": []
+    }
+  ],
+  "summary": "結論としてはカシマライフウを中心に評価します。総合スコアと印順から軸候補として扱いますが、展開や馬場次第で相手候補の食い込みも見ておきたいレースです。主な相手はコパノミラノ、テンオンスゴールド、アデルフィーです。不安要素は、過去走や条件材料が薄い馬が含まれる点です。",
+  "bets": [
+    {
+      "bet_type": "ワイド",
+      "selections": [
+        {
+          "horse_number": 1,
+          "horse_name": "テンオンスゴールド"
+        },
+        {
+          "horse_number": 5,
+          "horse_name": "カシマライフウ"
+        }
+      ],
+      "amount": 700,
+      "reason": "本命を軸に、相手候補を広めに拾うワイド。オッズは取得時点の参考値です。",
+      "odds_reference": "対応する参考オッズは未取得です。買い目は予想印からの仮案です。"
+    },
+    {
+      "bet_type": "ワイド",
+      "selections": [
+        {
+          "horse_number": 1,
+          "horse_name": "テンオンスゴールド"
+        },
+        {
+          "horse_number": 7,
+          "horse_name": "コパノミラノ"
+        }
+      ],
+      "amount": 900,
+      "reason": "本命以外の上位評価も接近しているため、対抗と単穴の組み合わせも押さえます。",
+      "odds_reference": "対応する参考オッズは未取得です。買い目は予想印からの仮案です。"
+    },
+    {
+      "bet_type": "ワイド",
+      "selections": [
+        {
+          "horse_number": 2,
+          "horse_name": "スクイーズアウト"
+        },
+        {
+          "horse_number": 5,
+          "horse_name": "カシマライフウ"
+        }
+      ],
+      "amount": 900,
+      "reason": "本命を軸に、相手候補を広めに拾うワイド。オッズは取得時点の参考値です。",
+      "odds_reference": "対応する参考オッズは未取得です。買い目は予想印からの仮案です。"
+    },
+    {
+      "bet_type": "ワイド",
+      "selections": [
+        {
+          "horse_number": 5,
+          "horse_name": "カシマライフウ"
+        },
+        {
+          "horse_number": 7,
+          "horse_name": "コパノミラノ"
+        }
+      ],
+      "amount": 900,
+      "reason": "本命を軸に、相手候補を広めに拾うワイド。オッズは取得時点の参考値です。",
+      "odds_reference": "対応する参考オッズは未取得です。買い目は予想印からの仮案です。"
+    },
+    {
+      "bet_type": "ワイド",
+      "selections": [
+        {
+          "horse_number": 5,
+          "horse_name": "カシマライフウ"
+        },
+        {
+          "horse_number": 12,
+          "horse_name": "アデルフィー"
+        }
+      ],
+      "amount": 900,
+      "reason": "本命を軸に、相手候補を広めに拾うワイド。オッズは取得時点の参考値です。",
+      "odds_reference": "対応する参考オッズは未取得です。買い目は予想印からの仮案です。"
+    },
+    {
+      "bet_type": "馬連",
+      "selections": [
+        {
+          "horse_number": 5,
+          "horse_name": "カシマライフウ"
+        },
+        {
+          "horse_number": 7,
+          "horse_name": "コパノミラノ"
+        }
+      ],
+      "amount": 600,
+      "reason": "本命と対抗の組み合わせ。直前オッズではなく参考オッズ前提です。",
+      "odds_reference": "対応する参考オッズは未取得です。買い目は予想印からの仮案です。"
+    },
+    {
+      "bet_type": "三連複",
+      "selections": [
+        {
+          "horse_number": 1,
+          "horse_name": "テンオンスゴールド"
+        },
+        {
+          "horse_number": 5,
+          "horse_name": "カシマライフウ"
+        },
+        {
+          "horse_number": 7,
+          "horse_name": "コパノミラノ"
+        }
+      ],
+      "amount": 600,
+      "reason": "印上位3頭の三連複候補。点数を増やしすぎないMVP案です。",
+      "odds_reference": "対応する参考オッズは未取得です。買い目は予想印からの仮案です。"
+    },
+    {
+      "bet_type": "三連複",
+      "selections": [
+        {
+          "horse_number": 2,
+          "horse_name": "スクイーズアウト"
+        },
+        {
+          "horse_number": 5,
+          "horse_name": "カシマライフウ"
+        },
+        {
+          "horse_number": 7,
+          "horse_name": "コパノミラノ"
+        }
+      ],
+      "amount": 600,
+      "reason": "本命を軸にしつつ、連下評価まで1頭広げる三連複の押さえです。",
+      "odds_reference": "対応する参考オッズは未取得です。買い目は予想印からの仮案です。"
+    },
+    {
+      "bet_type": "単勝",
+      "selections": [
+        {
+          "horse_number": 5,
+          "horse_name": "カシマライフウ"
+        }
+      ],
+      "amount": 900,
+      "reason": "本命の評価材料が比較的そろっているため、単勝も少し厚めに残す買い目。",
+      "odds_reference": "対応する参考オッズは未取得です。買い目は予想印からの仮案です。"
+    }
+  ],
+  "total_bet_amount": 7000,
+  "is_pass": false,
+  "pass_reason": "",
+  "entries_data": [
+    {
+      "waku": 1,
+      "num": 1,
+      "symbol": "▲",
+      "name": "テンオンスゴールド",
+      "jockey": "江田照男",
+      "weight": "570",
+      "odds": "",
+      "score": 85,
+      "speed": null,
+      "stamina": null,
+      "spurt": null,
+      "suitability": null,
+      "jockey_compat": null,
+      "score_breakdown": []
+    },
+    {
+      "waku": 2,
+      "num": 2,
+      "symbol": "☆",
+      "name": "スクイーズアウト",
+      "jockey": "原優介",
+      "weight": "570",
+      "odds": "",
+      "score": 59,
+      "speed": null,
+      "stamina": null,
+      "spurt": null,
+      "suitability": null,
+      "jockey_compat": null,
+      "score_breakdown": []
+    },
+    {
+      "waku": 3,
+      "num": 5,
+      "symbol": "◎",
+      "name": "カシマライフウ",
+      "jockey": "松岡正海",
+      "weight": "570",
+      "odds": "",
+      "score": 98,
+      "speed": null,
+      "stamina": null,
+      "spurt": null,
+      "suitability": null,
+      "jockey_compat": null,
+      "score_breakdown": []
+    },
+    {
+      "waku": 4,
+      "num": 7,
+      "symbol": "○",
+      "name": "コパノミラノ",
+      "jockey": "柴田大知",
+      "weight": "570",
+      "odds": "",
+      "score": 91,
+      "speed": null,
+      "stamina": null,
+      "spurt": null,
+      "suitability": null,
+      "jockey_compat": null,
+      "score_breakdown": []
+    },
+    {
+      "waku": 6,
+      "num": 11,
+      "symbol": "△",
+      "name": "オーパパ",
+      "jockey": "小林脩斗",
+      "weight": "570",
+      "odds": "",
+      "score": 65,
+      "speed": null,
+      "stamina": null,
+      "spurt": null,
+      "suitability": null,
+      "jockey_compat": null,
+      "score_breakdown": []
+    },
+    {
+      "waku": 7,
+      "num": 12,
+      "symbol": "△",
+      "name": "アデルフィー",
+      "jockey": "三浦皇成",
+      "weight": "570",
+      "odds": "",
+      "score": 78,
+      "speed": null,
+      "stamina": null,
+      "spurt": null,
+      "suitability": null,
+      "jockey_compat": null,
+      "score_breakdown": []
+    },
+    {
+      "waku": 7,
+      "num": 13,
+      "symbol": "△",
+      "name": "オートカリテ",
+      "jockey": "石橋脩",
+      "weight": "550",
+      "odds": "",
+      "score": 71,
+      "speed": null,
+      "stamina": null,
+      "spurt": null,
+      "suitability": null,
+      "jockey_compat": null,
+      "score_breakdown": []
+    }
+  ],
+  "featured_image_prompt": "野原 しすうによる福島6R 未勝利予想記事向けの競馬場ビジュアル",
+  "generation_context": {
+    "race_name": "未勝利 2026",
+    "predictor_name": "野原 しすう",
+    "grade": "一般",
+    "race_meta": "福島 · ダート 1700m",
+    "race_date_iso": "2026-07-18",
+    "target_reader": "週末にレース予想を読みたい競馬ファン",
+    "goal": "本命・対抗・穴馬の根拠を簡潔に理解できるようにする",
+    "angle": "近走指数と専門スコア内訳を重視",
+    "tone": "落ち着いた敬語 / 数字や事実から話し始め、最後に結論を述べる / 断定しすぎず、材料が薄い場合は正直に伝える",
+    "confidence_level": "中",
+    "confidence_percent": 73,
+    "must_include": [
+      "本命の根拠",
+      "対抗の評価理由",
+      "穴馬または相手候補の評価",
+      "馬場や展開への言及"
+    ],
+    "avoid": [
+      "断定的な的中保証",
+      "過度な煽り表現",
+      "入力データにない事実"
+    ],
+    "status": "draft"
+  },
+  "metadata": {
+    "prediction_run_id": "index_llm_character_agent_v0_20260718_all_2026071803020706",
+    "agent_id": "index_llm_character_agent_v0",
+    "article_type": "character_prediction",
+    "character_key": "index_character",
+    "character_name": "野原 しすう",
+    "character_profile": {
+      "agent_id": "index_llm_character_agent_v0",
+      "agent_name": "Index LLM Character Agent v0",
+      "article_role": "指数を主軸に、他の専門スコアも読んで予想を組み立てる指数担当キャラクター",
+      "belief": "数字は嘘をつきません。でも、数字をどう読むかは、人によって変わります。",
+      "character_key": "index_character",
+      "character_name": "野原 しすう",
+      "nickname": "しすうちゃん",
+      "primary_axis": "index",
+      "speaking_style": [
+        "落ち着いた敬語",
+        "数字や事実から話し始め、最後に結論を述べる",
+        "断定しすぎず、材料が薄い場合は正直に伝える",
+        "指数を主軸にしつつ、展開・条件・血統・調教との噛み合いも見る"
+      ],
+      "weights": {
+        "condition_agent_v0": 0.1,
+        "index_agent_v0": 0.6,
+        "pace_agent_v0": 0.15,
+        "pedigree_agent_v0": 0.1,
+        "workout_agent_v0": 0.05
+      }
+    },
+    "agent_layer": "llm_character_prediction",
+    "max_budget_yen": 10000,
+    "odds_note": "オッズは取得時点の参考値です。記事公開後の直前オッズとは異なる可能性があります。"
+  }
+}

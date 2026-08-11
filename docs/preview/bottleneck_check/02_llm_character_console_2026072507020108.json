@@ -1,0 +1,67 @@
+﻿{
+  "agent_id": "index_llm_character_agent_v0",
+  "saved": true,
+  "prediction_run_id": "bottleneck_index_llm_2026072507020108_20260725",
+  "source_prediction_run_id": "bottleneck_score_2026072507020108_20260725",
+  "race_id": "2026072507020108",
+  "ollama_model": "gemma4:31b-cloud",
+  "validation_warnings": [],
+  "summary": {
+    "prediction_count": 6,
+    "mark_counts": {
+      "��": 1,
+      "��": 2,
+      "��": 1,
+      "��": 1,
+      "��": 1
+    },
+    "predictions": [
+      {
+        "mark": "��",
+        "rank": 1,
+        "horse_number": 7,
+        "horse_name": "�T�C�����V�����I",
+        "confidence": 0.9
+      },
+      {
+        "mark": "��",
+        "rank": 2,
+        "horse_number": 2,
+        "horse_name": "�T���R�X�e�B",
+        "confidence": 0.8
+      },
+      {
+        "mark": "��",
+        "rank": 3,
+        "horse_number": 3,
+        "horse_name": "�T���_�[�o�[�h",
+        "confidence": 0.7
+      },
+      {
+        "mark": "��",
+        "rank": 4,
+        "horse_number": 5,
+        "horse_name": "�u���b�N�V�����}�[",
+        "confidence": 0.6
+      },
+      {
+        "mark": "��",
+        "rank": 5,
+        "horse_number": 8,
+        "horse_name": "���[�h�t�B���[��",
+        "confidence": 0.5
+      },
+      {
+        "mark": "��",
+        "rank": 6,
+        "horse_number": 1,
+        "horse_name": "�X�m�[�X�P�[�v",
+        "confidence": 0.4
+      }
+    ]
+  },
+  "saved_counts": {
+    "agent_scores_count": 6,
+    "agent_predictions_count": 6
+  }
+}

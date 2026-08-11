@@ -1,0 +1,28 @@
+﻿{
+  "prediction_run_id": "bottleneck_score_2026072507020108_20260725",
+  "prediction_version": "racecard_prediction_v0.1.0",
+  "run_mode": "racecard_formal_prediction",
+  "race_count": 1,
+  "error_count": 0,
+  "errors": [],
+  "agent_scores_count": 40,
+  "agent_predictions_count": 40,
+  "agent_counts": {
+    "condition_agent_v0": 8,
+    "index_agent_v0": 8,
+    "pace_agent_v0": 8,
+    "pedigree_agent_v0": 8,
+    "workout_agent_v0": 8
+  },
+  "mark_counts": {
+    "(none)": 18,
+    "��": 4,
+    "��": 8,
+    "��": 5,
+    "��": 4,
+    "��": 1
+  },
+  "race_ids": [
+    "2026072507020108"
+  ]
+}

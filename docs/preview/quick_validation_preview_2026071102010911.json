@@ -1,0 +1,284 @@
+﻿{
+  "quick_validation_run": {
+    "quick_validation_run_id": "quick_validation_flow_test_2026071102010911_20260714",
+    "prediction_run_id": "prediction_v0_1_0_flow_test_20260711_20260714",
+    "quick_result_snapshot_id": "quick_result_2026071102010911_0B12_20260713151404",
+    "race_id": "2026071102010911",
+    "validation_version": "quick_validation_v0.1.0",
+    "status": "succeeded",
+    "started_at": "2026-07-13T15:14:17.451127+00:00",
+    "finished_at": "2026-07-13T15:14:17.451127+00:00",
+    "error_message": null,
+    "created_at": "2026-07-13T15:14:17.451127+00:00",
+    "updated_at": "2026-07-13T15:14:17.451127+00:00"
+  },
+  "quick_validation_result": {
+    "quick_validation_run_id": "quick_validation_flow_test_2026071102010911_20260714",
+    "race_id": "2026071102010911",
+    "prediction_run_id": "prediction_v0_1_0_flow_test_20260711_20260714",
+    "quick_result_snapshot_id": "quick_result_2026071102010911_0B12_20260713151404",
+    "top_pick_horse_id": "2022101230",
+    "top_pick_finish_position": 7,
+    "top_pick_win": 0,
+    "top_pick_place": 0,
+    "marked_horses_in_top3": 2,
+    "winner_mark": "○",
+    "marks_hit_summary_json": "{\"marked_count\": 5, \"marked_horses_in_top3\": 2, \"marked_place_roi\": 0.76, \"marked_win_roi\": 0.9, \"matched_prediction_count\": 13, \"quick_result_runner_count\": 13, \"top_pick_place\": 0, \"top_pick_win\": 0, \"winner_mark\": \"○\", \"winner_mark_name\": \"taikou\", \"winner_mark_unicode_escape\": \"\\\\u25cb\"}",
+    "quick_review_summary": "速報判定: 本命は届かず。印内から2頭が3着以内。",
+    "validation_version": "quick_validation_v0.1.0",
+    "created_at": "2026-07-13T15:14:17.451127+00:00",
+    "marks_hit_summary": {
+      "marked_count": 5,
+      "marked_horses_in_top3": 2,
+      "marked_place_roi": 0.76,
+      "marked_win_roi": 0.9,
+      "matched_prediction_count": 13,
+      "quick_result_runner_count": 13,
+      "top_pick_place": 0,
+      "top_pick_win": 0,
+      "winner_mark": "○",
+      "winner_mark_name": "taikou",
+      "winner_mark_unicode_escape": "\\u25cb"
+    },
+    "winner_mark_name": "taikou",
+    "winner_mark_unicode_escape": "\\u25cb"
+  },
+  "predictions": [
+    {
+      "horse_id": "2022101230",
+      "horse_no": 7,
+      "mark": "◎",
+      "predicted_rank": 1,
+      "confidence": 1.0,
+      "evaluation_summary": "strength=78.928, rank=1, value=-5.000, value_rank=3",
+      "mark_name": "honmei",
+      "mark_unicode_escape": "\\u25ce"
+    },
+    {
+      "horse_id": "2021101485",
+      "horse_no": 1,
+      "mark": "○",
+      "predicted_rank": 2,
+      "confidence": 0.56,
+      "evaluation_summary": "strength=71.374, rank=2, value=-6.000, value_rank=4",
+      "mark_name": "taikou",
+      "mark_unicode_escape": "\\u25cb"
+    },
+    {
+      "horse_id": "2022104145",
+      "horse_no": 8,
+      "mark": "△",
+      "predicted_rank": 3,
+      "confidence": 0.88,
+      "evaluation_summary": "strength=70.672, rank=3, value=-0.250, value_rank=2",
+      "mark_name": "delta",
+      "mark_unicode_escape": "\\u25b3"
+    },
+    {
+      "horse_id": "2022105801",
+      "horse_no": 6,
+      "mark": "▲",
+      "predicted_rank": 4,
+      "confidence": 0.8,
+      "evaluation_summary": "strength=70.545, rank=4, value=4.250, value_rank=1",
+      "mark_name": "value",
+      "mark_unicode_escape": "\\u25b2"
+    },
+    {
+      "horse_id": "2022102982",
+      "horse_no": 3,
+      "mark": "△",
+      "predicted_rank": 5,
+      "confidence": 0.8,
+      "evaluation_summary": "strength=68.425, rank=5, value=-9.000, value_rank=5",
+      "mark_name": "delta",
+      "mark_unicode_escape": "\\u25b3"
+    },
+    {
+      "horse_id": "2020106966",
+      "horse_no": 13,
+      "mark": null,
+      "predicted_rank": 6,
+      "confidence": 0.8,
+      "evaluation_summary": "strength=67.513, rank=6, value=-10.000, value_rank=6",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2019105462",
+      "horse_no": 11,
+      "mark": null,
+      "predicted_rank": 7,
+      "confidence": 0.84,
+      "evaluation_summary": "strength=67.186, rank=7, value=-17.000, value_rank=7",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2021106193",
+      "horse_no": 10,
+      "mark": null,
+      "predicted_rank": 8,
+      "confidence": 0.8,
+      "evaluation_summary": "strength=66.481, rank=8, value=-18.000, value_rank=8",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2022105777",
+      "horse_no": 9,
+      "mark": null,
+      "predicted_rank": 9,
+      "confidence": 0.76,
+      "evaluation_summary": "strength=65.910, rank=9, value=-19.000, value_rank=9",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2022103245",
+      "horse_no": 5,
+      "mark": null,
+      "predicted_rank": 10,
+      "confidence": 0.92,
+      "evaluation_summary": "strength=65.483, rank=10, value=-20.000, value_rank=10",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2020103354",
+      "horse_no": 2,
+      "mark": null,
+      "predicted_rank": 11,
+      "confidence": 0.6,
+      "evaluation_summary": "strength=59.620, rank=11, value=-21.000, value_rank=11",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2021102256",
+      "horse_no": 4,
+      "mark": null,
+      "predicted_rank": 12,
+      "confidence": 0.96,
+      "evaluation_summary": "strength=57.945, rank=12, value=-22.000, value_rank=12",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    },
+    {
+      "horse_id": "2021105412",
+      "horse_no": 12,
+      "mark": null,
+      "predicted_rank": 13,
+      "confidence": 0.68,
+      "evaluation_summary": "strength=56.473, rank=13, value=-23.000, value_rank=13",
+      "mark_name": null,
+      "mark_unicode_escape": ""
+    }
+  ],
+  "quick_result_runners": [
+    {
+      "horse_no": 1,
+      "horse_id": "2021101485",
+      "horse_name": "カテリーナ",
+      "finish_position": 1,
+      "popularity": 2,
+      "win_odds": 4.5
+    },
+    {
+      "horse_no": 3,
+      "horse_id": "2022102982",
+      "horse_name": "ダンツファイター",
+      "finish_position": 2,
+      "popularity": 3,
+      "win_odds": 4.8
+    },
+    {
+      "horse_no": 2,
+      "horse_id": "2020103354",
+      "horse_name": "アイスグリーン",
+      "finish_position": 3,
+      "popularity": 8,
+      "win_odds": 47.1
+    },
+    {
+      "horse_no": 6,
+      "horse_id": "2022105801",
+      "horse_name": "ショウナンサムデイ",
+      "finish_position": 4,
+      "popularity": 7,
+      "win_odds": 18.4
+    },
+    {
+      "horse_no": 13,
+      "horse_id": "2020106966",
+      "horse_name": "ピンクジン",
+      "finish_position": 5,
+      "popularity": 9,
+      "win_odds": 59.7
+    },
+    {
+      "horse_no": 8,
+      "horse_id": "2022104145",
+      "horse_name": "インヴォーグ",
+      "finish_position": 6,
+      "popularity": 4,
+      "win_odds": 5.1
+    },
+    {
+      "horse_no": 7,
+      "horse_id": "2022101230",
+      "horse_name": "インパクトシー",
+      "finish_position": 7,
+      "popularity": 1,
+      "win_odds": 3.5
+    },
+    {
+      "horse_no": 12,
+      "horse_id": "2021105412",
+      "horse_name": "ウィープディライト",
+      "finish_position": 8,
+      "popularity": 12,
+      "win_odds": 77.2
+    },
+    {
+      "horse_no": 10,
+      "horse_id": "2021106193",
+      "horse_name": "ウイントレメンデス",
+      "finish_position": 9,
+      "popularity": 6,
+      "win_odds": 11.9
+    },
+    {
+      "horse_no": 5,
+      "horse_id": "2022103245",
+      "horse_name": "ミッキージュエリー",
+      "finish_position": 10,
+      "popularity": 5,
+      "win_odds": 8.4
+    },
+    {
+      "horse_no": 4,
+      "horse_id": "2021102256",
+      "horse_name": "ノーブルスカイ",
+      "finish_position": 11,
+      "popularity": 13,
+      "win_odds": 77.8
+    },
+    {
+      "horse_no": 9,
+      "horse_id": "2022105777",
+      "horse_name": "ドゥカート",
+      "finish_position": 12,
+      "popularity": 10,
+      "win_odds": 61.4
+    },
+    {
+      "horse_no": 11,
+      "horse_id": "2019105462",
+      "horse_name": "ソリダリティ",
+      "finish_position": 13,
+      "popularity": 11,
+      "win_odds": 73.4
+    }
+  ]
+}

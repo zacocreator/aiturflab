@@ -1,0 +1,40 @@
+# Local config
+config/local.yml
+config/local.json
+config/local.*.yml
+config/local.*.json
+.env
+.env.*
+
+# Runtime config for JV batch
+jvlink-batch/src/JvDataBatch/appsettings.local.json
+
+# Data / cache / exports
+data/cache/
+data/exports/
+data/raw/
+data/tmp/
+*.parquet
+*.csv
+
+# SQLite / DB
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+logs/
+*.log
+
+# Build artifacts
+jvlink-batch/**/bin/
+jvlink-batch/**/obj/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS/editor
+.DS_Store
+Thumbs.db

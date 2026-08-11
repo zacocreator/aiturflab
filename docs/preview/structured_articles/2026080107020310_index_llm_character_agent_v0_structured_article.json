@@ -1,0 +1,851 @@
+{
+  "race_id": "2026080107020310",
+  "race_date": "2026-08-01",
+  "race_date_iso": "2026-08-01",
+  "racecourse": "中京",
+  "race_number": 10,
+  "race_name": "1勝クラス",
+  "title": "1勝クラス",
+  "predictor_name": "野原しすう",
+  "grade_badge": "一般",
+  "race_meta": "中京 · ダート 1200m",
+  "start_time": "17:20",
+  "surface": "ダート",
+  "distance": 1200,
+  "track_condition": "不明",
+  "field_size": 16,
+  "race_highlight": "16頭立てで、ダート1200mの条件適性と位置取りの噛み合いが鍵になります。ハウリングウィンドを上位に取りましたが、エコログロウ、プルメリアリノとの比較まで見ておきたいレースです。",
+  "confidence": {
+    "score": 73,
+    "grade": "有力",
+    "reason": "本命候補の評価材料の厚さと、印全体の安定感をもとに判定しました。買い目案も作成できます。"
+  },
+  "confidence_level": "中",
+  "confidence_percent": 73,
+  "marks": [
+    {
+      "mark": "◎",
+      "horse_number": 2,
+      "horse_name": "ハウリングウィンド",
+      "score": 98,
+      "normalized_score": 98,
+      "confidence_percent": 80,
+      "reason": "指数重視で入るなら、この馬をまず中心に置きます。総合評価は98.0で1位です。数字を分解すると、まず指数が94.6で2位と上位圏です。ただ、条件は11位、血統は13位なので、その点は強調しすぎません。特に評価を支えているのは、指数が上位、展開評価が中位で安定です。ただし確認点は、血統評価が低めです。",
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 94.57,
+          "rank": 2,
+          "confidence": 1.0
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 46.757,
+          "rank": 7,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 48.457,
+          "rank": 11,
+          "confidence": 0.8
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 20.374,
+          "rank": 13,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": null,
+          "rank": null,
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "mark": "○",
+      "horse_number": 12,
+      "horse_name": "エコログロウ",
+      "score": 92,
+      "normalized_score": 92,
+      "confidence_percent": 70,
+      "reason": "相手候補としては2番手。総合評価は91.7です。数字を分解すると、まず指数は34.8で12位。軸としては少し割り引きます。そこに血統も47.4で4位が加わります。ただ、指数は12位、展開は16位なので、その点は強調しすぎません。特に評価を支えているのは、指数が上位、調教材料が上位です。ただし確認点は、展開評価が低めです。",
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 34.804,
+          "rank": 12,
+          "confidence": 0.8
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 0.0,
+          "rank": 16,
+          "confidence": 0.5
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 60.794,
+          "rank": 8,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 47.424,
+          "rank": 4,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 0.0,
+          "rank": 8,
+          "confidence": 0.3
+        }
+      ]
+    },
+    {
+      "mark": "▲",
+      "horse_number": 14,
+      "horse_name": "プルメリアリノ",
+      "score": 85,
+      "normalized_score": 85,
+      "confidence_percent": 60,
+      "reason": "相手候補としては3番手。総合評価は85.3です。数字を分解すると、まず指数が100.0で1位。ここが評価の軸です。ただ、展開は11位、血統は16位なので、その点は強調しすぎません。特に評価を支えているのは、指数が1位、条件適性が上位です。ただし確認点は、血統評価が最低ランクです。",
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 100.0,
+          "rank": 1,
+          "confidence": 1.0
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 27.563,
+          "rank": 11,
+          "confidence": 0.7
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 85.314,
+          "rank": 2,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 0.0,
+          "rank": 16,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": null,
+          "rank": null,
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "mark": "△",
+      "horse_number": 8,
+      "horse_name": "タイセイブロウ",
+      "score": 79,
+      "normalized_score": 79,
+      "confidence_percent": 50,
+      "reason": "相手候補としては4番手。総合評価は79.0です。数字を分解すると、まず指数は86.4で4位。軸としては少し割り引きます。ただ、展開は8位、条件は10位なので、その点は強調しすぎません。特に評価を支えているのは、指数が上位です。ただし確認点は、特筆した補助材料に欠けるです。",
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 86.359,
+          "rank": 4,
+          "confidence": 1.0
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 36.269,
+          "rank": 8,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 51.103,
+          "rank": 10,
+          "confidence": 0.8
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 28.626,
+          "rank": 9,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": null,
+          "rank": null,
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "mark": "△",
+      "horse_number": 5,
+      "horse_name": "メイショウアボット",
+      "score": 74,
+      "normalized_score": 74,
+      "confidence_percent": 50,
+      "reason": "相手候補としては5番手。総合評価は73.7です。数字を分解すると、まず指数は63.0で6位。軸としては少し割り引きます。そこに展開も98.3で2位、血統も47.4で3位、調教も100.0で1位が加わります。ただ、条件は15位なので、その点は強調しすぎません。特に評価を支えているのは、展開評価が上位、調教材料が1位です。ただし確認点は、条件適性が低めです。",
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 62.977,
+          "rank": 6,
+          "confidence": 0.88
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 98.292,
+          "rank": 2,
+          "confidence": 0.8
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 23.977,
+          "rank": 15,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 47.424,
+          "rank": 3,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 100.0,
+          "rank": 1,
+          "confidence": 0.5
+        }
+      ]
+    },
+    {
+      "mark": "△",
+      "horse_number": 16,
+      "horse_name": "ジョードリウム",
+      "score": 67,
+      "normalized_score": 67,
+      "confidence_percent": 40,
+      "reason": "相手候補としては6番手。総合評価は67.3です。数字を分解すると、まず指数は10.6で15位。軸としては少し割り引きます。そこに展開も100.0で1位が加わります。ただ、指数は15位、条件は16位なので、その点は強調しすぎません。特に評価を支えているのは、展開評価が1位です。ただし確認点は、指数が低位です。",
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 10.558,
+          "rank": 15,
+          "confidence": 1.0
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 100.0,
+          "rank": 1,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 0.0,
+          "rank": 16,
+          "confidence": 0.6
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 31.186,
+          "rank": 8,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": null,
+          "rank": null,
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "mark": "☆",
+      "horse_number": 6,
+      "horse_name": "ルージュミステリオ",
+      "score": 62,
+      "normalized_score": 62,
+      "confidence_percent": 40,
+      "reason": "相手候補としては7番手。総合評価は62.0です。数字を分解すると、まず指数は23.8で13位。軸としては少し割り引きます。そこに血統も100.0で1位、調教も77.7で3位が加わります。ただ、指数は13位、条件は14位なので、その点は強調しすぎません。特に評価を支えているのは、血統評価が1位、調教材料が上位です。ただし確認点は、指数が低位です。",
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 23.847,
+          "rank": 13,
+          "confidence": 0.8
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 49.496,
+          "rank": 6,
+          "confidence": 0.5
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 31.93,
+          "rank": 14,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 100.0,
+          "rank": 1,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 77.696,
+          "rank": 3,
+          "confidence": 0.5
+        }
+      ]
+    }
+  ],
+  "summary": "結論としてはハウリングウィンドを中心に評価します。総合スコアと印順から軸候補として扱いますが、展開や馬場次第で相手候補の食い込みも見ておきたいレースです。主な相手はエコログロウ、プルメリアリノ、タイセイブロウです。不安要素は、過去走や条件材料が薄い馬が含まれる点です。",
+  "bets": [
+    {
+      "bet_type": "単勝",
+      "selections": [
+        {
+          "horse_number": 2,
+          "horse_name": "ハウリングウィンド"
+        }
+      ],
+      "amount": 1500,
+      "reason": "本命馬を単勝で押さえる買い目。"
+    },
+    {
+      "bet_type": "複勝",
+      "selections": [
+        {
+          "horse_number": 2,
+          "horse_name": "ハウリングウィンド"
+        }
+      ],
+      "amount": 2000,
+      "reason": "本命馬の複勝でリスクを抑える買い目。"
+    },
+    {
+      "bet_type": "ワイド",
+      "selections": [
+        {
+          "horse_number": 2,
+          "horse_name": "ハウリングウィンド"
+        },
+        {
+          "horse_number": 12,
+          "horse_name": "エコログロウ"
+        }
+      ],
+      "amount": 1500,
+      "reason": "本命と上位相手を組み合わせ、単複だけに寄せすぎないための押さえです。"
+    },
+    {
+      "bet_type": "馬連",
+      "selections": [
+        {
+          "horse_number": 2,
+          "horse_name": "ハウリングウィンド"
+        },
+        {
+          "horse_number": 12,
+          "horse_name": "エコログロウ"
+        }
+      ],
+      "amount": 1000,
+      "reason": "本命から対抗格へ流す想定の馬連です。オッズ未取得のため金額は控えめに扱います。"
+    },
+    {
+      "bet_type": "三連複",
+      "selections": [
+        {
+          "horse_number": 2,
+          "horse_name": "ハウリングウィンド"
+        },
+        {
+          "horse_number": 12,
+          "horse_name": "エコログロウ"
+        },
+        {
+          "horse_number": 14,
+          "horse_name": "プルメリアリノ"
+        }
+      ],
+      "amount": 1000,
+      "reason": "本命を軸に、上位評価2頭を相手にした三連複の基本形です。"
+    }
+  ],
+  "total_bet_amount": 7000,
+  "is_pass": false,
+  "pass_reason": "",
+  "entries_data": [
+    {
+      "waku": 1,
+      "num": 2,
+      "symbol": "◎",
+      "name": "ハウリングウィンド",
+      "jockey": "岡田祥嗣",
+      "weight": "580",
+      "odds": "",
+      "score": 98,
+      "speed": 95,
+      "stamina": null,
+      "spurt": 47,
+      "suitability": 34,
+      "jockey_compat": null,
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 94.57,
+          "rank": 2,
+          "confidence": 1.0
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 46.757,
+          "rank": 7,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 48.457,
+          "rank": 11,
+          "confidence": 0.8
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 20.374,
+          "rank": 13,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": null,
+          "rank": null,
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "waku": 3,
+      "num": 5,
+      "symbol": "△",
+      "name": "メイショウアボット",
+      "jockey": "森田誠也",
+      "weight": "550",
+      "odds": "",
+      "score": 74,
+      "speed": 63,
+      "stamina": null,
+      "spurt": 98,
+      "suitability": 36,
+      "jockey_compat": null,
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 62.977,
+          "rank": 6,
+          "confidence": 0.88
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 98.292,
+          "rank": 2,
+          "confidence": 0.8
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 23.977,
+          "rank": 15,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 47.424,
+          "rank": 3,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 100.0,
+          "rank": 1,
+          "confidence": 0.5
+        }
+      ]
+    },
+    {
+      "waku": 3,
+      "num": 6,
+      "symbol": "☆",
+      "name": "ルージュミステリオ",
+      "jockey": "松若風馬",
+      "weight": "560",
+      "odds": "",
+      "score": 62,
+      "speed": 24,
+      "stamina": null,
+      "spurt": 49,
+      "suitability": 66,
+      "jockey_compat": null,
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 23.847,
+          "rank": 13,
+          "confidence": 0.8
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 49.496,
+          "rank": 6,
+          "confidence": 0.5
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 31.93,
+          "rank": 14,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 100.0,
+          "rank": 1,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 77.696,
+          "rank": 3,
+          "confidence": 0.5
+        }
+      ]
+    },
+    {
+      "waku": 4,
+      "num": 8,
+      "symbol": "△",
+      "name": "タイセイブロウ",
+      "jockey": "幸英明",
+      "weight": "580",
+      "odds": "",
+      "score": 79,
+      "speed": 86,
+      "stamina": null,
+      "spurt": 36,
+      "suitability": 40,
+      "jockey_compat": null,
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 86.359,
+          "rank": 4,
+          "confidence": 1.0
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 36.269,
+          "rank": 8,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 51.103,
+          "rank": 10,
+          "confidence": 0.8
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 28.626,
+          "rank": 9,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": null,
+          "rank": null,
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "waku": 6,
+      "num": 12,
+      "symbol": "○",
+      "name": "エコログロウ",
+      "jockey": "菱田裕二",
+      "weight": "560",
+      "odds": "",
+      "score": 92,
+      "speed": 35,
+      "stamina": null,
+      "spurt": 0,
+      "suitability": 54,
+      "jockey_compat": null,
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 34.804,
+          "rank": 12,
+          "confidence": 0.8
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 0.0,
+          "rank": 16,
+          "confidence": 0.5
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 60.794,
+          "rank": 8,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 47.424,
+          "rank": 4,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 0.0,
+          "rank": 8,
+          "confidence": 0.3
+        }
+      ]
+    },
+    {
+      "waku": 7,
+      "num": 14,
+      "symbol": "▲",
+      "name": "プルメリアリノ",
+      "jockey": "坂井瑠星",
+      "weight": "540",
+      "odds": "",
+      "score": 85,
+      "speed": 100,
+      "stamina": null,
+      "spurt": 28,
+      "suitability": 43,
+      "jockey_compat": null,
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 100.0,
+          "rank": 1,
+          "confidence": 1.0
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 27.563,
+          "rank": 11,
+          "confidence": 0.7
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 85.314,
+          "rank": 2,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 0.0,
+          "rank": 16,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": null,
+          "rank": null,
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "waku": 8,
+      "num": 16,
+      "symbol": "△",
+      "name": "ジョードリウム",
+      "jockey": "富田暁",
+      "weight": "580",
+      "odds": "",
+      "score": 67,
+      "speed": 11,
+      "stamina": null,
+      "spurt": 100,
+      "suitability": 16,
+      "jockey_compat": null,
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 10.558,
+          "rank": 15,
+          "confidence": 1.0
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 100.0,
+          "rank": 1,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 0.0,
+          "rank": 16,
+          "confidence": 0.6
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 31.186,
+          "rank": 8,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": null,
+          "rank": null,
+          "confidence": 0.0
+        }
+      ]
+    }
+  ],
+  "featured_image_prompt": "野原 しすうによる中京10R 1勝クラス予想記事向けの競馬場ビジュアル",
+  "generation_context": {
+    "race_name": "1勝クラス 2026",
+    "predictor_name": "野原 しすう",
+    "grade": "一般",
+    "race_meta": "中京 · ダート 1200m",
+    "race_date_iso": "2026-08-01",
+    "target_reader": "週末にレース予想を読みたい競馬ファン",
+    "goal": "本命・対抗・穴馬の根拠を簡潔に理解できるようにする",
+    "angle": "近走指数と専門スコア内訳を重視",
+    "tone": "落ち着いた敬語 / 数字や事実から話し始め、最後に結論を述べる / 断定しすぎず、材料が薄い場合は正直に伝える",
+    "confidence_level": "中",
+    "confidence_percent": 73,
+    "must_include": [
+      "本命の根拠",
+      "対抗の評価理由",
+      "穴馬または相手候補の評価",
+      "馬場や展開への言及"
+    ],
+    "avoid": [
+      "断定的な的中保証",
+      "過度な煽り表現",
+      "入力データにない事実"
+    ],
+    "status": "draft"
+  },
+  "metadata": {
+    "prediction_run_id": "index_llm_character_agent_v0_20260801_all_2026080107020310",
+    "agent_id": "index_llm_character_agent_v0",
+    "article_type": "character_prediction",
+    "character_key": "index_character",
+    "character_name": "野原 しすう",
+    "character_profile": {
+      "agent_id": "index_llm_character_agent_v0",
+      "agent_name": "Index LLM Character Agent v0",
+      "article_role": "指数を主軸に、他の専門スコアも読んで予想を組み立てる指数担当キャラクター",
+      "belief": "数字は嘘をつきません。でも、数字をどう読むかは、人によって変わります。",
+      "character_key": "index_character",
+      "character_name": "野原 しすう",
+      "nickname": "しすうちゃん",
+      "primary_axis": "index",
+      "speaking_style": [
+        "落ち着いた敬語",
+        "数字や事実から話し始め、最後に結論を述べる",
+        "断定しすぎず、材料が薄い場合は正直に伝える",
+        "指数を主軸にしつつ、展開・条件・血統・調教との噛み合いも見る"
+      ],
+      "weights": {
+        "condition_agent_v0": 0.1,
+        "index_agent_v0": 0.6,
+        "pace_agent_v0": 0.15,
+        "pedigree_agent_v0": 0.1,
+        "workout_agent_v0": 0.05
+      }
+    },
+    "agent_layer": "llm_character_prediction",
+    "max_budget_yen": 10000,
+    "odds_note": "オッズは取得時点の参考値です。記事公開後の直前オッズとは異なる可能性があります。"
+  }
+}

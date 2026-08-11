@@ -1,0 +1,19 @@
+{
+  "Ollama": {
+    "BaseUrl": "http://localhost:11434",
+    "Model": "llama3.1:8b",
+    "Temperature": 0.3,
+    "TimeoutSeconds": 120
+  },
+  "WordPress": {
+    "BaseUrl": "https://example.com",
+    "Username": "wordpress-user",
+    "ApplicationPassword": "xxxx xxxx xxxx xxxx xxxx xxxx",
+    "DefaultStatus": "draft",
+    "DefaultCategories": [],
+    "DefaultTags": [],
+    "TimeoutSeconds": 60,
+    "InsecureSkipTlsVerify": false,
+    "RestApiBasePath": "/wp-json/wp/v2"
+  }
+}

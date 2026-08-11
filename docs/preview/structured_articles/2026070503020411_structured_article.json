@@ -1,0 +1,162 @@
+{
+  "race_id": "2026070503020411",
+  "race_date": "2026-07-05",
+  "racecourse": "福島",
+  "race_number": 11,
+  "race_name": "ジュライステークス",
+  "start_time": "15:30",
+  "surface": "ダート",
+  "distance": 1700,
+  "track_condition": "不明",
+  "field_size": 15,
+  "race_highlight": "15頭立ての多頭数で、ダート1700mへの適性と位置取りが焦点になります。印上位だけでなく、相手候補の拾い方も重要なレースです。",
+  "confidence": {
+    "score": 65,
+    "grade": "有力",
+    "reason": "本命候補のconfidenceと印全体の平均confidenceをもとに判定しました。買い目案も作成できます。"
+  },
+  "marks": [
+    {
+      "mark": "◎",
+      "horse_number": 1,
+      "horse_name": "メリークリスマス",
+      "reason": "総合評価は1位、スコア99.4で上位に入っています。評価材料は条件・指数で1位評価、条件・指数で上位評価です。指数面で上位評価、条件面で上位評価も材料です。"
+    },
+    {
+      "mark": "○",
+      "horse_number": 8,
+      "horse_name": "ミッキーヌチバナ",
+      "reason": "総合評価は2位、スコア82.3で上位に入っています。評価材料は展開で1位評価、展開・調教で上位評価です。展開面で上位評価、調教面で上位評価も材料です。確認点は総合confidenceが0.46と高くはないです。"
+    },
+    {
+      "mark": "△",
+      "horse_number": 9,
+      "horse_name": "ロジアデレード",
+      "reason": "総合評価は4位、スコア77.8で上位に入っています。評価材料は指数で上位評価、5つの専門評価が利用可能です。指数面で上位評価も材料です。確認点は総合confidenceが0.44と高くはないです。"
+    },
+    {
+      "mark": "△",
+      "horse_number": 4,
+      "horse_name": "ベルウェザー",
+      "reason": "総合評価は5位、スコア76.3で上位に入っています。評価材料は調教で1位評価、展開・調教で上位評価です。展開面で上位評価、調教面で上位評価も材料です。確認点は総合confidenceが0.39と高くはないです。"
+    }
+  ],
+  "summary": "結論としてはメリークリスマスを中心に評価します。総合スコアと印順から軸候補として扱いますが、展開や馬場次第で相手候補の食い込みも見ておきたいレースです。主な相手はミッキーヌチバナ、ロジアデレード、ベルウェザーです。不安要素は、過去走や条件材料が薄い馬が含まれる点です。",
+  "bets": [
+    {
+      "bet_type": "単勝",
+      "selections": [
+        {
+          "horse_number": 1,
+          "horse_name": "メリークリスマス"
+        }
+      ],
+      "amount": 1200,
+      "reason": "本命馬を単勝で押さえる買い目。"
+    },
+    {
+      "bet_type": "複勝",
+      "selections": [
+        {
+          "horse_number": 1,
+          "horse_name": "メリークリスマス"
+        }
+      ],
+      "amount": 1400,
+      "reason": "本命馬の複勝でリスクを抑える買い目。"
+    },
+    {
+      "bet_type": "ワイド",
+      "selections": [
+        {
+          "horse_number": 1,
+          "horse_name": "メリークリスマス"
+        },
+        {
+          "horse_number": 4,
+          "horse_name": "ベルウェザー"
+        }
+      ],
+      "amount": 1000,
+      "reason": "本命から相手候補へ広めに拾うMVP買い目。オッズは取得時点の参考値です。",
+      "odds_reference": "対応する参考オッズは未取得です。買い目は予想印からの仮案です。"
+    },
+    {
+      "bet_type": "ワイド",
+      "selections": [
+        {
+          "horse_number": 1,
+          "horse_name": "メリークリスマス"
+        },
+        {
+          "horse_number": 8,
+          "horse_name": "ミッキーヌチバナ"
+        }
+      ],
+      "amount": 1000,
+      "reason": "本命から相手候補へ広めに拾うMVP買い目。オッズは取得時点の参考値です。",
+      "odds_reference": "対応する参考オッズは未取得です。買い目は予想印からの仮案です。"
+    },
+    {
+      "bet_type": "ワイド",
+      "selections": [
+        {
+          "horse_number": 1,
+          "horse_name": "メリークリスマス"
+        },
+        {
+          "horse_number": 9,
+          "horse_name": "ロジアデレード"
+        }
+      ],
+      "amount": 1000,
+      "reason": "本命から相手候補へ広めに拾うMVP買い目。オッズは取得時点の参考値です。",
+      "odds_reference": "対応する参考オッズは未取得です。買い目は予想印からの仮案です。"
+    },
+    {
+      "bet_type": "馬連",
+      "selections": [
+        {
+          "horse_number": 1,
+          "horse_name": "メリークリスマス"
+        },
+        {
+          "horse_number": 8,
+          "horse_name": "ミッキーヌチバナ"
+        }
+      ],
+      "amount": 700,
+      "reason": "本命と対抗の組み合わせ。直前オッズではなく参考オッズ前提です。",
+      "odds_reference": "参考オッズ 21.5倍。取得時点: 2025-12-31 15:00:00。"
+    },
+    {
+      "bet_type": "三連複",
+      "selections": [
+        {
+          "horse_number": 1,
+          "horse_name": "メリークリスマス"
+        },
+        {
+          "horse_number": 8,
+          "horse_name": "ミッキーヌチバナ"
+        },
+        {
+          "horse_number": 9,
+          "horse_name": "ロジアデレード"
+        }
+      ],
+      "amount": 700,
+      "reason": "印上位3頭の三連複候補。点数を増やしすぎないMVP案です。",
+      "odds_reference": "参考オッズ 21.7倍。取得時点: 2025-12-31 15:00:00。"
+    }
+  ],
+  "total_bet_amount": 7000,
+  "is_pass": false,
+  "pass_reason": "",
+  "metadata": {
+    "prediction_run_id": "supervisor_v0_1_1_20260101_20260708_20260713",
+    "agent_id": "supervisor_agent_v0",
+    "max_budget_yen": 10000,
+    "odds_note": "オッズは取得時点の参考値です。記事公開後の直前オッズとは異なる可能性があります。"
+  }
+}

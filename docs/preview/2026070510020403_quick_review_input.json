@@ -1,0 +1,236 @@
+{
+  "quick_validation": {
+    "quick_validation_run_id": "quick_validation_v0_1_0_prediction_v0_1_0_20210101_20260708_20260708105248_2026070510020403_20260712154624",
+    "prediction_run_id": "prediction_v0_1_0_20210101_20260708_20260708105248",
+    "quick_result_snapshot_id": "quick_result_2026070510020403_0B12_20260712154504",
+    "race_id": "2026070510020403",
+    "validation_version": "quick_validation_v0.1.0",
+    "status": "succeeded",
+    "created_at": "2026-07-12T15:46:24.708314+00:00"
+  },
+  "race": {
+    "race_id": "2026070510020403",
+    "date": "2026-07-05",
+    "course_name": "Kokura",
+    "race_number": 3,
+    "race_name": "UNKNOWN RACE",
+    "surface": "17",
+    "distance": 2000,
+    "track_condition": "3"
+  },
+  "result_summary": {
+    "top_pick_horse_id": "2023103367",
+    "top_pick_finish_position": null,
+    "top_pick_win": 0,
+    "top_pick_place": 0,
+    "marked_horses_in_top3": 1,
+    "winner_mark": null,
+    "winner_mark_name": null,
+    "quick_review_summary": "速報判定: 本命は着順なし。印内から1頭が3着以内。",
+    "details": {
+      "marked_count": 4,
+      "marked_horses_in_top3": 1,
+      "marked_place_roi": 2.65,
+      "marked_win_roi": 0.0,
+      "matched_prediction_count": 18,
+      "quick_result_runner_count": 18,
+      "top_pick_place": 0,
+      "top_pick_win": 0,
+      "winner_mark": null,
+      "winner_mark_name": null,
+      "winner_mark_unicode_escape": ""
+    }
+  },
+  "marked_predictions": [
+    {
+      "mark": "◎",
+      "mark_name": "本命",
+      "horse_id": "2023103367",
+      "horse_no": 16,
+      "horse_name": "カトマンズゴールド",
+      "predicted_rank": 1,
+      "finish_position": null,
+      "hit_win": 0,
+      "hit_place": 0,
+      "popularity": 1,
+      "win_odds": 2.9,
+      "confidence": 1.0,
+      "strength_score": 76.546,
+      "value_score": -5.0,
+      "evaluation_summary": "strength=76.546, rank=1, value=-5.000, value_rank=3",
+      "positive_reasons": [
+        "strength_rank=1; recent_5_mean=74.8; last_score=78.0"
+      ],
+      "negative_reasons": [
+        "low_odds=2.9"
+      ],
+      "result_status": "4"
+    },
+    {
+      "mark": "○",
+      "mark_name": "対抗",
+      "horse_id": "2023105225",
+      "horse_no": 6,
+      "horse_name": "タイセイアビオン",
+      "predicted_rank": 2,
+      "finish_position": 3,
+      "hit_win": 0,
+      "hit_place": 1,
+      "popularity": 9,
+      "win_odds": 43.7,
+      "confidence": 1.0,
+      "strength_score": 69.239,
+      "value_score": 8.75,
+      "evaluation_summary": "strength=69.239, rank=2, value=8.750, value_rank=1",
+      "positive_reasons": [
+        "strength_rank=2; recent_5_mean=66.6; last_score=71.5"
+      ],
+      "negative_reasons": [],
+      "result_status": "0"
+    },
+    {
+      "mark": "△",
+      "mark_name": "押さえ",
+      "horse_id": "2023105587",
+      "horse_no": 18,
+      "horse_name": "ノヴァレジーナ",
+      "predicted_rank": 3,
+      "finish_position": 9,
+      "hit_win": 0,
+      "hit_place": 0,
+      "popularity": 13,
+      "win_odds": 72.9,
+      "confidence": 1.0,
+      "strength_score": 68.573,
+      "value_score": -7.0,
+      "evaluation_summary": "strength=68.573, rank=3, value=-7.000, value_rank=4",
+      "positive_reasons": [
+        "recent_5_mean=69.2; last_score=70.0"
+      ],
+      "negative_reasons": [],
+      "result_status": "0"
+    },
+    {
+      "mark": "△",
+      "mark_name": "押さえ",
+      "horse_id": "2023107092",
+      "horse_no": 17,
+      "horse_name": "ティタノマキア",
+      "predicted_rank": 4,
+      "finish_position": 8,
+      "hit_win": 0,
+      "hit_place": 0,
+      "popularity": 2,
+      "win_odds": 4.1,
+      "confidence": 1.0,
+      "strength_score": 67.143,
+      "value_score": -8.0,
+      "evaluation_summary": "strength=67.143, rank=4, value=-8.000, value_rank=5",
+      "positive_reasons": [
+        "recent_5_mean=66.1; last_score=76.0"
+      ],
+      "negative_reasons": [
+        "low_odds=4.1"
+      ],
+      "result_status": "0"
+    }
+  ],
+  "top_finishers": [
+    {
+      "horse_no": 5,
+      "horse_id": "2023106068",
+      "horse_name": "アオイハルカ",
+      "finish_position": 1,
+      "popularity": 8,
+      "win_odds": 39.3,
+      "status": "0"
+    },
+    {
+      "horse_no": 12,
+      "horse_id": "2023103549",
+      "horse_name": "ベルトナリテ",
+      "finish_position": 2,
+      "popularity": 16,
+      "win_odds": 160.9,
+      "status": "0"
+    },
+    {
+      "horse_no": 6,
+      "horse_id": "2023105225",
+      "horse_name": "タイセイアビオン",
+      "finish_position": 3,
+      "popularity": 9,
+      "win_odds": 43.7,
+      "status": "0"
+    },
+    {
+      "horse_no": 4,
+      "horse_id": "2023103380",
+      "horse_name": "ウィスカーパッド",
+      "finish_position": 4,
+      "popularity": 3,
+      "win_odds": 4.5,
+      "status": "0"
+    },
+    {
+      "horse_no": 8,
+      "horse_id": "2023105119",
+      "horse_name": "クラリノ",
+      "finish_position": 5,
+      "popularity": 14,
+      "win_odds": 118.2,
+      "status": "0"
+    }
+  ],
+  "payouts": [
+    {
+      "bet_type": "EXACTA",
+      "selection_key": "05|12",
+      "payout": 322040
+    },
+    {
+      "bet_type": "PLACE",
+      "selection_key": "05",
+      "payout": 1330
+    },
+    {
+      "bet_type": "PLACE",
+      "selection_key": "06",
+      "payout": 1060
+    },
+    {
+      "bet_type": "PLACE",
+      "selection_key": "12",
+      "payout": 2190
+    },
+    {
+      "bet_type": "QUINELLA",
+      "selection_key": "05|12",
+      "payout": 232680
+    },
+    {
+      "bet_type": "TRIFECTA",
+      "selection_key": "05|12|06",
+      "payout": 6681340
+    },
+    {
+      "bet_type": "TRIO",
+      "selection_key": "05|06|12",
+      "payout": 759520
+    },
+    {
+      "bet_type": "WIN",
+      "selection_key": "05",
+      "payout": 3930
+    }
+  ],
+  "article_context": {
+    "has_honmei": true,
+    "honmei_finish_position": null,
+    "honmei_hit_win": false,
+    "honmei_hit_place": false,
+    "marked_horses_in_top3": 1,
+    "winner_mark_name": null,
+    "review_tone": "top_pick_no_finish"
+  }
+}

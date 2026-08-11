@@ -1,0 +1,118 @@
+{
+  "race_id": "2026070502010811",
+  "race_date": "2026-07-05",
+  "racecourse": "函館",
+  "race_number": 11,
+  "race_name": "大沼ステークス",
+  "start_time": "15:20",
+  "surface": "ダート",
+  "distance": 1700,
+  "track_condition": "不明",
+  "field_size": 11,
+  "race_highlight": "プロミストジーンを中心に見る構成ですが、相手候補にも評価できる馬がいます。ダート1700mの条件適性と当日の馬場が予想上の焦点です。",
+  "confidence": {
+    "score": 55,
+    "grade": "標準",
+    "reason": "中心候補のconfidenceと印全体の平均confidenceをもとに判定しました。買い目案も作成できます。"
+  },
+  "marks": [
+    {
+      "mark": "○",
+      "horse_number": 4,
+      "horse_name": "プロミストジーン",
+      "reason": "総合評価は2位、スコア93.1で上位に入っています。評価材料は条件で1位評価、条件・指数・展開で上位評価です。指数面で上位評価、展開面で上位評価、条件面で上位評価も材料です。"
+    },
+    {
+      "mark": "▲",
+      "horse_number": 7,
+      "horse_name": "ヒルノハンブルク",
+      "reason": "総合評価は3位、スコア82.7で上位に入っています。評価材料は調教で1位評価、指数・調教で上位評価です。指数面で上位評価、調教面で上位評価も材料です。確認点は総合confidenceが0.47と高くはないです。"
+    },
+    {
+      "mark": "△",
+      "horse_number": 10,
+      "horse_name": "コトホドサヨウニ",
+      "reason": "総合評価は4位、スコア76.7で上位に入っています。評価材料は血統で1位評価、条件・血統で上位評価です。条件面で上位評価、血統面で上位評価も材料です。確認点は総合confidenceが0.41と高くはないです。"
+    }
+  ],
+  "summary": "結論としてはプロミストジーンを中心に評価します。総合スコアと印順から軸候補として扱いますが、展開や馬場次第で相手候補の食い込みも見ておきたいレースです。主な相手はヒルノハンブルク、コトホドサヨウニです。最大の不安要素は、上位評価の信頼度が標準的で、決め手を絞り切りにくい点です。",
+  "bets": [
+    {
+      "bet_type": "ワイド",
+      "selections": [
+        {
+          "horse_number": 4,
+          "horse_name": "プロミストジーン"
+        },
+        {
+          "horse_number": 7,
+          "horse_name": "ヒルノハンブルク"
+        }
+      ],
+      "amount": 900,
+      "reason": "◎不在のため上位候補同士をワイドで薄く見るMVP買い目。",
+      "odds_reference": "対応する参考オッズは未取得です。買い目は予想印からの仮案です。"
+    },
+    {
+      "bet_type": "ワイド",
+      "selections": [
+        {
+          "horse_number": 4,
+          "horse_name": "プロミストジーン"
+        },
+        {
+          "horse_number": 10,
+          "horse_name": "コトホドサヨウニ"
+        }
+      ],
+      "amount": 800,
+      "reason": "◎不在のため上位候補同士をワイドで薄く見るMVP買い目。",
+      "odds_reference": "対応する参考オッズは未取得です。買い目は予想印からの仮案です。"
+    },
+    {
+      "bet_type": "ワイド",
+      "selections": [
+        {
+          "horse_number": 7,
+          "horse_name": "ヒルノハンブルク"
+        },
+        {
+          "horse_number": 10,
+          "horse_name": "コトホドサヨウニ"
+        }
+      ],
+      "amount": 800,
+      "reason": "◎不在のため上位候補同士をワイドで薄く見るMVP買い目。",
+      "odds_reference": "対応する参考オッズは未取得です。買い目は予想印からの仮案です。"
+    },
+    {
+      "bet_type": "三連複",
+      "selections": [
+        {
+          "horse_number": 4,
+          "horse_name": "プロミストジーン"
+        },
+        {
+          "horse_number": 7,
+          "horse_name": "ヒルノハンブルク"
+        },
+        {
+          "horse_number": 10,
+          "horse_name": "コトホドサヨウニ"
+        }
+      ],
+      "amount": 500,
+      "reason": "◎不在のため上位候補3頭の参考三連複候補。",
+      "odds_reference": "参考オッズ 21.7倍。取得時点: 2025-12-31 15:00:00。"
+    }
+  ],
+  "total_bet_amount": 3000,
+  "is_pass": false,
+  "pass_reason": "",
+  "metadata": {
+    "prediction_run_id": "supervisor_v0_1_1_20260101_20260708_20260713",
+    "agent_id": "supervisor_agent_v0",
+    "max_budget_yen": 10000,
+    "odds_note": "オッズは取得時点の参考値です。記事公開後の直前オッズとは異なる可能性があります。"
+  }
+}

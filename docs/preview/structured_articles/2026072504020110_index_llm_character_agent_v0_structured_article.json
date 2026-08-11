@@ -1,0 +1,851 @@
+{
+  "race_id": "2026072504020110",
+  "race_date": "2026-07-25",
+  "race_date_iso": "2026-07-25",
+  "racecourse": "新潟",
+  "race_number": 10,
+  "race_name": "未勝利",
+  "title": "未勝利",
+  "predictor_name": "野原 しすう",
+  "grade_badge": "一般",
+  "race_meta": "新潟 · ダート 1800m",
+  "start_time": "17:30",
+  "surface": "ダート",
+  "distance": 1800,
+  "track_condition": "不明",
+  "field_size": 15,
+  "race_highlight": "15頭立てで、ダート1800mの条件適性と位置取りの噛み合いが鍵になります。ゴールドビリーヴを上位に取りましたが、カーボフリオ、バーヴァンシーとの比較まで見ておきたいレースです。",
+  "confidence": {
+    "score": 81,
+    "grade": "強く勝負したい",
+    "reason": "本命候補の評価材料の厚さと、印全体の安定感をもとに判定しました。買い目案も作成できます。"
+  },
+  "confidence_level": "高",
+  "confidence_percent": 81,
+  "marks": [
+    {
+      "mark": "◎",
+      "horse_number": 9,
+      "horse_name": "ゴールドビリーヴ",
+      "score": 99,
+      "normalized_score": 99,
+      "confidence_percent": 90,
+      "reason": "指数重視で入るなら、この馬をまず中心に置きます。総合評価は99.0で1位です。数字を分解すると、まず指数が100.0で1位。ここが評価の軸です。そこに条件も100.0で1位が加わります。ただ、展開は8位、血統は8位なので、その点は強調しすぎません。特に評価を支えているのは、指数が1位、条件適性が上位です。ただし確認点は、調教材料が下位にある点です。",
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 100.0,
+          "rank": 1,
+          "confidence": 1.0
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 36.67,
+          "rank": 8,
+          "confidence": 0.7
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 100.0,
+          "rank": 1,
+          "confidence": 0.5
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 32.03,
+          "rank": 8,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 0.0,
+          "rank": 11,
+          "confidence": 0.3
+        }
+      ]
+    },
+    {
+      "mark": "○",
+      "horse_number": 12,
+      "horse_name": "カーボフリオ",
+      "score": 93,
+      "normalized_score": 93,
+      "confidence_percent": 85,
+      "reason": "相手候補としては2番手。総合評価は92.8です。数字を分解すると、まず指数が90.3で2位と上位圏です。そこに条件も84.8で3位、血統も100.0で1位が加わります。特に評価を支えているのは、指数が上位、血統評価が1位です。",
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 90.307,
+          "rank": 2,
+          "confidence": 1.0
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 65.216,
+          "rank": 5,
+          "confidence": 0.8
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 84.79,
+          "rank": 3,
+          "confidence": 0.5
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 100.0,
+          "rank": 1,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 44.239,
+          "rank": 6,
+          "confidence": 0.5
+        }
+      ]
+    },
+    {
+      "mark": "▲",
+      "horse_number": 14,
+      "horse_name": "バーヴァンシー",
+      "score": 86,
+      "normalized_score": 86,
+      "confidence_percent": 70,
+      "reason": "相手候補としては3番手。総合評価は85.6です。数字を分解すると、まず指数は79.7で4位。軸としては少し割り引きます。そこに条件も100.0で2位が加わります。ただ、血統は15位、調教は10位なので、その点は強調しすぎません。特に評価を支えているのは、指数が上位、条件適性が上位です。ただし確認点は、血統評価が下位にある点です。",
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 79.703,
+          "rank": 4,
+          "confidence": 1.0
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 61.607,
+          "rank": 7,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 99.965,
+          "rank": 2,
+          "confidence": 0.6
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 0.0,
+          "rank": 15,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 27.511,
+          "rank": 10,
+          "confidence": 0.5
+        }
+      ]
+    },
+    {
+      "mark": "△",
+      "horse_number": 7,
+      "horse_name": "ミュージックレイン",
+      "score": 79,
+      "normalized_score": 79,
+      "confidence_percent": 60,
+      "reason": "相手候補としては4番手。総合評価は78.9です。数字を分解すると、まず指数は70.9で5位。軸としては少し割り引きます。そこに展開も89.3で3位、調教も71.0で4位が加わります。ただ、条件は9位、血統は14位なので、その点は強調しすぎません。特に評価を支えているのは、指数が上位、展開評価が上位です。ただし確認点は、血統評価が下位にある点です。",
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 70.937,
+          "rank": 5,
+          "confidence": 1.0
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 89.322,
+          "rank": 3,
+          "confidence": 0.8
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 58.352,
+          "rank": 9,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 6.738,
+          "rank": 14,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 71.004,
+          "rank": 4,
+          "confidence": 0.5
+        }
+      ]
+    },
+    {
+      "mark": "△",
+      "horse_number": 1,
+      "horse_name": "シェリーシュシュ",
+      "score": 72,
+      "normalized_score": 72,
+      "confidence_percent": 50,
+      "reason": "相手候補としては5番手。総合評価は72.1です。数字を分解すると、まず指数が86.6で3位と上位圏です。そこに調教も93.3で3位が加わります。ただ、展開は9位、血統は11位なので、その点は強調しすぎません。特に評価を支えているのは、指数が上位、調教材料が上位です。ただし確認点は、展開評価が下位にある点です。",
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 86.574,
+          "rank": 3,
+          "confidence": 0.8
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 33.177,
+          "rank": 9,
+          "confidence": 0.5
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 59.571,
+          "rank": 8,
+          "confidence": 0.2
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 22.186,
+          "rank": 11,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 93.309,
+          "rank": 3,
+          "confidence": 0.5
+        }
+      ]
+    },
+    {
+      "mark": "△",
+      "horse_number": 6,
+      "horse_name": "ディレクティオ",
+      "score": 65,
+      "normalized_score": 65,
+      "confidence_percent": 40,
+      "reason": "相手候補としては6番手。総合評価は65.4です。数字を分解すると、まず指数は46.1で12位。軸としては少し割り引きます。そこに展開も93.9で2位、血統も53.2で2位、調教も100.0で2位が加わります。ただ、指数は12位、条件は15位なので、その点は強調しすぎません。特に評価を支えているのは、展開評価が上位、血統評価が上位です。ただし確認点は、条件適性が下位にある点です。",
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 46.088,
+          "rank": 12,
+          "confidence": 0.8
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 93.851,
+          "rank": 2,
+          "confidence": 0.5
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 0.0,
+          "rank": 15,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 53.244,
+          "rank": 2,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 100.0,
+          "rank": 2,
+          "confidence": 0.5
+        }
+      ]
+    },
+    {
+      "mark": "☆",
+      "horse_number": 4,
+      "horse_name": "マイトリックスター",
+      "score": 59,
+      "normalized_score": 59,
+      "confidence_percent": 30,
+      "reason": "相手候補としては7番手。総合評価は58.7です。数字を分解すると、まず指数は63.2で6位。軸としては少し割り引きます。ただ、展開は13位、調教は8位なので、その点は強調しすぎません。特に評価を支えているのは、指数が上位、血統評価が上位です。ただし確認点は、展開評価が下位にある点です。",
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 63.162,
+          "rank": 6,
+          "confidence": 1.0
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 10.01,
+          "rank": 13,
+          "confidence": 0.7
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 13.053,
+          "rank": 14,
+          "confidence": 0.2
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 34.402,
+          "rank": 5,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 29.741,
+          "rank": 8,
+          "confidence": 0.5
+        }
+      ]
+    }
+  ],
+  "summary": "結論としてはゴールドビリーヴを中心に評価します。総合スコアと印順から軸候補として扱いますが、展開や馬場次第で相手候補の食い込みも見ておきたいレースです。主な相手はカーボフリオ、バーヴァンシー、ミュージックレインです。不安要素は、過去走や条件材料が薄い馬が含まれる点です。",
+  "bets": [
+    {
+      "bet_type": "単勝",
+      "selections": [
+        {
+          "horse_number": 9,
+          "horse_name": "ゴールドビリーヴ"
+        }
+      ],
+      "amount": 2200,
+      "reason": "本命馬を単勝で押さえる買い目。"
+    },
+    {
+      "bet_type": "複勝",
+      "selections": [
+        {
+          "horse_number": 9,
+          "horse_name": "ゴールドビリーヴ"
+        }
+      ],
+      "amount": 2900,
+      "reason": "本命馬の複勝でリスクを抑える買い目。"
+    },
+    {
+      "bet_type": "ワイド",
+      "selections": [
+        {
+          "horse_number": 9,
+          "horse_name": "ゴールドビリーヴ"
+        },
+        {
+          "horse_number": 12,
+          "horse_name": "カーボフリオ"
+        }
+      ],
+      "amount": 2100,
+      "reason": "本命と上位相手を組み合わせ、単複だけに寄せすぎないための押さえです。"
+    },
+    {
+      "bet_type": "馬連",
+      "selections": [
+        {
+          "horse_number": 9,
+          "horse_name": "ゴールドビリーヴ"
+        },
+        {
+          "horse_number": 12,
+          "horse_name": "カーボフリオ"
+        }
+      ],
+      "amount": 1400,
+      "reason": "本命から対抗格へ流す想定の馬連です。オッズ未取得のため金額は控えめに扱います。"
+    },
+    {
+      "bet_type": "三連複",
+      "selections": [
+        {
+          "horse_number": 9,
+          "horse_name": "ゴールドビリーヴ"
+        },
+        {
+          "horse_number": 12,
+          "horse_name": "カーボフリオ"
+        },
+        {
+          "horse_number": 14,
+          "horse_name": "バーヴァンシー"
+        }
+      ],
+      "amount": 1400,
+      "reason": "本命を軸に、上位評価2頭を相手にした三連複の基本形です。"
+    }
+  ],
+  "total_bet_amount": 10000,
+  "is_pass": false,
+  "pass_reason": "",
+  "entries_data": [
+    {
+      "waku": 1,
+      "num": 1,
+      "symbol": "△",
+      "name": "シェリーシュシュ",
+      "jockey": "荻野極",
+      "weight": "550",
+      "odds": "",
+      "score": 72,
+      "speed": 87,
+      "stamina": null,
+      "spurt": 33,
+      "suitability": 41,
+      "jockey_compat": null,
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 86.574,
+          "rank": 3,
+          "confidence": 0.8
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 33.177,
+          "rank": 9,
+          "confidence": 0.5
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 59.571,
+          "rank": 8,
+          "confidence": 0.2
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 22.186,
+          "rank": 11,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 93.309,
+          "rank": 3,
+          "confidence": 0.5
+        }
+      ]
+    },
+    {
+      "waku": 3,
+      "num": 4,
+      "symbol": "☆",
+      "name": "マイトリックスター",
+      "jockey": "小崎綾也",
+      "weight": "550",
+      "odds": "",
+      "score": 59,
+      "speed": 63,
+      "stamina": null,
+      "spurt": 10,
+      "suitability": 24,
+      "jockey_compat": null,
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 63.162,
+          "rank": 6,
+          "confidence": 1.0
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 10.01,
+          "rank": 13,
+          "confidence": 0.7
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 13.053,
+          "rank": 14,
+          "confidence": 0.2
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 34.402,
+          "rank": 5,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 29.741,
+          "rank": 8,
+          "confidence": 0.5
+        }
+      ]
+    },
+    {
+      "waku": 4,
+      "num": 6,
+      "symbol": "△",
+      "name": "ディレクティオ",
+      "jockey": "上里直汰",
+      "weight": "520",
+      "odds": "",
+      "score": 65,
+      "speed": 46,
+      "stamina": null,
+      "spurt": 94,
+      "suitability": 27,
+      "jockey_compat": null,
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 46.088,
+          "rank": 12,
+          "confidence": 0.8
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 93.851,
+          "rank": 2,
+          "confidence": 0.5
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 0.0,
+          "rank": 15,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 53.244,
+          "rank": 2,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 100.0,
+          "rank": 2,
+          "confidence": 0.5
+        }
+      ]
+    },
+    {
+      "waku": 4,
+      "num": 7,
+      "symbol": "△",
+      "name": "ミュージックレイン",
+      "jockey": "江田照男",
+      "weight": "550",
+      "odds": "",
+      "score": 79,
+      "speed": 71,
+      "stamina": null,
+      "spurt": 89,
+      "suitability": 33,
+      "jockey_compat": null,
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 70.937,
+          "rank": 5,
+          "confidence": 1.0
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 89.322,
+          "rank": 3,
+          "confidence": 0.8
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 58.352,
+          "rank": 9,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 6.738,
+          "rank": 14,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 71.004,
+          "rank": 4,
+          "confidence": 0.5
+        }
+      ]
+    },
+    {
+      "waku": 5,
+      "num": 9,
+      "symbol": "◎",
+      "name": "ゴールドビリーヴ",
+      "jockey": "石神深道",
+      "weight": "530",
+      "odds": "",
+      "score": 99,
+      "speed": 100,
+      "stamina": null,
+      "spurt": 37,
+      "suitability": 66,
+      "jockey_compat": null,
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 100.0,
+          "rank": 1,
+          "confidence": 1.0
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 36.67,
+          "rank": 8,
+          "confidence": 0.7
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 100.0,
+          "rank": 1,
+          "confidence": 0.5
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 32.03,
+          "rank": 8,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 0.0,
+          "rank": 11,
+          "confidence": 0.3
+        }
+      ]
+    },
+    {
+      "waku": 7,
+      "num": 12,
+      "symbol": "○",
+      "name": "カーボフリオ",
+      "jockey": "佐藤翔馬",
+      "weight": "520",
+      "odds": "",
+      "score": 93,
+      "speed": 90,
+      "stamina": null,
+      "spurt": 65,
+      "suitability": 92,
+      "jockey_compat": null,
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 90.307,
+          "rank": 2,
+          "confidence": 1.0
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 65.216,
+          "rank": 5,
+          "confidence": 0.8
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 84.79,
+          "rank": 3,
+          "confidence": 0.5
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 100.0,
+          "rank": 1,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 44.239,
+          "rank": 6,
+          "confidence": 0.5
+        }
+      ]
+    },
+    {
+      "waku": 8,
+      "num": 14,
+      "symbol": "▲",
+      "name": "バーヴァンシー",
+      "jockey": "横山典弘",
+      "weight": "550",
+      "odds": "",
+      "score": 86,
+      "speed": 80,
+      "stamina": null,
+      "spurt": 62,
+      "suitability": 50,
+      "jockey_compat": null,
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 79.703,
+          "rank": 4,
+          "confidence": 1.0
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 61.607,
+          "rank": 7,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 99.965,
+          "rank": 2,
+          "confidence": 0.6
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 0.0,
+          "rank": 15,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 27.511,
+          "rank": 10,
+          "confidence": 0.5
+        }
+      ]
+    }
+  ],
+  "featured_image_prompt": "野原 しすうによる新潟10R 未勝利予想記事向けの競馬場ビジュアル",
+  "generation_context": {
+    "race_name": "未勝利 2026",
+    "predictor_name": "野原 しすう",
+    "grade": "一般",
+    "race_meta": "新潟 · ダート 1800m",
+    "race_date_iso": "2026-07-25",
+    "target_reader": "週末にレース予想を読みたい競馬ファン",
+    "goal": "本命・対抗・穴馬の根拠を簡潔に理解できるようにする",
+    "angle": "近走指数と専門スコア内訳を重視",
+    "tone": "落ち着いた敬語 / 数字や事実から話し始め、最後に結論を述べる / 断定しすぎず、材料が薄い場合は正直に伝える",
+    "confidence_level": "高",
+    "confidence_percent": 81,
+    "must_include": [
+      "本命の根拠",
+      "対抗の評価理由",
+      "穴馬または相手候補の評価",
+      "馬場や展開への言及"
+    ],
+    "avoid": [
+      "断定的な的中保証",
+      "過度な煽り表現",
+      "入力データにない事実"
+    ],
+    "status": "draft"
+  },
+  "metadata": {
+    "prediction_run_id": "index_llm_character_agent_v0_20260725_all_2026072504020110",
+    "agent_id": "index_llm_character_agent_v0",
+    "article_type": "character_prediction",
+    "character_key": "index_character",
+    "character_name": "野原 しすう",
+    "character_profile": {
+      "agent_id": "index_llm_character_agent_v0",
+      "agent_name": "Index LLM Character Agent v0",
+      "article_role": "指数を主軸に、他の専門スコアも読んで予想を組み立てる指数担当キャラクター",
+      "belief": "数字は嘘をつきません。でも、数字をどう読むかは、人によって変わります。",
+      "character_key": "index_character",
+      "character_name": "野原 しすう",
+      "nickname": "しすうちゃん",
+      "primary_axis": "index",
+      "speaking_style": [
+        "落ち着いた敬語",
+        "数字や事実から話し始め、最後に結論を述べる",
+        "断定しすぎず、材料が薄い場合は正直に伝える",
+        "指数を主軸にしつつ、展開・条件・血統・調教との噛み合いも見る"
+      ],
+      "weights": {
+        "condition_agent_v0": 0.1,
+        "index_agent_v0": 0.6,
+        "pace_agent_v0": 0.15,
+        "pedigree_agent_v0": 0.1,
+        "workout_agent_v0": 0.05
+      }
+    },
+    "agent_layer": "llm_character_prediction",
+    "max_budget_yen": 10000,
+    "odds_note": "オッズは取得時点の参考値です。記事公開後の直前オッズとは異なる可能性があります。"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "race_id": "2026070510020411",
+  "race_date": "2026-07-05",
+  "racecourse": "小倉",
+  "race_number": 11,
+  "race_name": "テレビ西日本賞北九州記念",
+  "start_time": "15:45",
+  "surface": "芝",
+  "distance": 1200,
+  "track_condition": "重",
+  "field_size": 13,
+  "race_highlight": "上位評価の差が大きくなく、能力比較が難しい一戦です。芝1200mの条件に合う馬をどこまで重視するかがポイントになります。",
+  "confidence": {
+    "score": 45,
+    "grade": "標準",
+    "reason": "中心候補のconfidenceと印全体の平均confidenceをもとに判定しました。買い目案も作成できます。"
+  },
+  "marks": [
+    {
+      "mark": "○",
+      "horse_number": 12,
+      "horse_name": "フリッカージャブ",
+      "reason": "総合評価は2位、スコア93.5で上位に入っています。評価材料は指数で1位評価、指数で上位評価です。指数面で上位評価も材料です。確認点は総合confidenceが0.44と高くはないです。"
+    },
+    {
+      "mark": "▲",
+      "horse_number": 7,
+      "horse_name": "デアヴェローチェ",
+      "reason": "総合評価は3位、スコア88.2で上位に入っています。評価材料は条件・指数で上位評価、5つの専門評価が利用可能です。指数面で上位評価、条件面で上位評価も材料です。確認点は総合confidenceが0.43と高くはないです。"
+    },
+    {
+      "mark": "△",
+      "horse_number": 1,
+      "horse_name": "ランフォーヴァウ",
+      "reason": "総合評価は4位、スコア87.5で上位に入っています。評価材料は展開・血統・調教で上位評価、5つの専門評価が利用可能です。展開面で上位評価、血統面で上位評価、調教面で上位評価も材料です。確認点は総合confidenceが0.36と高くはないです。"
+    },
+    {
+      "mark": "△",
+      "horse_number": 3,
+      "horse_name": "プロトポロス",
+      "reason": "総合評価は5位、スコア85.5で上位に入っています。評価材料は血統・調教で1位評価、展開・血統・調教で上位評価です。展開面で上位評価、血統面で上位評価、調教面で上位評価も材料です。確認点は総合confidenceが0.46と高くはないです。"
+    }
+  ],
+  "summary": "結論としてはフリッカージャブを中心に評価します。総合スコアと印順から軸候補として扱いますが、展開や馬場次第で相手候補の食い込みも見ておきたいレースです。主な相手はデアヴェローチェ、ランフォーヴァウ、プロトポロスです。最大の不安要素は、上位評価の信頼度が標準的で、決め手を絞り切りにくい点です。",
+  "bets": [
+    {
+      "bet_type": "ワイド",
+      "selections": [
+        {
+          "horse_number": 1,
+          "horse_name": "ランフォーヴァウ"
+        },
+        {
+          "horse_number": 7,
+          "horse_name": "デアヴェローチェ"
+        }
+      ],
+      "amount": 900,
+      "reason": "◎不在のため上位候補同士をワイドで薄く見るMVP買い目。",
+      "odds_reference": "対応する参考オッズは未取得です。買い目は予想印からの仮案です。"
+    },
+    {
+      "bet_type": "ワイド",
+      "selections": [
+        {
+          "horse_number": 1,
+          "horse_name": "ランフォーヴァウ"
+        },
+        {
+          "horse_number": 12,
+          "horse_name": "フリッカージャブ"
+        }
+      ],
+      "amount": 800,
+      "reason": "◎不在のため上位候補同士をワイドで薄く見るMVP買い目。",
+      "odds_reference": "対応する参考オッズは未取得です。買い目は予想印からの仮案です。"
+    },
+    {
+      "bet_type": "ワイド",
+      "selections": [
+        {
+          "horse_number": 7,
+          "horse_name": "デアヴェローチェ"
+        },
+        {
+          "horse_number": 12,
+          "horse_name": "フリッカージャブ"
+        }
+      ],
+      "amount": 800,
+      "reason": "◎不在のため上位候補同士をワイドで薄く見るMVP買い目。",
+      "odds_reference": "対応する参考オッズは未取得です。買い目は予想印からの仮案です。"
+    },
+    {
+      "bet_type": "三連複",
+      "selections": [
+        {
+          "horse_number": 1,
+          "horse_name": "ランフォーヴァウ"
+        },
+        {
+          "horse_number": 7,
+          "horse_name": "デアヴェローチェ"
+        },
+        {
+          "horse_number": 12,
+          "horse_name": "フリッカージャブ"
+        }
+      ],
+      "amount": 500,
+      "reason": "◎不在のため上位候補3頭の参考三連複候補。",
+      "odds_reference": "参考オッズ 74.2倍。取得時点: 2025-12-31 15:00:00。"
+    }
+  ],
+  "total_bet_amount": 3000,
+  "is_pass": false,
+  "pass_reason": "",
+  "metadata": {
+    "prediction_run_id": "supervisor_v0_1_1_20260101_20260708_20260713",
+    "agent_id": "supervisor_agent_v0",
+    "max_budget_yen": 10000,
+    "odds_note": "オッズは取得時点の参考値です。記事公開後の直前オッズとは異なる可能性があります。"
+  }
+}

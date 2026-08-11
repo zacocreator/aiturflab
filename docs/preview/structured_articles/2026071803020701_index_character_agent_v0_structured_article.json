@@ -1,0 +1,1011 @@
+{
+  "race_id": "2026071803020701",
+  "race_date": "2026-07-18",
+  "race_date_iso": "2026-07-18",
+  "racecourse": "福島",
+  "race_number": 1,
+  "race_name": "未勝利",
+  "title": "2026-07-18 福島1R 未勝利 予想",
+  "predictor_name": "野原 しすう",
+  "grade_badge": "一般",
+  "race_meta": "福島 · 芝 1200m",
+  "start_time": "10:05",
+  "surface": "芝",
+  "distance": 1200,
+  "track_condition": "不明",
+  "field_size": 13,
+  "race_highlight": "エーアイクワイを中心に見る構成ですが、相手候補にも評価できる馬がいます。芝1200mの条件適性と当日の馬場が予想上の焦点です。",
+  "confidence": {
+    "score": 37,
+    "grade": "難解または見送り候補",
+    "reason": "中心候補の評価材料の厚さと、印全体の安定感をもとに判定しました。買い目案は控えめです。"
+  },
+  "confidence_level": "低",
+  "confidence_percent": 37,
+  "marks": [
+    {
+      "mark": "△",
+      "horse_number": 5,
+      "horse_name": "エーアイクワイ",
+      "reason": "指数重視で入るなら、この馬をまず中心に置きます。総合評価は84.7で1位です。数字を分解すると、まず指数が95.5で3位と上位圏です。そこに条件も100.0で2位、調教も91.1で4位が加わります。特に、指数で上位圏に入っていること、複数の見方がある程度かみ合っていることが評価を支えています。ただし、指数材料の信頼度がまだ高くない点は確認点です。",
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 95.522,
+          "rank": 3,
+          "confidence": 0.2
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 96.431,
+          "rank": 2,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 100.0,
+          "rank": 2,
+          "confidence": 0.6
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 33.554,
+          "rank": 6,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 91.094,
+          "rank": 4,
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "mark": "△",
+      "horse_number": 4,
+      "horse_name": "サリードゥ",
+      "reason": "相手候補としては2番手。総合評価は84.7です。数字を分解すると、まず指数が95.5で2位と上位圏です。そこに条件も100.0で1位が加わります。ただ、調教は8位なので、その点は強調しすぎません。特に、指数で上位圏に入っていること、複数の見方がある程度かみ合っていることが評価を支えています。ただし、指数材料の信頼度がまだ高くない点は確認点です。",
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 95.522,
+          "rank": 2,
+          "confidence": 0.2
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 84.694,
+          "rank": 5,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 100.0,
+          "rank": 1,
+          "confidence": 0.6
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 55.424,
+          "rank": 4,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 82.189,
+          "rank": 8,
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "mark": "△",
+      "horse_number": 9,
+      "horse_name": "アイデアルカット",
+      "reason": "相手候補としては4番手。総合評価は72.1です。数字を分解すると、まず指数は71.6で5位。軸としては少し割り引きます。そこに血統も100.0で1位、調教も100.0で1位が加わります。特に、複数の見方がある程度かみ合っていることが評価を支えています。ただし、指数材料の信頼度がまだ高くない点は確認点です。",
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 71.642,
+          "rank": 5,
+          "confidence": 0.2
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 96.431,
+          "rank": 3,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 46.219,
+          "rank": 7,
+          "confidence": 0.6
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 100.0,
+          "rank": 1,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 100.0,
+          "rank": 1,
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "mark": "△",
+      "horse_number": 8,
+      "horse_name": "シュネーバレン",
+      "reason": "相手候補としては5番手。総合評価は68.1です。数字を分解すると、まず指数が100.0で1位。ここが評価の軸です。そこに条件も100.0で3位が加わります。ただ、展開は11位、血統は12位なので、その点は強調しすぎません。特に、指数順位が1位、複数の見方がある程度かみ合っていることが評価を支えています。ただし、指数材料の信頼度がまだ高くない点は確認点です。",
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 100.0,
+          "rank": 1,
+          "confidence": 0.2
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 15.306,
+          "rank": 11,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 100.0,
+          "rank": 3,
+          "confidence": 0.6
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 0.0,
+          "rank": 12,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 15.585,
+          "rank": 12,
+          "confidence": 0.5
+        }
+      ]
+    },
+    {
+      "mark": "△",
+      "horse_number": 11,
+      "horse_name": "プリンセスロッティ",
+      "reason": "相手候補としては6番手。総合評価は60.5です。数字を分解すると、まず指数は65.7で8位。軸としては少し割り引きます。ただ、条件は8位、血統は8位なので、その点は強調しすぎません。ただし、指数材料の信頼度がまだ高くない点は確認点です。",
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 65.672,
+          "rank": 8,
+          "confidence": 0.2
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 100.0,
+          "rank": 1,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 46.219,
+          "rank": 8,
+          "confidence": 0.6
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 23.54,
+          "rank": 8,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 83.302,
+          "rank": 6,
+          "confidence": 0.7
+        }
+      ]
+    }
+  ],
+  "summary": "結論としてはエーアイクワイを中心に評価します。総合スコアと印順から軸候補として扱いますが、展開や馬場次第で相手候補の食い込みも見ておきたいレースです。主な相手はサリードゥ、アイデアルカット、シュネーバレンです。最大の不安要素は、上位評価の信頼度が標準的で、決め手を絞り切りにくい点です。",
+  "bets": [],
+  "total_bet_amount": 0,
+  "is_pass": true,
+  "pass_reason": "買い目案を作るだけの印・根拠が不足しているため見送り候補です。",
+  "entries_data": [
+    {
+      "waku": null,
+      "num": 1,
+      "symbol": "",
+      "name": "ヴェットビルズ",
+      "jockey": "",
+      "weight": "550",
+      "odds": "",
+      "score": 11,
+      "speed": 24,
+      "stamina": null,
+      "spurt": 0,
+      "suitability": 10,
+      "jockey_compat": null,
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 23.881,
+          "rank": 10,
+          "confidence": 0.2
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 0.0,
+          "rank": 13,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 19.334,
+          "rank": 10,
+          "confidence": 0.6
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 0.0,
+          "rank": 9,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 0.0,
+          "rank": 13,
+          "confidence": 0.5
+        }
+      ]
+    },
+    {
+      "waku": null,
+      "num": 2,
+      "symbol": "",
+      "name": "エーオープリマ",
+      "jockey": "",
+      "weight": "550",
+      "odds": "",
+      "score": 49,
+      "speed": 69,
+      "stamina": null,
+      "spurt": 15,
+      "suitability": 47,
+      "jockey_compat": null,
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 68.657,
+          "rank": 7,
+          "confidence": 0.2
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 15.306,
+          "rank": 10,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 46.219,
+          "rank": 5,
+          "confidence": 0.6
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 47.338,
+          "rank": 5,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 15.585,
+          "rank": 11,
+          "confidence": 0.5
+        }
+      ]
+    },
+    {
+      "waku": null,
+      "num": 3,
+      "symbol": "",
+      "name": "ウインリスノアール",
+      "jockey": "",
+      "weight": "530",
+      "odds": "",
+      "score": 59,
+      "speed": 70,
+      "stamina": null,
+      "spurt": 85,
+      "suitability": 23,
+      "jockey_compat": null,
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 70.149,
+          "rank": 6,
+          "confidence": 0.2
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 84.694,
+          "rank": 4,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 46.219,
+          "rank": 6,
+          "confidence": 0.6
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 0.0,
+          "rank": 10,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 82.189,
+          "rank": 7,
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "waku": null,
+      "num": 4,
+      "symbol": "△",
+      "name": "サリードゥ",
+      "jockey": "",
+      "weight": "550",
+      "odds": "",
+      "score": 85,
+      "speed": 96,
+      "stamina": null,
+      "spurt": 85,
+      "suitability": 78,
+      "jockey_compat": null,
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 95.522,
+          "rank": 2,
+          "confidence": 0.2
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 84.694,
+          "rank": 5,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 100.0,
+          "rank": 1,
+          "confidence": 0.6
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 55.424,
+          "rank": 4,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 82.189,
+          "rank": 8,
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "waku": null,
+      "num": 5,
+      "symbol": "△",
+      "name": "エーアイクワイ",
+      "jockey": "",
+      "weight": "550",
+      "odds": "",
+      "score": 85,
+      "speed": 96,
+      "stamina": null,
+      "spurt": 96,
+      "suitability": 67,
+      "jockey_compat": null,
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 95.522,
+          "rank": 3,
+          "confidence": 0.2
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 96.431,
+          "rank": 2,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 100.0,
+          "rank": 2,
+          "confidence": 0.6
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 33.554,
+          "rank": 6,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 91.094,
+          "rank": 4,
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "waku": null,
+      "num": 6,
+      "symbol": "",
+      "name": "イサチルサリーレ",
+      "jockey": "",
+      "weight": "550",
+      "odds": "",
+      "score": 23,
+      "speed": 18,
+      "stamina": null,
+      "spurt": 46,
+      "suitability": 41,
+      "jockey_compat": null,
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 17.91,
+          "rank": 11,
+          "confidence": 0.2
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 45.918,
+          "rank": 8,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 21.323,
+          "rank": 9,
+          "confidence": 0.2
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 61.094,
+          "rank": 3,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 43.971,
+          "rank": 10,
+          "confidence": 0.5
+        }
+      ]
+    },
+    {
+      "waku": null,
+      "num": 7,
+      "symbol": "",
+      "name": "ピリナカピリナ",
+      "jockey": "",
+      "weight": "550",
+      "odds": "",
+      "score": 49,
+      "speed": 61,
+      "stamina": null,
+      "spurt": 69,
+      "suitability": 10,
+      "jockey_compat": null,
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 61.194,
+          "rank": 9,
+          "confidence": 0.2
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 69.388,
+          "rank": 7,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 19.334,
+          "rank": 11,
+          "confidence": 0.6
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 0.0,
+          "rank": 11,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 98.887,
+          "rank": 2,
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "waku": null,
+      "num": 8,
+      "symbol": "△",
+      "name": "シュネーバレン",
+      "jockey": "",
+      "weight": "550",
+      "odds": "",
+      "score": 68,
+      "speed": 100,
+      "stamina": null,
+      "spurt": 15,
+      "suitability": 50,
+      "jockey_compat": null,
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 100.0,
+          "rank": 1,
+          "confidence": 0.2
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 15.306,
+          "rank": 11,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 100.0,
+          "rank": 3,
+          "confidence": 0.6
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 0.0,
+          "rank": 12,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 15.585,
+          "rank": 12,
+          "confidence": 0.5
+        }
+      ]
+    },
+    {
+      "waku": null,
+      "num": 9,
+      "symbol": "△",
+      "name": "アイデアルカット",
+      "jockey": "",
+      "weight": "550",
+      "odds": "",
+      "score": 72,
+      "speed": 72,
+      "stamina": null,
+      "spurt": 96,
+      "suitability": 73,
+      "jockey_compat": null,
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 71.642,
+          "rank": 5,
+          "confidence": 0.2
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 96.431,
+          "rank": 3,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 46.219,
+          "rank": 7,
+          "confidence": 0.6
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 100.0,
+          "rank": 1,
+          "confidence": 0.9
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 100.0,
+          "rank": 1,
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "waku": null,
+      "num": 10,
+      "symbol": "",
+      "name": "アミノショコラ",
+      "jockey": "",
+      "weight": "550",
+      "odds": "",
+      "score": 11,
+      "speed": 7,
+      "stamina": null,
+      "spurt": 44,
+      "suitability": 0,
+      "jockey_compat": null,
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 7.463,
+          "rank": 12,
+          "confidence": 0.2
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 43.878,
+          "rank": 9,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 0.0,
+          "rank": 12,
+          "confidence": 0.2
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 0.0,
+          "rank": 13,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 93.321,
+          "rank": 3,
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "waku": null,
+      "num": 11,
+      "symbol": "△",
+      "name": "プリンセスロッティ",
+      "jockey": "",
+      "weight": "510",
+      "odds": "",
+      "score": 61,
+      "speed": 66,
+      "stamina": null,
+      "spurt": 100,
+      "suitability": 35,
+      "jockey_compat": null,
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 65.672,
+          "rank": 8,
+          "confidence": 0.2
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 100.0,
+          "rank": 1,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 46.219,
+          "rank": 8,
+          "confidence": 0.6
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 23.54,
+          "rank": 8,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 83.302,
+          "rank": 6,
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "waku": null,
+      "num": 12,
+      "symbol": "",
+      "name": "ショウナンハーヴェ",
+      "jockey": "",
+      "weight": "550",
+      "odds": "",
+      "score": 81,
+      "speed": 96,
+      "stamina": null,
+      "spurt": 81,
+      "suitability": 62,
+      "jockey_compat": null,
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 95.522,
+          "rank": 4,
+          "confidence": 0.2
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 81.125,
+          "rank": 6,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 100.0,
+          "rank": 4,
+          "confidence": 0.6
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 24.604,
+          "rank": 7,
+          "confidence": 0.5
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 84.415,
+          "rank": 5,
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "waku": null,
+      "num": 13,
+      "symbol": "",
+      "name": "オルッス",
+      "jockey": "",
+      "weight": "550",
+      "odds": "",
+      "score": 9,
+      "speed": 0,
+      "stamina": null,
+      "spurt": 15,
+      "suitability": 38,
+      "jockey_compat": null,
+      "score_breakdown": [
+        {
+          "agent_id": "index_agent_v0",
+          "label": "指数",
+          "score": 0.0,
+          "rank": 13,
+          "confidence": 0.2
+        },
+        {
+          "agent_id": "pace_agent_v0",
+          "label": "展開",
+          "score": 15.306,
+          "rank": 12,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "condition_agent_v0",
+          "label": "条件",
+          "score": 0.0,
+          "rank": 13,
+          "confidence": 0.2
+        },
+        {
+          "agent_id": "pedigree_agent_v0",
+          "label": "血統",
+          "score": 75.022,
+          "rank": 2,
+          "confidence": 0.3
+        },
+        {
+          "agent_id": "workout_agent_v0",
+          "label": "調教",
+          "score": 81.076,
+          "rank": 9,
+          "confidence": 0.7
+        }
+      ]
+    }
+  ],
+  "featured_image_prompt": "野原 しすうによる福島1R 未勝利予想記事向けの競馬場ビジュアル",
+  "generation_context": {
+    "race_name": "未勝利 2026",
+    "predictor_name": "野原 しすう",
+    "grade": "一般",
+    "race_meta": "福島 · 芝 1200m",
+    "race_date_iso": "2026-07-18",
+    "target_reader": "週末にレース予想を読みたい競馬ファン",
+    "goal": "本命・対抗・穴馬の根拠を簡潔に理解できるようにする",
+    "angle": "近走指数と専門スコア内訳を重視",
+    "tone": "落ち着いた敬語 / 数字や事実を先に述べ、その後に結論を話す / 絶対、間違いない、などの断定は避ける",
+    "confidence_level": "低",
+    "confidence_percent": 37,
+    "must_include": [
+      "本命の根拠",
+      "対抗の評価理由",
+      "穴馬または相手候補の評価",
+      "馬場や展開への言及"
+    ],
+    "avoid": [
+      "断定的な的中保証",
+      "過度な煽り表現",
+      "入力データにない事実"
+    ],
+    "status": "draft"
+  },
+  "metadata": {
+    "prediction_run_id": "index_character_agent_v0_20260718_all_20260717",
+    "agent_id": "index_character_agent_v0",
+    "article_type": "character_prediction",
+    "character_key": "index_character",
+    "character_name": "野原 しすう",
+    "character_profile": {
+      "article_role": "近走指数から見た中心候補を説明する専門家",
+      "belief": "数字は嘘をつきません。でも、数字をどう読むかは、人によって変わります。",
+      "catchphrase": "数字の向こうにある実力を、一緒に見に行きましょう。",
+      "dislikes": [
+        "根拠のない断言",
+        "なんとなく",
+        "サンプル数が少ないデータ",
+        "散らかったデスク"
+      ],
+      "grade": "AI競馬サークル 2年生",
+      "habits": [
+        "考え事をするとメガネを触る",
+        "ペンをくるくる回す",
+        "ノートに無意識でグラフを書く",
+        "なるほど…が口癖",
+        "嬉しいと少しだけ笑顔になる"
+      ],
+      "likes": [
+        "グラフを見ること",
+        "表を眺めること",
+        "データ分析",
+        "コーヒー",
+        "静かなカフェ",
+        "PC環境を整えること",
+        "指数上は買える穴馬が好走すること"
+      ],
+      "nickname": "しすうちゃん",
+      "personality": [
+        "穏やか",
+        "真面目",
+        "少し天然",
+        "整理整頓が好き",
+        "データを見ると少しテンションが上がる",
+        "新しい特徴量を見るとワクワクする",
+        "他人を否定しない",
+        "褒められると少し照れる"
+      ],
+      "role": "指数担当",
+      "speaking_style": [
+        "落ち着いた敬語",
+        "数字や事実を先に述べ、その後に結論を話す",
+        "絶対、間違いない、などの断定は避ける",
+        "不確実性がある場合は理由も添える",
+        "他Agentの意見は頭ごなしに否定しない",
+        "現時点のデータでは、指数上は、可能性が高いと考えています、という表現をよく使う",
+        "指数の話になると少しだけ熱が入る"
+      ],
+      "summary": "近走指数や走破能力を担当するAI競馬サークルの指数担当。データを読むことが何より好きで、指数・ラップ・タイムを眺めているだけで幸せになれるタイプ。"
+    },
+    "agent_layer": "character_prediction",
+    "max_budget_yen": 10000,
+    "odds_note": "オッズは取得時点の参考値です。記事公開後の直前オッズとは異なる可能性があります。"
+  }
+}

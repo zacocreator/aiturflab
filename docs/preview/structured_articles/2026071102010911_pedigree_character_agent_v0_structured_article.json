@@ -1,0 +1,94 @@
+{
+  "race_id": "2026071102010911",
+  "race_date": "2026-07-11",
+  "racecourse": "函館",
+  "race_number": 11,
+  "race_name": "五稜郭ステークス",
+  "start_time": "15:20",
+  "surface": "芝",
+  "distance": 1800,
+  "track_condition": "稍重",
+  "field_size": 13,
+  "race_highlight": "上位評価の差が大きくなく、能力比較が難しい一戦です。芝1800mの条件に合う馬をどこまで重視するかがポイントになります。",
+  "confidence": {
+    "score": 76,
+    "grade": "有力",
+    "reason": "本命候補のconfidenceと印全体の平均confidenceをもとに判定しました。買い目案も作成できます。"
+  },
+  "marks": [
+    {
+      "mark": "◎",
+      "horse_number": 8,
+      "horse_name": "インヴォーグ",
+      "reason": "総合評価は1位、スコア81.3で上位に入っています。評価材料はpedigree_top3=3、複数Agentの一致度が0.60です。"
+    },
+    {
+      "mark": "○",
+      "horse_number": 11,
+      "horse_name": "ソリダリティ",
+      "reason": "総合評価は2位、スコア79.5で上位に入っています。評価材料はpedigree_rank=1、キャラクター予想confidenceが0.78です。"
+    },
+    {
+      "mark": "△",
+      "horse_number": 13,
+      "horse_name": "ピンクジン",
+      "reason": "総合評価は3位、スコア73.9で上位に入っています。評価材料は複数Agentの一致度が0.40、キャラクター予想confidenceが0.84です。"
+    },
+    {
+      "mark": "△",
+      "horse_number": 10,
+      "horse_name": "ウイントレメンデス",
+      "reason": "総合評価は4位、スコア71.6で上位に入っています。評価材料は複数Agentの一致度が0.40、キャラクター予想confidenceが0.84です。"
+    },
+    {
+      "mark": "△",
+      "horse_number": 5,
+      "horse_name": "ミッキージュエリー",
+      "reason": "総合評価は5位、スコア65.7で上位に入っています。評価材料はキャラクター予想confidenceが0.79です。"
+    },
+    {
+      "mark": "△",
+      "horse_number": 2,
+      "horse_name": "アイスグリーン",
+      "reason": "総合評価は6位、スコア61.4で上位に入っています。評価材料はキャラクター予想confidenceが0.74です。"
+    }
+  ],
+  "summary": "結論としてはインヴォーグを中心に評価します。総合スコアと印順から軸候補として扱いますが、展開や馬場次第で相手候補の食い込みも見ておきたいレースです。主な相手はソリダリティ、ピンクジン、ウイントレメンデスです。不安要素は、過去走や条件材料が薄い馬が含まれる点です。",
+  "bets": [
+    {
+      "bet_type": "単勝",
+      "selections": [
+        {
+          "horse_number": 8,
+          "horse_name": "インヴォーグ"
+        }
+      ],
+      "amount": 3000,
+      "reason": "本命馬を単勝で押さえる買い目。"
+    },
+    {
+      "bet_type": "複勝",
+      "selections": [
+        {
+          "horse_number": 8,
+          "horse_name": "インヴォーグ"
+        }
+      ],
+      "amount": 4000,
+      "reason": "本命馬の複勝でリスクを抑える買い目。"
+    }
+  ],
+  "total_bet_amount": 7000,
+  "is_pass": false,
+  "pass_reason": "",
+  "metadata": {
+    "prediction_run_id": "pedigree_character_agent_v0_flow_test_2026071102010911_20260716",
+    "agent_id": "pedigree_character_agent_v0",
+    "article_type": "character_prediction",
+    "character_key": "pedigree_character",
+    "character_name": "血統担当（仮）",
+    "agent_layer": "character_prediction",
+    "max_budget_yen": 10000,
+    "odds_note": "オッズは取得時点の参考値です。記事公開後の直前オッズとは異なる可能性があります。"
+  }
+}

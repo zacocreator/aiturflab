@@ -1,0 +1,197 @@
+﻿{
+  "race_id": "2026071102010911",
+  "snapshot": {
+    "quick_result_snapshot_id": "quick_result_2026071102010911_0B12_20260713151404",
+    "race_id": "2026071102010911",
+    "source_name": "JRA-VAN 0B12",
+    "source_url": null,
+    "captured_at": "2026-07-13 15:14:04.4751128",
+    "status": "parsed",
+    "note": "JRA-VAN realtime quick race result. Stored separately from Core results/payouts.",
+    "raw_payload_json": "{\"dataspec\":\"0B12\",\"race_id\":\"2026071102010911\",\"race_count\":1,\"entry_count\":13,\"result_count\":13,\"payout_count\":8,\"source_record_types\":[\"RA\",\"SE\",\"HR\"]}",
+    "created_at": "2026-07-13 15:14:04.4751128",
+    "updated_at": "2026-07-13 15:14:04.4751128"
+  },
+  "runners": [
+    {
+      "horse_no": 1,
+      "horse_id": "2021101485",
+      "horse_name": "カテリーナ",
+      "finish_position": 1,
+      "finish_position_raw": "1",
+      "popularity": 2,
+      "win_odds": 4.5,
+      "status": "0"
+    },
+    {
+      "horse_no": 3,
+      "horse_id": "2022102982",
+      "horse_name": "ダンツファイター",
+      "finish_position": 2,
+      "finish_position_raw": "2",
+      "popularity": 3,
+      "win_odds": 4.8,
+      "status": "0"
+    },
+    {
+      "horse_no": 2,
+      "horse_id": "2020103354",
+      "horse_name": "アイスグリーン",
+      "finish_position": 3,
+      "finish_position_raw": "3",
+      "popularity": 8,
+      "win_odds": 47.1,
+      "status": "0"
+    },
+    {
+      "horse_no": 6,
+      "horse_id": "2022105801",
+      "horse_name": "ショウナンサムデイ",
+      "finish_position": 4,
+      "finish_position_raw": "4",
+      "popularity": 7,
+      "win_odds": 18.4,
+      "status": "0"
+    },
+    {
+      "horse_no": 13,
+      "horse_id": "2020106966",
+      "horse_name": "ピンクジン",
+      "finish_position": 5,
+      "finish_position_raw": "5",
+      "popularity": 9,
+      "win_odds": 59.7,
+      "status": "0"
+    },
+    {
+      "horse_no": 8,
+      "horse_id": "2022104145",
+      "horse_name": "インヴォーグ",
+      "finish_position": 6,
+      "finish_position_raw": "6",
+      "popularity": 4,
+      "win_odds": 5.1,
+      "status": "0"
+    },
+    {
+      "horse_no": 7,
+      "horse_id": "2022101230",
+      "horse_name": "インパクトシー",
+      "finish_position": 7,
+      "finish_position_raw": "7",
+      "popularity": 1,
+      "win_odds": 3.5,
+      "status": "0"
+    },
+    {
+      "horse_no": 12,
+      "horse_id": "2021105412",
+      "horse_name": "ウィープディライト",
+      "finish_position": 8,
+      "finish_position_raw": "8",
+      "popularity": 12,
+      "win_odds": 77.2,
+      "status": "0"
+    },
+    {
+      "horse_no": 10,
+      "horse_id": "2021106193",
+      "horse_name": "ウイントレメンデス",
+      "finish_position": 9,
+      "finish_position_raw": "9",
+      "popularity": 6,
+      "win_odds": 11.9,
+      "status": "0"
+    },
+    {
+      "horse_no": 5,
+      "horse_id": "2022103245",
+      "horse_name": "ミッキージュエリー",
+      "finish_position": 10,
+      "finish_position_raw": "10",
+      "popularity": 5,
+      "win_odds": 8.4,
+      "status": "0"
+    },
+    {
+      "horse_no": 4,
+      "horse_id": "2021102256",
+      "horse_name": "ノーブルスカイ",
+      "finish_position": 11,
+      "finish_position_raw": "11",
+      "popularity": 13,
+      "win_odds": 77.8,
+      "status": "0"
+    },
+    {
+      "horse_no": 9,
+      "horse_id": "2022105777",
+      "horse_name": "ドゥカート",
+      "finish_position": 12,
+      "finish_position_raw": "12",
+      "popularity": 10,
+      "win_odds": 61.4,
+      "status": "0"
+    },
+    {
+      "horse_no": 11,
+      "horse_id": "2019105462",
+      "horse_name": "ソリダリティ",
+      "finish_position": 13,
+      "finish_position_raw": "13",
+      "popularity": 11,
+      "win_odds": 73.4,
+      "status": "0"
+    }
+  ],
+  "payouts": [
+    {
+      "bet_type": "EXACTA",
+      "selection_key": "01|03",
+      "payout": 2200,
+      "popularity": null
+    },
+    {
+      "bet_type": "PLACE",
+      "selection_key": "01",
+      "payout": 190,
+      "popularity": null
+    },
+    {
+      "bet_type": "PLACE",
+      "selection_key": "02",
+      "payout": 690,
+      "popularity": null
+    },
+    {
+      "bet_type": "PLACE",
+      "selection_key": "03",
+      "payout": 190,
+      "popularity": null
+    },
+    {
+      "bet_type": "QUINELLA",
+      "selection_key": "01|03",
+      "payout": 1110,
+      "popularity": null
+    },
+    {
+      "bet_type": "TRIFECTA",
+      "selection_key": "01|03|02",
+      "payout": 32140,
+      "popularity": null
+    },
+    {
+      "bet_type": "TRIO",
+      "selection_key": "01|02|03",
+      "payout": 8740,
+      "popularity": null
+    },
+    {
+      "bet_type": "WIN",
+      "selection_key": "01",
+      "payout": 450,
+      "popularity": null
+    }
+  ]
+}

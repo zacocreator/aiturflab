@@ -1,0 +1,81 @@
+{
+  "article": {
+    "article_id": "quick_review_article_2026070510020403_b58f7c46",
+    "article_generation_run_id": "quick_review_article_v0_1_0_2026070510020403_20260713004030",
+    "race_id": "2026070510020403",
+    "prediction_run_id": "prediction_v0_1_0_20210101_20260708_20260708105248",
+    "article_type": "quick_review",
+    "title": "2026-07-05 Kokura 3R UNKNOWN RACE 速報振り返り",
+    "summary": "速報判定: 本命は着順なし。印内から1頭が3着以内。",
+    "body_markdown": "# 2026-07-05 Kokura 3R UNKNOWN RACE 速報振り返り\n\n芝 2000m / 馬場 重\n\n## 速報判定\n本命は速報上では着順なし。印を打った馬からは1頭が3着以内に入りました。\n\n## 予想印と速報結果\n- ◎ カトマンズゴールド: 速報着順なし / 人気 1 / 単勝 2.9 / strength 76.5 / value -5.0\n- ○ タイセイアビオン: 速報3着 / 人気 9 / 単勝 43.7 / strength 69.2 / value 8.8\n- △ ノヴァレジーナ: 速報9着 / 人気 13 / 単勝 72.9 / strength 68.6 / value -7.0\n- △ ティタノマキア: 速報8着 / 人気 2 / 単勝 4.1 / strength 67.1 / value -8.0\n\n## レース上位\n- 1着: アオイハルカ (馬番 5, 人気 8, 単勝 39.3)\n- 2着: ベルトナリテ (馬番 12, 人気 16, 単勝 160.9)\n- 3着: タイセイアビオン (馬番 6, 人気 9, 単勝 43.7)\n- 4着: ウィスカーパッド (馬番 4, 人気 3, 単勝 4.5)\n- 5着: クラリノ (馬番 8, 人気 14, 単勝 118.2)\n\n## 速報払戻\n- WIN 05: 3,930円\n- PLACE 05: 1,330円\n- PLACE 06: 1,060円\n- PLACE 12: 2,190円\n- QUINELLA 05|12: 232,680円\n- EXACTA 05|12: 322,040円\n- TRIO 05|06|12: 759,520円\n- TRIFECTA 05|12|06: 6,681,340円\n\n## ひとこと\nカトマンズゴールドは速報上では着順なしでした。取消・除外などの可能性もあるため、正式結果で再確認します。\n\n※この振り返りはJRA-VAN速報系データをもとにした暫定判定です。正式な検証は、後日Core DBの正式結果更新後に行います。",
+    "status": "draft",
+    "article_version": "quick_review_article_v0.1.0",
+    "source_prediction_version": "prediction_v0.1.0",
+    "source_feature_version": "feature_v0.1.0",
+    "generated_at": "2026-07-13T00:40:30.009459+00:00",
+    "created_at": "2026-07-13T00:40:30.009459+00:00",
+    "updated_at": "2026-07-13T00:40:30.009459+00:00"
+  },
+  "sections": [
+    {
+      "article_section_id": "5e80c5a0-ae11-4c74-a38e-3b0312e187d5",
+      "article_id": "quick_review_article_2026070510020403_b58f7c46",
+      "section_order": 1,
+      "section_type": "quick_result_summary",
+      "heading": "速報判定",
+      "content_markdown": "速報判定: 本命は着順なし。印内から1頭が3着以内。",
+      "source_agent_id": "quick_review",
+      "source_horse_id": "2023103367",
+      "created_at": "2026-07-13T00:40:30.009459+00:00",
+      "updated_at": "2026-07-13T00:40:30.009459+00:00"
+    },
+    {
+      "article_section_id": "e24f126b-5690-4377-8f80-11e224c3af17",
+      "article_id": "quick_review_article_2026070510020403_b58f7c46",
+      "section_order": 2,
+      "section_type": "quick_mark_results",
+      "heading": "予想印と速報結果",
+      "content_markdown": "- ◎ カトマンズゴールド: 速報着順なし / 人気 1 / 単勝 2.9\n- ○ タイセイアビオン: 速報3着 / 人気 9 / 単勝 43.7\n- △ ノヴァレジーナ: 速報9着 / 人気 13 / 単勝 72.9\n- △ ティタノマキア: 速報8着 / 人気 2 / 単勝 4.1",
+      "source_agent_id": "quick_review",
+      "source_horse_id": null,
+      "created_at": "2026-07-13T00:40:30.009459+00:00",
+      "updated_at": "2026-07-13T00:40:30.009459+00:00"
+    },
+    {
+      "article_section_id": "8c7f48bb-c25c-4ed8-b5b0-54afe6cdb0ca",
+      "article_id": "quick_review_article_2026070510020403_b58f7c46",
+      "section_order": 3,
+      "section_type": "quick_top_finishers",
+      "heading": "レース上位",
+      "content_markdown": "- 1着: アオイハルカ (馬番 5, 人気 8, 単勝 39.3)\n- 2着: ベルトナリテ (馬番 12, 人気 16, 単勝 160.9)\n- 3着: タイセイアビオン (馬番 6, 人気 9, 単勝 43.7)\n- 4着: ウィスカーパッド (馬番 4, 人気 3, 単勝 4.5)\n- 5着: クラリノ (馬番 8, 人気 14, 単勝 118.2)",
+      "source_agent_id": "quick_review",
+      "source_horse_id": null,
+      "created_at": "2026-07-13T00:40:30.009459+00:00",
+      "updated_at": "2026-07-13T00:40:30.009459+00:00"
+    },
+    {
+      "article_section_id": "69fbece3-a201-407d-9f39-99303230e662",
+      "article_id": "quick_review_article_2026070510020403_b58f7c46",
+      "section_order": 4,
+      "section_type": "quick_payouts",
+      "heading": "速報払戻",
+      "content_markdown": "- EXACTA 05|12: 322,040円\n- PLACE 05: 1,330円\n- PLACE 06: 1,060円\n- PLACE 12: 2,190円\n- QUINELLA 05|12: 232,680円\n- TRIFECTA 05|12|06: 6,681,340円\n- TRIO 05|06|12: 759,520円\n- WIN 05: 3,930円",
+      "source_agent_id": "quick_review",
+      "source_horse_id": null,
+      "created_at": "2026-07-13T00:40:30.009459+00:00",
+      "updated_at": "2026-07-13T00:40:30.009459+00:00"
+    },
+    {
+      "article_section_id": "279e4a0e-99e9-4cbd-a8ed-c2dfe985f4fe",
+      "article_id": "quick_review_article_2026070510020403_b58f7c46",
+      "section_order": 5,
+      "section_type": "quick_disclaimer",
+      "heading": "注意書き",
+      "content_markdown": "この振り返りはJRA-VAN速報系データをもとにした暫定判定です。正式な検証は、後日Core DBの正式結果更新後に行います。",
+      "source_agent_id": "quick_review",
+      "source_horse_id": null,
+      "created_at": "2026-07-13T00:40:30.009459+00:00",
+      "updated_at": "2026-07-13T00:40:30.009459+00:00"
+    }
+  ]
+}

@@ -1,0 +1,403 @@
+{
+  "race_id": "2026071902011207",
+  "race_date": "2026-07-19",
+  "race_date_iso": "2026-07-19",
+  "racecourse": "函館",
+  "race_number": 7,
+  "race_name": "1勝クラス",
+  "title": "2026-07-19 函館7R 1勝クラス 予想",
+  "predictor_name": "野原 しすう",
+  "grade_badge": "一般",
+  "race_meta": "函館 · ダート 1700m",
+  "start_time": "13:10",
+  "surface": "ダート",
+  "distance": 1700,
+  "track_condition": "不明",
+  "field_size": 14,
+  "race_highlight": "プリンセスアツコを中心に見る構成ですが、相手候補にも評価できる馬がいます。ダート1700mの条件適性と当日の馬場が予想上の焦点です。",
+  "confidence": {
+    "score": 82,
+    "grade": "強く勝負したい",
+    "reason": "本命候補の評価材料の厚さと、印全体の安定感をもとに判定しました。買い目案も作成できます。"
+  },
+  "confidence_level": "高",
+  "confidence_percent": 82,
+  "marks": [
+    {
+      "mark": "◎",
+      "horse_number": 4,
+      "horse_name": "プリンセスアツコ",
+      "reason": "指数重視で入るなら、この馬をまず中心に置きます。総合評価は99.0で1位です。特に評価を支えているのは、指数が1位、条件適性が1位です。ただし確認点は、展開評価が中位です。",
+      "score_breakdown": []
+    },
+    {
+      "mark": "○",
+      "horse_number": 6,
+      "horse_name": "ビーチイン",
+      "reason": "相手候補としては2番手。総合評価は90.8です。特に評価を支えているのは、指数が2位、条件適性が2位です。ただし確認点は、展開評価が非常に低い点です。",
+      "score_breakdown": []
+    },
+    {
+      "mark": "▲",
+      "horse_number": 9,
+      "horse_name": "ミリオンアップ",
+      "reason": "相手候補としては3番手。総合評価は83.7です。特に評価を支えているのは、指数が3位、血統評価が2位です。ただし確認点は、調教材料が不足している点です。",
+      "score_breakdown": []
+    },
+    {
+      "mark": "△",
+      "horse_number": 3,
+      "horse_name": "ゴールドヴィーナス",
+      "reason": "相手候補としては4番手。総合評価は76.5です。特に評価を支えているのは、展開評価が1位、指数が4位です。ただし確認点は、調教材料が不足している点です。",
+      "score_breakdown": []
+    },
+    {
+      "mark": "△",
+      "horse_number": 2,
+      "horse_name": "ライラックデューン",
+      "reason": "相手候補としては5番手。総合評価は70.4です。特に評価を支えているのは、展開評価が2位、調教材料が3位です。ただし確認点は、指数が10位と低い点です。",
+      "score_breakdown": []
+    },
+    {
+      "mark": "△",
+      "horse_number": 11,
+      "horse_name": "ストラニエーロ",
+      "reason": "相手候補としては6番手。総合評価は63.2です。特に評価を支えているのは、血統評価が1位、調教材料が2位です。ただし確認点は、指数が8位です。",
+      "score_breakdown": []
+    },
+    {
+      "mark": "☆",
+      "horse_number": 7,
+      "horse_name": "ジーティーアリア",
+      "reason": "相手候補としては7番手。総合評価は56.1です。特に評価を支えているのは、調教材料が1位です。ただし確認点は、指数が11位です。",
+      "score_breakdown": []
+    }
+  ],
+  "summary": "結論としてはプリンセスアツコを中心に評価します。総合スコアと印順から軸候補として扱いますが、展開や馬場次第で相手候補の食い込みも見ておきたいレースです。主な相手はビーチイン、ミリオンアップ、ゴールドヴィーナスです。不安要素は、過去走や条件材料が薄い馬が含まれる点です。",
+  "bets": [
+    {
+      "bet_type": "ワイド",
+      "selections": [
+        {
+          "horse_number": 3,
+          "horse_name": "ゴールドヴィーナス"
+        },
+        {
+          "horse_number": 4,
+          "horse_name": "プリンセスアツコ"
+        }
+      ],
+      "amount": 1600,
+      "reason": "本命を軸に、相手候補を広めに拾うワイド。オッズは取得時点の参考値です。",
+      "odds_reference": "対応する参考オッズは未取得です。買い目は予想印からの仮案です。"
+    },
+    {
+      "bet_type": "ワイド",
+      "selections": [
+        {
+          "horse_number": 4,
+          "horse_name": "プリンセスアツコ"
+        },
+        {
+          "horse_number": 6,
+          "horse_name": "ビーチイン"
+        }
+      ],
+      "amount": 1200,
+      "reason": "本命を軸に、相手候補を広めに拾うワイド。オッズは取得時点の参考値です。",
+      "odds_reference": "対応する参考オッズは未取得です。買い目は予想印からの仮案です。"
+    },
+    {
+      "bet_type": "ワイド",
+      "selections": [
+        {
+          "horse_number": 4,
+          "horse_name": "プリンセスアツコ"
+        },
+        {
+          "horse_number": 7,
+          "horse_name": "ジーティーアリア"
+        }
+      ],
+      "amount": 1200,
+      "reason": "本命を軸に、相手候補を広めに拾うワイド。オッズは取得時点の参考値です。",
+      "odds_reference": "対応する参考オッズは未取得です。買い目は予想印からの仮案です。"
+    },
+    {
+      "bet_type": "ワイド",
+      "selections": [
+        {
+          "horse_number": 4,
+          "horse_name": "プリンセスアツコ"
+        },
+        {
+          "horse_number": 9,
+          "horse_name": "ミリオンアップ"
+        }
+      ],
+      "amount": 1200,
+      "reason": "本命を軸に、相手候補を広めに拾うワイド。オッズは取得時点の参考値です。",
+      "odds_reference": "対応する参考オッズは未取得です。買い目は予想印からの仮案です。"
+    },
+    {
+      "bet_type": "ワイド",
+      "selections": [
+        {
+          "horse_number": 6,
+          "horse_name": "ビーチイン"
+        },
+        {
+          "horse_number": 9,
+          "horse_name": "ミリオンアップ"
+        }
+      ],
+      "amount": 1200,
+      "reason": "本命以外の上位評価も接近しているため、対抗と単穴の組み合わせも押さえます。",
+      "odds_reference": "対応する参考オッズは未取得です。買い目は予想印からの仮案です。"
+    },
+    {
+      "bet_type": "馬連",
+      "selections": [
+        {
+          "horse_number": 4,
+          "horse_name": "プリンセスアツコ"
+        },
+        {
+          "horse_number": 6,
+          "horse_name": "ビーチイン"
+        }
+      ],
+      "amount": 800,
+      "reason": "本命と対抗の組み合わせ。直前オッズではなく参考オッズ前提です。",
+      "odds_reference": "参考オッズ 6.7倍。取得時点: 2026-07-19 04:17:00。"
+    },
+    {
+      "bet_type": "三連複",
+      "selections": [
+        {
+          "horse_number": 4,
+          "horse_name": "プリンセスアツコ"
+        },
+        {
+          "horse_number": 6,
+          "horse_name": "ビーチイン"
+        },
+        {
+          "horse_number": 7,
+          "horse_name": "ジーティーアリア"
+        }
+      ],
+      "amount": 800,
+      "reason": "本命を軸にしつつ、連下評価まで1頭広げる三連複の押さえです。",
+      "odds_reference": "参考オッズ 15.2倍。取得時点: 2026-07-19 04:17:00。"
+    },
+    {
+      "bet_type": "三連複",
+      "selections": [
+        {
+          "horse_number": 4,
+          "horse_name": "プリンセスアツコ"
+        },
+        {
+          "horse_number": 6,
+          "horse_name": "ビーチイン"
+        },
+        {
+          "horse_number": 9,
+          "horse_name": "ミリオンアップ"
+        }
+      ],
+      "amount": 800,
+      "reason": "印上位3頭の三連複候補。点数を増やしすぎないMVP案です。",
+      "odds_reference": "参考オッズ 40.7倍。取得時点: 2026-07-19 04:17:00。"
+    },
+    {
+      "bet_type": "単勝",
+      "selections": [
+        {
+          "horse_number": 4,
+          "horse_name": "プリンセスアツコ"
+        }
+      ],
+      "amount": 1200,
+      "reason": "本命の評価材料が比較的そろっているため、単勝も少し厚めに残す買い目。",
+      "odds_reference": "参考オッズ 3.3倍。取得時点: 2026-07-19 04:17:00。"
+    }
+  ],
+  "total_bet_amount": 10000,
+  "is_pass": false,
+  "pass_reason": "",
+  "entries_data": [
+    {
+      "waku": 2,
+      "num": 2,
+      "symbol": "△",
+      "name": "ライラックデューン",
+      "jockey": "和田陽希",
+      "weight": "530",
+      "odds": "",
+      "score": 70,
+      "speed": null,
+      "stamina": null,
+      "spurt": null,
+      "suitability": null,
+      "jockey_compat": null,
+      "score_breakdown": []
+    },
+    {
+      "waku": 3,
+      "num": 3,
+      "symbol": "△",
+      "name": "ゴールドヴィーナス",
+      "jockey": "松本大輝",
+      "weight": "530",
+      "odds": "",
+      "score": 77,
+      "speed": null,
+      "stamina": null,
+      "spurt": null,
+      "suitability": null,
+      "jockey_compat": null,
+      "score_breakdown": []
+    },
+    {
+      "waku": 3,
+      "num": 4,
+      "symbol": "◎",
+      "name": "プリンセスアツコ",
+      "jockey": "鮫島克駿",
+      "weight": "530",
+      "odds": "",
+      "score": 99,
+      "speed": null,
+      "stamina": null,
+      "spurt": null,
+      "suitability": null,
+      "jockey_compat": null,
+      "score_breakdown": []
+    },
+    {
+      "waku": 4,
+      "num": 6,
+      "symbol": "○",
+      "name": "ビーチイン",
+      "jockey": "横山和生",
+      "weight": "530",
+      "odds": "",
+      "score": 91,
+      "speed": null,
+      "stamina": null,
+      "spurt": null,
+      "suitability": null,
+      "jockey_compat": null,
+      "score_breakdown": []
+    },
+    {
+      "waku": 5,
+      "num": 7,
+      "symbol": "☆",
+      "name": "ジーティーアリア",
+      "jockey": "北村友一",
+      "weight": "530",
+      "odds": "",
+      "score": 56,
+      "speed": null,
+      "stamina": null,
+      "spurt": null,
+      "suitability": null,
+      "jockey_compat": null,
+      "score_breakdown": []
+    },
+    {
+      "waku": 6,
+      "num": 9,
+      "symbol": "▲",
+      "name": "ミリオンアップ",
+      "jockey": "河原田菜",
+      "weight": "500",
+      "odds": "",
+      "score": 84,
+      "speed": null,
+      "stamina": null,
+      "spurt": null,
+      "suitability": null,
+      "jockey_compat": null,
+      "score_breakdown": []
+    },
+    {
+      "waku": 7,
+      "num": 11,
+      "symbol": "△",
+      "name": "ストラニエーロ",
+      "jockey": "佐々木大",
+      "weight": "560",
+      "odds": "",
+      "score": 63,
+      "speed": null,
+      "stamina": null,
+      "spurt": null,
+      "suitability": null,
+      "jockey_compat": null,
+      "score_breakdown": []
+    }
+  ],
+  "featured_image_prompt": "野原 しすうによる函館7R 1勝クラス予想記事向けの競馬場ビジュアル",
+  "generation_context": {
+    "race_name": "1勝クラス 2026",
+    "predictor_name": "野原 しすう",
+    "grade": "一般",
+    "race_meta": "函館 · ダート 1700m",
+    "race_date_iso": "2026-07-19",
+    "target_reader": "週末にレース予想を読みたい競馬ファン",
+    "goal": "本命・対抗・穴馬の根拠を簡潔に理解できるようにする",
+    "angle": "近走指数と専門スコア内訳を重視",
+    "tone": "落ち着いた敬語 / 数字や事実から話し始め、最後に結論を述べる / 断定しすぎず、材料が薄い場合は正直に伝える",
+    "confidence_level": "高",
+    "confidence_percent": 82,
+    "must_include": [
+      "本命の根拠",
+      "対抗の評価理由",
+      "穴馬または相手候補の評価",
+      "馬場や展開への言及"
+    ],
+    "avoid": [
+      "断定的な的中保証",
+      "過度な煽り表現",
+      "入力データにない事実"
+    ],
+    "status": "draft"
+  },
+  "metadata": {
+    "prediction_run_id": "index_llm_character_agent_v0_20260719_all_2026071902011207",
+    "agent_id": "index_llm_character_agent_v0",
+    "article_type": "character_prediction",
+    "character_key": "index_character",
+    "character_name": "野原 しすう",
+    "character_profile": {
+      "agent_id": "index_llm_character_agent_v0",
+      "agent_name": "Index LLM Character Agent v0",
+      "article_role": "指数を主軸に、他の専門スコアも読んで予想を組み立てる指数担当キャラクター",
+      "belief": "数字は嘘をつきません。でも、数字をどう読むかは、人によって変わります。",
+      "character_key": "index_character",
+      "character_name": "野原 しすう",
+      "nickname": "しすうちゃん",
+      "primary_axis": "index",
+      "speaking_style": [
+        "落ち着いた敬語",
+        "数字や事実から話し始め、最後に結論を述べる",
+        "断定しすぎず、材料が薄い場合は正直に伝える",
+        "指数を主軸にしつつ、展開・条件・血統・調教との噛み合いも見る"
+      ],
+      "weights": {
+        "condition_agent_v0": 0.1,
+        "index_agent_v0": 0.6,
+        "pace_agent_v0": 0.15,
+        "pedigree_agent_v0": 0.1,
+        "workout_agent_v0": 0.05
+      }
+    },
+    "agent_layer": "llm_character_prediction",
+    "max_budget_yen": 10000,
+    "odds_note": "オッズは取得時点の参考値です。記事公開後の直前オッズとは異なる可能性があります。"
+  }
+}

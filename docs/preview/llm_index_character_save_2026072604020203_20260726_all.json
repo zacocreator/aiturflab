@@ -1,0 +1,1333 @@
+{
+  "agent_id": "index_llm_character_agent_v0",
+  "saved": true,
+  "source_prediction_run_id": "racecard_prediction_20260726_all_20260726",
+  "race_id": "2026072604020203",
+  "ollama_model": "gemma4:31b-cloud",
+  "input": {
+    "agent_id": "index_llm_character_agent_v0",
+    "prompt_version": "llm_character_prompt_v0.1.0",
+    "source_prediction_run_id": "racecard_prediction_20260726_all_20260726",
+    "character": {
+      "agent_id": "index_llm_character_agent_v0",
+      "agent_name": "Index LLM Character Agent v0",
+      "character_key": "index_character",
+      "character_name": "野原 しすう",
+      "nickname": "しすうちゃん",
+      "primary_axis": "index",
+      "article_role": "指数を主軸に、他の専門スコアも読んで予想を組み立てる指数担当キャラクター",
+      "belief": "数字は嘘をつきません。でも、数字をどう読むかは、人によって変わります。",
+      "speaking_style": [
+        "落ち着いた敬語",
+        "数字や事実から話し始め、最後に結論を述べる",
+        "断定しすぎず、材料が薄い場合は正直に伝える",
+        "指数を主軸にしつつ、展開・条件・血統・調教との噛み合いも見る"
+      ],
+      "weights": {
+        "index_agent_v0": 0.6,
+        "pace_agent_v0": 0.15,
+        "condition_agent_v0": 0.1,
+        "pedigree_agent_v0": 0.1,
+        "workout_agent_v0": 0.05
+      }
+    },
+    "race": {
+      "race_id": "2026072604020203",
+      "date": "2026-07-26",
+      "course_name": "Niigata",
+      "race_no": 3,
+      "race_name": "UNKNOWN RACE",
+      "post_time": "10:50",
+      "surface": "23",
+      "distance": 1200,
+      "track_condition": "0",
+      "field_size": 0
+    },
+    "score_agents": [
+      "index_agent_v0",
+      "pace_agent_v0",
+      "condition_agent_v0",
+      "pedigree_agent_v0",
+      "workout_agent_v0"
+    ],
+    "runners": [
+      {
+        "horse_id": "2023100240",
+        "horse_number": 0,
+        "horse_name": "スピニンググローブ",
+        "scores": {
+          "condition_agent_v0": {
+            "raw_score": 53.742,
+            "normalized_score": 67.537,
+            "rank": 5,
+            "confidence": 0.5,
+            "evaluation_summary": "agent=condition_agent_v0, rank=5, score=53.742, confidence=0.500",
+            "positive_reasons": [],
+            "negative_reasons": []
+          },
+          "index_agent_v0": {
+            "raw_score": 68.75,
+            "normalized_score": 91.739,
+            "rank": 2,
+            "confidence": 1.0,
+            "evaluation_summary": "agent=index_agent_v0, rank=2, score=68.750, confidence=1.000, value=1.000",
+            "positive_reasons": [
+              "agent_rank=2",
+              "confidence=1.00"
+            ],
+            "negative_reasons": []
+          },
+          "pace_agent_v0": {
+            "raw_score": 51.41,
+            "normalized_score": 76.298,
+            "rank": 4,
+            "confidence": 0.8,
+            "evaluation_summary": "agent=pace_agent_v0, rank=4, score=51.410, confidence=0.800, expected_pace=fast",
+            "positive_reasons": [
+              "confidence=0.80"
+            ],
+            "negative_reasons": []
+          },
+          "pedigree_agent_v0": {
+            "raw_score": 53.062,
+            "normalized_score": 100.0,
+            "rank": 1,
+            "confidence": 0.9,
+            "evaluation_summary": "agent=pedigree_agent_v0, rank=1, score=53.062, confidence=0.900",
+            "positive_reasons": [
+              "agent_rank=1",
+              "confidence=0.90"
+            ],
+            "negative_reasons": []
+          },
+          "workout_agent_v0": {
+            "raw_score": 36.347,
+            "normalized_score": 49.466,
+            "rank": 10,
+            "confidence": 0.5,
+            "evaluation_summary": "agent=workout_agent_v0, rank=10, score=36.347, confidence=0.500, workout_course=HANRO",
+            "positive_reasons": [],
+            "negative_reasons": []
+          }
+        }
+      },
+      {
+        "horse_id": "2023100692",
+        "horse_number": 0,
+        "horse_name": "ハンナパール",
+        "scores": {
+          "condition_agent_v0": {
+            "raw_score": 48.36,
+            "normalized_score": 40.818,
+            "rank": 8,
+            "confidence": 0.3,
+            "evaluation_summary": "agent=condition_agent_v0, rank=8, score=48.360, confidence=0.300",
+            "positive_reasons": [],
+            "negative_reasons": []
+          },
+          "index_agent_v0": {
+            "raw_score": 65.176,
+            "normalized_score": 81.243,
+            "rank": 4,
+            "confidence": 0.8,
+            "evaluation_summary": "agent=index_agent_v0, rank=4, score=65.176, confidence=0.800, value=0.750",
+            "positive_reasons": [
+              "confidence=0.80"
+            ],
+            "negative_reasons": []
+          },
+          "pace_agent_v0": {
+            "raw_score": 57.011,
+            "normalized_score": 99.895,
+            "rank": 2,
+            "confidence": 0.5,
+            "evaluation_summary": "agent=pace_agent_v0, rank=2, score=57.011, confidence=0.500, expected_pace=fast",
+            "positive_reasons": [
+              "agent_rank=2"
+            ],
+            "negative_reasons": []
+          },
+          "pedigree_agent_v0": {
+            "raw_score": 44.558,
+            "normalized_score": 4.126,
+            "rank": 14,
+            "confidence": 0.9,
+            "evaluation_summary": "agent=pedigree_agent_v0, rank=14, score=44.558, confidence=0.900",
+            "positive_reasons": [
+              "confidence=0.90"
+            ],
+            "negative_reasons": []
+          },
+          "workout_agent_v0": {
+            "raw_score": 32.08,
+            "normalized_score": 28.074,
+            "rank": 11,
+            "confidence": 0.3,
+            "evaluation_summary": "agent=workout_agent_v0, rank=11, score=32.080, confidence=0.300, workout_course=HANRO",
+            "positive_reasons": [],
+            "negative_reasons": []
+          }
+        }
+      },
+      {
+        "horse_id": "2023101100",
+        "horse_number": 0,
+        "horse_name": "ローズオブジャパン",
+        "scores": {
+          "condition_agent_v0": {
+            "raw_score": 50.979,
+            "normalized_score": 53.82,
+            "rank": 6,
+            "confidence": 0.6,
+            "evaluation_summary": "agent=condition_agent_v0, rank=6, score=50.979, confidence=0.600",
+            "positive_reasons": [],
+            "negative_reasons": []
+          },
+          "index_agent_v0": {
+            "raw_score": 45.569,
+            "normalized_score": 23.664,
+            "rank": 13,
+            "confidence": 0.6,
+            "evaluation_summary": "agent=index_agent_v0, rank=13, score=45.569, confidence=0.600, value=-23.000",
+            "positive_reasons": [],
+            "negative_reasons": []
+          },
+          "pace_agent_v0": {
+            "raw_score": 34.965,
+            "normalized_score": 7.015,
+            "rank": 14,
+            "confidence": 0.5,
+            "evaluation_summary": "agent=pace_agent_v0, rank=14, score=34.965, confidence=0.500, expected_pace=fast",
+            "positive_reasons": [],
+            "negative_reasons": []
+          },
+          "pedigree_agent_v0": {
+            "raw_score": 49.132,
+            "normalized_score": 55.693,
+            "rank": 5,
+            "confidence": 0.9,
+            "evaluation_summary": "agent=pedigree_agent_v0, rank=5, score=49.132, confidence=0.900",
+            "positive_reasons": [
+              "confidence=0.90"
+            ],
+            "negative_reasons": []
+          },
+          "workout_agent_v0": {
+            "raw_score": 41.947,
+            "normalized_score": 77.54,
+            "rank": 6,
+            "confidence": 0.5,
+            "evaluation_summary": "agent=workout_agent_v0, rank=6, score=41.947, confidence=0.500, workout_course=HANRO",
+            "positive_reasons": [],
+            "negative_reasons": []
+          }
+        }
+      },
+      {
+        "horse_id": "2023101358",
+        "horse_number": 0,
+        "horse_name": "キタノソブリン",
+        "scores": {
+          "condition_agent_v0": {
+            "raw_score": 40.138,
+            "normalized_score": 0.0,
+            "rank": 15,
+            "confidence": 0.6,
+            "evaluation_summary": "agent=condition_agent_v0, rank=15, score=40.138, confidence=0.600",
+            "positive_reasons": [],
+            "negative_reasons": []
+          },
+          "index_agent_v0": {
+            "raw_score": 37.511,
+            "normalized_score": 0.0,
+            "rank": 15,
+            "confidence": 0.4,
+            "evaluation_summary": "agent=index_agent_v0, rank=15, score=37.511, confidence=0.400, value=-25.000",
+            "positive_reasons": [],
+            "negative_reasons": []
+          },
+          "pace_agent_v0": {
+            "raw_score": 46.093,
+            "normalized_score": 53.897,
+            "rank": 8,
+            "confidence": 0.3,
+            "evaluation_summary": "agent=pace_agent_v0, rank=8, score=46.093, confidence=0.300, expected_pace=fast",
+            "positive_reasons": [],
+            "negative_reasons": []
+          },
+          "pedigree_agent_v0": {
+            "raw_score": 46.97,
+            "normalized_score": 31.319,
+            "rank": 10,
+            "confidence": 0.9,
+            "evaluation_summary": "agent=pedigree_agent_v0, rank=10, score=46.970, confidence=0.900",
+            "positive_reasons": [
+              "confidence=0.90"
+            ],
+            "negative_reasons": []
+          },
+          "workout_agent_v0": {
+            "raw_score": null,
+            "normalized_score": null,
+            "rank": null,
+            "confidence": 0.0,
+            "evaluation_summary": "agent=workout_agent_v0, rank=unknown, score=unknown, confidence=0.000",
+            "positive_reasons": [],
+            "negative_reasons": [
+              "low_or_unknown_confidence",
+              "unknown_rank"
+            ]
+          }
+        }
+      },
+      {
+        "horse_id": "2023101394",
+        "horse_number": 0,
+        "horse_name": "ミエスタ",
+        "scores": {
+          "condition_agent_v0": {
+            "raw_score": 55.839,
+            "normalized_score": 77.948,
+            "rank": 2,
+            "confidence": 0.5,
+            "evaluation_summary": "agent=condition_agent_v0, rank=2, score=55.839, confidence=0.500",
+            "positive_reasons": [
+              "agent_rank=2"
+            ],
+            "negative_reasons": []
+          },
+          "index_agent_v0": {
+            "raw_score": 63.386,
+            "normalized_score": 75.987,
+            "rank": 6,
+            "confidence": 0.8,
+            "evaluation_summary": "agent=index_agent_v0, rank=6, score=63.386, confidence=0.800, value=-10.000",
+            "positive_reasons": [
+              "confidence=0.80"
+            ],
+            "negative_reasons": []
+          },
+          "pace_agent_v0": {
+            "raw_score": 33.3,
+            "normalized_score": 0.0,
+            "rank": 15,
+            "confidence": 0.5,
+            "evaluation_summary": "agent=pace_agent_v0, rank=15, score=33.300, confidence=0.500, expected_pace=fast",
+            "positive_reasons": [],
+            "negative_reasons": []
+          },
+          "pedigree_agent_v0": {
+            "raw_score": 47.347,
+            "normalized_score": 35.569,
+            "rank": 9,
+            "confidence": 0.9,
+            "evaluation_summary": "agent=pedigree_agent_v0, rank=9, score=47.347, confidence=0.900",
+            "positive_reasons": [
+              "confidence=0.90"
+            ],
+            "negative_reasons": []
+          },
+          "workout_agent_v0": {
+            "raw_score": 43.227,
+            "normalized_score": 83.957,
+            "rank": 5,
+            "confidence": 0.5,
+            "evaluation_summary": "agent=workout_agent_v0, rank=5, score=43.227, confidence=0.500, workout_course=HANRO",
+            "positive_reasons": [],
+            "negative_reasons": []
+          }
+        }
+      },
+      {
+        "horse_id": "2023101411",
+        "horse_number": 0,
+        "horse_name": "キタノシオン",
+        "scores": {
+          "condition_agent_v0": {
+            "raw_score": 45.556,
+            "normalized_score": 26.898,
+            "rank": 11,
+            "confidence": 0.3,
+            "evaluation_summary": "agent=condition_agent_v0, rank=11, score=45.556, confidence=0.300",
+            "positive_reasons": [],
+            "negative_reasons": []
+          },
+          "index_agent_v0": {
+            "raw_score": 47.601,
+            "normalized_score": 29.631,
+            "rank": 12,
+            "confidence": 0.6,
+            "evaluation_summary": "agent=index_agent_v0, rank=12, score=47.601, confidence=0.600, value=-22.000",
+            "positive_reasons": [],
+            "negative_reasons": []
+          },
+          "pace_agent_v0": {
+            "raw_score": 47.329,
+            "normalized_score": 59.104,
+            "rank": 7,
+            "confidence": 0.5,
+            "evaluation_summary": "agent=pace_agent_v0, rank=7, score=47.329, confidence=0.500, expected_pace=fast",
+            "positive_reasons": [],
+            "negative_reasons": []
+          },
+          "pedigree_agent_v0": {
+            "raw_score": 48.366,
+            "normalized_score": 47.057,
+            "rank": 7,
+            "confidence": 0.9,
+            "evaluation_summary": "agent=pedigree_agent_v0, rank=7, score=48.366, confidence=0.900",
+            "positive_reasons": [
+              "confidence=0.90"
+            ],
+            "negative_reasons": []
+          },
+          "workout_agent_v0": {
+            "raw_score": 46.427,
+            "normalized_score": 100.0,
+            "rank": 2,
+            "confidence": 0.5,
+            "evaluation_summary": "agent=workout_agent_v0, rank=2, score=46.427, confidence=0.500, workout_course=WOOD",
+            "positive_reasons": [
+              "agent_rank=2"
+            ],
+            "negative_reasons": []
+          }
+        }
+      },
+      {
+        "horse_id": "2023103569",
+        "horse_number": 0,
+        "horse_name": "ツキノマバタキ",
+        "scores": {
+          "condition_agent_v0": {
+            "raw_score": 41.26,
+            "normalized_score": 5.57,
+            "rank": 12,
+            "confidence": 0.3,
+            "evaluation_summary": "agent=condition_agent_v0, rank=12, score=41.260, confidence=0.300",
+            "positive_reasons": [],
+            "negative_reasons": []
+          },
+          "index_agent_v0": {
+            "raw_score": 57.217,
+            "normalized_score": 57.87,
+            "rank": 10,
+            "confidence": 1.0,
+            "evaluation_summary": "agent=index_agent_v0, rank=10, score=57.217, confidence=1.000, value=-20.000",
+            "positive_reasons": [
+              "confidence=1.00"
+            ],
+            "negative_reasons": []
+          },
+          "pace_agent_v0": {
+            "raw_score": 57.036,
+            "normalized_score": 100.0,
+            "rank": 1,
+            "confidence": 0.8,
+            "evaluation_summary": "agent=pace_agent_v0, rank=1, score=57.036, confidence=0.800, expected_pace=fast",
+            "positive_reasons": [
+              "agent_rank=1",
+              "confidence=0.80"
+            ],
+            "negative_reasons": []
+          },
+          "pedigree_agent_v0": {
+            "raw_score": 45.86,
+            "normalized_score": 18.805,
+            "rank": 12,
+            "confidence": 0.9,
+            "evaluation_summary": "agent=pedigree_agent_v0, rank=12, score=45.860, confidence=0.900",
+            "positive_reasons": [
+              "confidence=0.90"
+            ],
+            "negative_reasons": []
+          },
+          "workout_agent_v0": {
+            "raw_score": 44.507,
+            "normalized_score": 90.374,
+            "rank": 4,
+            "confidence": 0.5,
+            "evaluation_summary": "agent=workout_agent_v0, rank=4, score=44.507, confidence=0.500, workout_course=WOOD",
+            "positive_reasons": [],
+            "negative_reasons": []
+          }
+        }
+      },
+      {
+        "horse_id": "2023103692",
+        "horse_number": 0,
+        "horse_name": "ラヴィングリー",
+        "scores": {
+          "condition_agent_v0": {
+            "raw_score": 40.9,
+            "normalized_score": 3.783,
+            "rank": 13,
+            "confidence": 0.5,
+            "evaluation_summary": "agent=condition_agent_v0, rank=13, score=40.900, confidence=0.500",
+            "positive_reasons": [],
+            "negative_reasons": []
+          },
+          "index_agent_v0": {
+            "raw_score": 50.357,
+            "normalized_score": 37.725,
+            "rank": 11,
+            "confidence": 0.98,
+            "evaluation_summary": "agent=index_agent_v0, rank=11, score=50.357, confidence=0.980, value=-21.000",
+            "positive_reasons": [
+              "confidence=0.98"
+            ],
+            "negative_reasons": []
+          },
+          "pace_agent_v0": {
+            "raw_score": 52.111,
+            "normalized_score": 79.251,
+            "rank": 3,
+            "confidence": 0.7,
+            "evaluation_summary": "agent=pace_agent_v0, rank=3, score=52.111, confidence=0.700, expected_pace=fast",
+            "positive_reasons": [
+              "agent_rank=3",
+              "confidence=0.70"
+            ],
+            "negative_reasons": []
+          },
+          "pedigree_agent_v0": {
+            "raw_score": 51.527,
+            "normalized_score": 82.694,
+            "rank": 4,
+            "confidence": 0.9,
+            "evaluation_summary": "agent=pedigree_agent_v0, rank=4, score=51.527, confidence=0.900",
+            "positive_reasons": [
+              "confidence=0.90"
+            ],
+            "negative_reasons": []
+          },
+          "workout_agent_v0": {
+            "raw_score": 45.787,
+            "normalized_score": 96.791,
+            "rank": 3,
+            "confidence": 0.5,
+            "evaluation_summary": "agent=workout_agent_v0, rank=3, score=45.787, confidence=0.500, workout_course=WOOD",
+            "positive_reasons": [
+              "agent_rank=3"
+            ],
+            "negative_reasons": []
+          }
+        }
+      },
+      {
+        "horse_id": "2023104154",
+        "horse_number": 0,
+        "horse_name": "カセノソレイユ",
+        "scores": {
+          "condition_agent_v0": {
+            "raw_score": 40.364,
+            "normalized_score": 1.122,
+            "rank": 14,
+            "confidence": 0.3,
+            "evaluation_summary": "agent=condition_agent_v0, rank=14, score=40.364, confidence=0.300",
+            "positive_reasons": [],
+            "negative_reasons": []
+          },
+          "index_agent_v0": {
+            "raw_score": 58.989,
+            "normalized_score": 63.074,
+            "rank": 9,
+            "confidence": 0.98,
+            "evaluation_summary": "agent=index_agent_v0, rank=9, score=58.989, confidence=0.980, value=-19.000",
+            "positive_reasons": [
+              "confidence=0.98"
+            ],
+            "negative_reasons": []
+          },
+          "pace_agent_v0": {
+            "raw_score": 49.487,
+            "normalized_score": 68.196,
+            "rank": 6,
+            "confidence": 0.5,
+            "evaluation_summary": "agent=pace_agent_v0, rank=6, score=49.487, confidence=0.500, expected_pace=fast",
+            "positive_reasons": [],
+            "negative_reasons": []
+          },
+          "pedigree_agent_v0": {
+            "raw_score": 48.366,
+            "normalized_score": 47.057,
+            "rank": 6,
+            "confidence": 0.9,
+            "evaluation_summary": "agent=pedigree_agent_v0, rank=6, score=48.366, confidence=0.900",
+            "positive_reasons": [
+              "confidence=0.90"
+            ],
+            "negative_reasons": []
+          },
+          "workout_agent_v0": {
+            "raw_score": null,
+            "normalized_score": null,
+            "rank": null,
+            "confidence": 0.0,
+            "evaluation_summary": "agent=workout_agent_v0, rank=unknown, score=unknown, confidence=0.000",
+            "positive_reasons": [],
+            "negative_reasons": [
+              "low_or_unknown_confidence",
+              "unknown_rank"
+            ]
+          }
+        }
+      },
+      {
+        "horse_id": "2023104438",
+        "horse_number": 0,
+        "horse_name": "ヘヴンズドライブ",
+        "scores": {
+          "condition_agent_v0": {
+            "raw_score": 48.723,
+            "normalized_score": 42.62,
+            "rank": 7,
+            "confidence": 0.6,
+            "evaluation_summary": "agent=condition_agent_v0, rank=7, score=48.723, confidence=0.600",
+            "positive_reasons": [],
+            "negative_reasons": []
+          },
+          "index_agent_v0": {
+            "raw_score": 62.392,
+            "normalized_score": 73.068,
+            "rank": 8,
+            "confidence": 0.96,
+            "evaluation_summary": "agent=index_agent_v0, rank=8, score=62.392, confidence=0.960, value=-18.000",
+            "positive_reasons": [
+              "confidence=0.96"
+            ],
+            "negative_reasons": []
+          },
+          "pace_agent_v0": {
+            "raw_score": 35.812,
+            "normalized_score": 10.583,
+            "rank": 13,
+            "confidence": 0.7,
+            "evaluation_summary": "agent=pace_agent_v0, rank=13, score=35.812, confidence=0.700, expected_pace=fast",
+            "positive_reasons": [
+              "confidence=0.70"
+            ],
+            "negative_reasons": []
+          },
+          "pedigree_agent_v0": {
+            "raw_score": 44.192,
+            "normalized_score": 0.0,
+            "rank": 15,
+            "confidence": 0.9,
+            "evaluation_summary": "agent=pedigree_agent_v0, rank=15, score=44.192, confidence=0.900",
+            "positive_reasons": [
+              "confidence=0.90"
+            ],
+            "negative_reasons": []
+          },
+          "workout_agent_v0": {
+            "raw_score": 37.147,
+            "normalized_score": 53.477,
+            "rank": 8,
+            "confidence": 0.5,
+            "evaluation_summary": "agent=workout_agent_v0, rank=8, score=37.147, confidence=0.500, workout_course=HANRO",
+            "positive_reasons": [],
+            "negative_reasons": []
+          }
+        }
+      },
+      {
+        "horse_id": "2023104590",
+        "horse_number": 0,
+        "horse_name": "スカット",
+        "scores": {
+          "condition_agent_v0": {
+            "raw_score": 53.972,
+            "normalized_score": 68.679,
+            "rank": 3,
+            "confidence": 0.6,
+            "evaluation_summary": "agent=condition_agent_v0, rank=3, score=53.972, confidence=0.600",
+            "positive_reasons": [
+              "agent_rank=3"
+            ],
+            "negative_reasons": []
+          },
+          "index_agent_v0": {
+            "raw_score": 66.103,
+            "normalized_score": 83.966,
+            "rank": 3,
+            "confidence": 1.0,
+            "evaluation_summary": "agent=index_agent_v0, rank=3, score=66.103, confidence=1.000, value=7.500",
+            "positive_reasons": [
+              "agent_rank=3",
+              "confidence=1.00"
+            ],
+            "negative_reasons": []
+          },
+          "pace_agent_v0": {
+            "raw_score": 42.195,
+            "normalized_score": 37.475,
+            "rank": 9,
+            "confidence": 0.8,
+            "evaluation_summary": "agent=pace_agent_v0, rank=9, score=42.195, confidence=0.800, expected_pace=fast",
+            "positive_reasons": [
+              "confidence=0.80"
+            ],
+            "negative_reasons": []
+          },
+          "pedigree_agent_v0": {
+            "raw_score": 52.121,
+            "normalized_score": 89.391,
+            "rank": 3,
+            "confidence": 0.9,
+            "evaluation_summary": "agent=pedigree_agent_v0, rank=3, score=52.121, confidence=0.900",
+            "positive_reasons": [
+              "agent_rank=3",
+              "confidence=0.90"
+            ],
+            "negative_reasons": []
+          },
+          "workout_agent_v0": {
+            "raw_score": 26.48,
+            "normalized_score": 0.0,
+            "rank": 12,
+            "confidence": 0.3,
+            "evaluation_summary": "agent=workout_agent_v0, rank=12, score=26.480, confidence=0.300, workout_course=HANRO",
+            "positive_reasons": [],
+            "negative_reasons": []
+          }
+        }
+      },
+      {
+        "horse_id": "2023107029",
+        "horse_number": 0,
+        "horse_name": "フェルアフリーゼ",
+        "scores": {
+          "condition_agent_v0": {
+            "raw_score": 53.862,
+            "normalized_score": 68.133,
+            "rank": 4,
+            "confidence": 0.6,
+            "evaluation_summary": "agent=condition_agent_v0, rank=4, score=53.862, confidence=0.600",
+            "positive_reasons": [],
+            "negative_reasons": []
+          },
+          "index_agent_v0": {
+            "raw_score": 64.525,
+            "normalized_score": 79.332,
+            "rank": 5,
+            "confidence": 1.0,
+            "evaluation_summary": "agent=index_agent_v0, rank=5, score=64.525, confidence=1.000, value=-4.500",
+            "positive_reasons": [
+              "confidence=1.00"
+            ],
+            "negative_reasons": []
+          },
+          "pace_agent_v0": {
+            "raw_score": 35.812,
+            "normalized_score": 10.583,
+            "rank": 12,
+            "confidence": 0.7,
+            "evaluation_summary": "agent=pace_agent_v0, rank=12, score=35.812, confidence=0.700, expected_pace=fast",
+            "positive_reasons": [
+              "confidence=0.70"
+            ],
+            "negative_reasons": []
+          },
+          "pedigree_agent_v0": {
+            "raw_score": 52.735,
+            "normalized_score": 96.313,
+            "rank": 2,
+            "confidence": 0.9,
+            "evaluation_summary": "agent=pedigree_agent_v0, rank=2, score=52.735, confidence=0.900",
+            "positive_reasons": [
+              "agent_rank=2",
+              "confidence=0.90"
+            ],
+            "negative_reasons": []
+          },
+          "workout_agent_v0": {
+            "raw_score": 41.627,
+            "normalized_score": 75.936,
+            "rank": 7,
+            "confidence": 0.5,
+            "evaluation_summary": "agent=workout_agent_v0, rank=7, score=41.627, confidence=0.500, workout_course=WOOD",
+            "positive_reasons": [],
+            "negative_reasons": []
+          }
+        }
+      },
+      {
+        "horse_id": "2023107207",
+        "horse_number": 0,
+        "horse_name": "キャルキュラス",
+        "scores": {
+          "condition_agent_v0": {
+            "raw_score": 47.286,
+            "normalized_score": 35.486,
+            "rank": 9,
+            "confidence": 0.3,
+            "evaluation_summary": "agent=condition_agent_v0, rank=9, score=47.286, confidence=0.300",
+            "positive_reasons": [],
+            "negative_reasons": []
+          },
+          "index_agent_v0": {
+            "raw_score": 44.625,
+            "normalized_score": 20.892,
+            "rank": 14,
+            "confidence": 0.4,
+            "evaluation_summary": "agent=index_agent_v0, rank=14, score=44.625, confidence=0.400, value=-24.000",
+            "positive_reasons": [],
+            "negative_reasons": []
+          },
+          "pace_agent_v0": {
+            "raw_score": 39.291,
+            "normalized_score": 25.24,
+            "rank": 10,
+            "confidence": 0.3,
+            "evaluation_summary": "agent=pace_agent_v0, rank=10, score=39.291, confidence=0.300, expected_pace=fast",
+            "positive_reasons": [],
+            "negative_reasons": []
+          },
+          "pedigree_agent_v0": {
+            "raw_score": 48.319,
+            "normalized_score": 46.528,
+            "rank": 8,
+            "confidence": 0.9,
+            "evaluation_summary": "agent=pedigree_agent_v0, rank=8, score=48.319, confidence=0.900",
+            "positive_reasons": [
+              "confidence=0.90"
+            ],
+            "negative_reasons": []
+          },
+          "workout_agent_v0": {
+            "raw_score": 37.147,
+            "normalized_score": 53.477,
+            "rank": 9,
+            "confidence": 0.5,
+            "evaluation_summary": "agent=workout_agent_v0, rank=9, score=37.147, confidence=0.500, workout_course=HANRO",
+            "positive_reasons": [],
+            "negative_reasons": []
+          }
+        }
+      },
+      {
+        "horse_id": "2023107532",
+        "horse_number": 0,
+        "horse_name": "ミスタートントン",
+        "scores": {
+          "condition_agent_v0": {
+            "raw_score": 60.281,
+            "normalized_score": 100.0,
+            "rank": 1,
+            "confidence": 0.6,
+            "evaluation_summary": "agent=condition_agent_v0, rank=1, score=60.281, confidence=0.600",
+            "positive_reasons": [
+              "agent_rank=1"
+            ],
+            "negative_reasons": []
+          },
+          "index_agent_v0": {
+            "raw_score": 71.563,
+            "normalized_score": 100.0,
+            "rank": 1,
+            "confidence": 1.0,
+            "evaluation_summary": "agent=index_agent_v0, rank=1, score=71.563, confidence=1.000, value=-5.000",
+            "positive_reasons": [
+              "agent_rank=1",
+              "confidence=1.00"
+            ],
+            "negative_reasons": []
+          },
+          "pace_agent_v0": {
+            "raw_score": 36.375,
+            "normalized_score": 12.955,
+            "rank": 11,
+            "confidence": 0.8,
+            "evaluation_summary": "agent=pace_agent_v0, rank=11, score=36.375, confidence=0.800, expected_pace=fast",
+            "positive_reasons": [
+              "confidence=0.80"
+            ],
+            "negative_reasons": []
+          },
+          "pedigree_agent_v0": {
+            "raw_score": 45.5,
+            "normalized_score": 14.746,
+            "rank": 13,
+            "confidence": 0.3,
+            "evaluation_summary": "agent=pedigree_agent_v0, rank=13, score=45.500, confidence=0.300",
+            "positive_reasons": [],
+            "negative_reasons": []
+          },
+          "workout_agent_v0": {
+            "raw_score": 46.427,
+            "normalized_score": 100.0,
+            "rank": 1,
+            "confidence": 0.5,
+            "evaluation_summary": "agent=workout_agent_v0, rank=1, score=46.427, confidence=0.500, workout_course=WOOD",
+            "positive_reasons": [
+              "agent_rank=1"
+            ],
+            "negative_reasons": []
+          }
+        }
+      },
+      {
+        "horse_id": "2023109103",
+        "horse_number": 0,
+        "horse_name": "カシノユメミヅキ",
+        "scores": {
+          "condition_agent_v0": {
+            "raw_score": 46.404,
+            "normalized_score": 31.108,
+            "rank": 10,
+            "confidence": 0.5,
+            "evaluation_summary": "agent=condition_agent_v0, rank=10, score=46.404, confidence=0.500",
+            "positive_reasons": [],
+            "negative_reasons": []
+          },
+          "index_agent_v0": {
+            "raw_score": 62.454,
+            "normalized_score": 73.25,
+            "rank": 7,
+            "confidence": 0.92,
+            "evaluation_summary": "agent=index_agent_v0, rank=7, score=62.454, confidence=0.920, value=-17.000",
+            "positive_reasons": [
+              "confidence=0.92"
+            ],
+            "negative_reasons": []
+          },
+          "pace_agent_v0": {
+            "raw_score": 49.632,
+            "normalized_score": 68.807,
+            "rank": 5,
+            "confidence": 0.8,
+            "evaluation_summary": "agent=pace_agent_v0, rank=5, score=49.632, confidence=0.800, expected_pace=fast",
+            "positive_reasons": [
+              "confidence=0.80"
+            ],
+            "negative_reasons": []
+          },
+          "pedigree_agent_v0": {
+            "raw_score": 46.912,
+            "normalized_score": 30.665,
+            "rank": 11,
+            "confidence": 0.9,
+            "evaluation_summary": "agent=pedigree_agent_v0, rank=11, score=46.912, confidence=0.900",
+            "positive_reasons": [
+              "confidence=0.90"
+            ],
+            "negative_reasons": []
+          },
+          "workout_agent_v0": {
+            "raw_score": null,
+            "normalized_score": null,
+            "rank": null,
+            "confidence": 0.0,
+            "evaluation_summary": "agent=workout_agent_v0, rank=unknown, score=unknown, confidence=0.000",
+            "positive_reasons": [],
+            "negative_reasons": [
+              "low_or_unknown_confidence",
+              "unknown_rank"
+            ]
+          }
+        }
+      }
+    ],
+    "constraints": {
+      "allowed_marks": [
+        "▲",
+        "△",
+        "○",
+        "◎",
+        "☆"
+      ],
+      "mark_limits": {
+        "◎": 1,
+        "○": 1,
+        "▲": 1,
+        "△": 3,
+        "☆": 1
+      },
+      "confidence_range": [
+        0.0,
+        1.0
+      ],
+      "output_json_only": true
+    }
+  },
+  "llm_output": {
+    "race_id": "2026072604020203",
+    "agent_id": "index_llm_character_agent_v0",
+    "predictions": [
+      {
+        "horse_id": "2023107532",
+        "horse_number": 0,
+        "horse_name": "ミスタートントン",
+        "mark": "◎",
+        "predicted_rank": 1,
+        "confidence": 0.8,
+        "evaluation_summary": "指数、条件適性、調教材料の3項目で1位となっており、主軸の信頼度が非常に高いです。",
+        "positive_reasons": [
+          "指数が1位",
+          "条件適性が上位",
+          "調教材料が上位"
+        ],
+        "negative_reasons": [
+          "展開評価が低め",
+          "血統評価が低い"
+        ],
+        "input_score_summary": {
+          "condition_agent_v0": {
+            "rank": 1,
+            "normalized_score": 100.0,
+            "confidence": 0.6
+          },
+          "index_agent_v0": {
+            "rank": 1,
+            "normalized_score": 100.0,
+            "confidence": 1.0
+          },
+          "pace_agent_v0": {
+            "rank": 11,
+            "normalized_score": 12.955,
+            "confidence": 0.8
+          },
+          "pedigree_agent_v0": {
+            "rank": 13,
+            "normalized_score": 14.746,
+            "confidence": 0.3
+          },
+          "workout_agent_v0": {
+            "rank": 1,
+            "normalized_score": 100.0,
+            "confidence": 0.5
+          }
+        }
+      },
+      {
+        "horse_id": "2023100240",
+        "horse_number": 0,
+        "horse_name": "スピニンググローブ",
+        "mark": "○",
+        "predicted_rank": 2,
+        "confidence": 0.7,
+        "evaluation_summary": "指数が2位と高く、血統評価が1位である点から高く評価します。",
+        "positive_reasons": [
+          "指数が上位",
+          "血統評価が上位"
+        ],
+        "negative_reasons": [
+          "調教材料が低い"
+        ],
+        "input_score_summary": {
+          "condition_agent_v0": {
+            "rank": 5,
+            "normalized_score": 67.537,
+            "confidence": 0.5
+          },
+          "index_agent_v0": {
+            "rank": 2,
+            "normalized_score": 91.739,
+            "confidence": 1.0
+          },
+          "pace_agent_v0": {
+            "rank": 4,
+            "normalized_score": 76.298,
+            "confidence": 0.8
+          },
+          "pedigree_agent_v0": {
+            "rank": 1,
+            "normalized_score": 100.0,
+            "confidence": 0.9
+          },
+          "workout_agent_v0": {
+            "rank": 10,
+            "normalized_score": 49.466,
+            "confidence": 0.5
+          }
+        }
+      },
+      {
+        "horse_id": "2023104590",
+        "horse_number": 0,
+        "horse_name": "スカット",
+        "mark": "▲",
+        "predicted_rank": 3,
+        "confidence": 0.6,
+        "evaluation_summary": "指数3位に加え、血統と条件適性でも上位に位置しておりバランスが良いです。",
+        "positive_reasons": [
+          "指数が上位",
+          "血統評価が上位",
+          "条件適性が上位"
+        ],
+        "negative_reasons": [
+          "調教材料が低い"
+        ],
+        "input_score_summary": {
+          "condition_agent_v0": {
+            "rank": 3,
+            "normalized_score": 68.679,
+            "confidence": 0.6
+          },
+          "index_agent_v0": {
+            "rank": 3,
+            "normalized_score": 83.966,
+            "confidence": 1.0
+          },
+          "pace_agent_v0": {
+            "rank": 9,
+            "normalized_score": 37.475,
+            "confidence": 0.8
+          },
+          "pedigree_agent_v0": {
+            "rank": 3,
+            "normalized_score": 89.391,
+            "confidence": 0.9
+          },
+          "workout_agent_v0": {
+            "rank": 12,
+            "normalized_score": 0.0,
+            "confidence": 0.3
+          }
+        }
+      },
+      {
+        "horse_id": "2023107029",
+        "horse_number": 0,
+        "horse_name": "フェルアフリーゼ",
+        "mark": "△",
+        "predicted_rank": 4,
+        "confidence": 0.5,
+        "evaluation_summary": "血統評価が2位と高く、指数も上位に食い込んでいるため相手候補として拾います。",
+        "positive_reasons": [
+          "血統評価が上位",
+          "指数が上位"
+        ],
+        "negative_reasons": [
+          "展開評価が低い"
+        ],
+        "input_score_summary": {
+          "condition_agent_v0": {
+            "rank": 4,
+            "normalized_score": 68.133,
+            "confidence": 0.6
+          },
+          "index_agent_v0": {
+            "rank": 5,
+            "normalized_score": 79.332,
+            "confidence": 1.0
+          },
+          "pace_agent_v0": {
+            "rank": 12,
+            "normalized_score": 10.583,
+            "confidence": 0.7
+          },
+          "pedigree_agent_v0": {
+            "rank": 2,
+            "normalized_score": 96.313,
+            "confidence": 0.9
+          },
+          "workout_agent_v0": {
+            "rank": 7,
+            "normalized_score": 75.936,
+            "confidence": 0.5
+          }
+        }
+      },
+      {
+        "horse_id": "2023100692",
+        "horse_number": 0,
+        "horse_name": "ハンナパール",
+        "mark": "△",
+        "predicted_rank": 5,
+        "confidence": 0.4,
+        "evaluation_summary": "展開評価が2位と高く、指数も4位と圏内であるため押さえます。",
+        "positive_reasons": [
+          "展開評価が上位",
+          "指数が上位"
+        ],
+        "negative_reasons": [
+          "血統評価が低い"
+        ],
+        "input_score_summary": {
+          "condition_agent_v0": {
+            "rank": 8,
+            "normalized_score": 40.818,
+            "confidence": 0.3
+          },
+          "index_agent_v0": {
+            "rank": 4,
+            "normalized_score": 81.243,
+            "confidence": 0.8
+          },
+          "pace_agent_v0": {
+            "rank": 2,
+            "normalized_score": 99.895,
+            "confidence": 0.5
+          },
+          "pedigree_agent_v0": {
+            "rank": 14,
+            "normalized_score": 4.126,
+            "confidence": 0.9
+          },
+          "workout_agent_v0": {
+            "rank": 11,
+            "normalized_score": 28.074,
+            "confidence": 0.3
+          }
+        }
+      },
+      {
+        "horse_id": "2023101394",
+        "horse_number": 0,
+        "horse_name": "ミエスタ",
+        "mark": "△",
+        "predicted_rank": 6,
+        "confidence": 0.4,
+        "evaluation_summary": "条件適性と調教材料が上位であり、補助材料から評価します。",
+        "positive_reasons": [
+          "条件適性が上位",
+          "調教材料が上位"
+        ],
+        "negative_reasons": [
+          "展開評価が低い"
+        ],
+        "input_score_summary": {
+          "condition_agent_v0": {
+            "rank": 2,
+            "normalized_score": 77.948,
+            "confidence": 0.5
+          },
+          "index_agent_v0": {
+            "rank": 6,
+            "normalized_score": 75.987,
+            "confidence": 0.8
+          },
+          "pace_agent_v0": {
+            "rank": 15,
+            "normalized_score": 0.0,
+            "confidence": 0.5
+          },
+          "pedigree_agent_v0": {
+            "rank": 9,
+            "normalized_score": 35.569,
+            "confidence": 0.9
+          },
+          "workout_agent_v0": {
+            "rank": 5,
+            "normalized_score": 83.957,
+            "confidence": 0.5
+          }
+        }
+      },
+      {
+        "horse_id": "2023103692",
+        "horse_number": 0,
+        "horse_name": "ラヴィングリー",
+        "mark": "☆",
+        "predicted_rank": 7,
+        "confidence": 0.3,
+        "evaluation_summary": "展開評価、血統、調教の3つの補助材料が揃っているため、穴馬として注目します。",
+        "positive_reasons": [
+          "展開評価が上位",
+          "血統評価が上位",
+          "調教材料が上位"
+        ],
+        "negative_reasons": [
+          "指数が中位"
+        ],
+        "input_score_summary": {
+          "condition_agent_v0": {
+            "rank": 13,
+            "normalized_score": 3.783,
+            "confidence": 0.5
+          },
+          "index_agent_v0": {
+            "rank": 11,
+            "normalized_score": 37.725,
+            "confidence": 0.98
+          },
+          "pace_agent_v0": {
+            "rank": 3,
+            "normalized_score": 79.251,
+            "confidence": 0.7
+          },
+          "pedigree_agent_v0": {
+            "rank": 4,
+            "normalized_score": 82.694,
+            "confidence": 0.9
+          },
+          "workout_agent_v0": {
+            "rank": 3,
+            "normalized_score": 96.791,
+            "confidence": 0.5
+          }
+        }
+      }
+    ],
+    "validation_warnings": []
+  },
+  "validation_warnings": [],
+  "summary": {
+    "prediction_count": 7,
+    "mark_counts": {
+      "▲": 1,
+      "△": 3,
+      "○": 1,
+      "◎": 1,
+      "☆": 1
+    },
+    "predictions": [
+      {
+        "mark": "◎",
+        "rank": 1,
+        "horse_number": 0,
+        "horse_name": "ミスタートントン",
+        "confidence": 0.8
+      },
+      {
+        "mark": "○",
+        "rank": 2,
+        "horse_number": 0,
+        "horse_name": "スピニンググローブ",
+        "confidence": 0.7
+      },
+      {
+        "mark": "▲",
+        "rank": 3,
+        "horse_number": 0,
+        "horse_name": "スカット",
+        "confidence": 0.6
+      },
+      {
+        "mark": "△",
+        "rank": 4,
+        "horse_number": 0,
+        "horse_name": "フェルアフリーゼ",
+        "confidence": 0.5
+      },
+      {
+        "mark": "△",
+        "rank": 5,
+        "horse_number": 0,
+        "horse_name": "ハンナパール",
+        "confidence": 0.4
+      },
+      {
+        "mark": "△",
+        "rank": 6,
+        "horse_number": 0,
+        "horse_name": "ミエスタ",
+        "confidence": 0.4
+      },
+      {
+        "mark": "☆",
+        "rank": 7,
+        "horse_number": 0,
+        "horse_name": "ラヴィングリー",
+        "confidence": 0.3
+      }
+    ]
+  },
+  "prediction_run_id": "index_llm_character_agent_v0_20260726_all_2026072604020203",
+  "saved_counts": {
+    "agent_scores_count": 7,
+    "agent_predictions_count": 7
+  }
+}

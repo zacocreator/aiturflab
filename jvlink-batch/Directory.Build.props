@@ -1,0 +1,5 @@
+<Project>
+  <PropertyGroup>
+    <JvDataStructPath Condition="'$(JvDataStructPath)' == '' and '$(JVLINK_SDK_STRUCT_PATH)' != ''">$(JVLINK_SDK_STRUCT_PATH)</JvDataStructPath>
+  </PropertyGroup>
+</Project>
