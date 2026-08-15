@@ -78,7 +78,7 @@ class StructuredArticleBuilder:
             "total_bet_amount": 0 if is_pass else sum(int(bet["amount"]) for bet in bets),
             "is_pass": is_pass,
             "pass_reason": pass_reason,
-            "entries_data": self._build_entries_data(predictions),
+            "entries_data": self._build_entries_data(race, predictions),
             "featured_image_prompt": self._build_featured_image_prompt(race, article_meta),
             "generation_context": self._build_generation_context(race, article_meta, confidence),
             "metadata": {
@@ -268,8 +268,120 @@ class StructuredArticleBuilder:
             "carried_weight": _to_float(row["carried_weight"]),
         }
 
-    def _build_entries_data(self, predictions: list[dict[str, Any]]) -> list[dict[str, Any]]:
-        return [_entry_data_payload(row) for row in sorted(predictions, key=lambda item: item["horse_number"] or 999)]
+    def _build_entries_data(self, race: dict[str, Any], predictions: list[dict[str, Any]]) -> list[dict[str, Any]]:
+        racecard_rows = self._load_racecard_entries(race["race_id"])
+        prediction_by_horse_id = {row["horse_id"]: row for row in predictions}
+        past_runs_by_horse_id = self._load_recent_past_runs(
+            horse_ids=[row["horse_id"] for row in racecard_rows],
+            target_date=str(race["date"]),
+        )
+
+        rows = racecard_rows or predictions
+        result = []
+        for row in rows:
+            prediction = prediction_by_horse_id.get(row["horse_id"], {})
+            merged = {
+                **row,
+                **prediction,
+                "horse_number": prediction.get("horse_number") or row.get("horse_number"),
+                "frame_no": prediction.get("frame_no") or row.get("frame_no"),
+                "horse_name": prediction.get("horse_name") or row.get("horse_name"),
+                "jockey_name": prediction.get("jockey_name") or row.get("jockey_name"),
+                "trainer_name": prediction.get("trainer_name") or row.get("trainer_name"),
+                "carried_weight": prediction.get("carried_weight") or row.get("carried_weight"),
+                "running_style_code": prediction.get("running_style_code") or row.get("running_style_code"),
+                "past_performances": past_runs_by_horse_id.get(row["horse_id"], []),
+            }
+            result.append(_entry_data_payload(merged))
+
+        return sorted(result, key=lambda item: item["num"] or 999)
+
+    def _load_racecard_entries(self, race_id: str) -> list[dict[str, Any]]:
+        with sqlite_connection(self._db_path) as connection:
+            rows = connection.execute(
+                """
+                SELECT
+                  rc.horse_id,
+                  rc.horse_no AS horse_number,
+                  rc.frame_no,
+                  rc.horse_name,
+                  rc.jockey_name,
+                  rc.trainer_name,
+                  rc.carried_weight,
+                  rc.running_style_code
+                FROM racecard_entries rc
+                WHERE rc.race_id = ?
+                  AND rc.snapshot_id = (
+                    SELECT snapshot_id
+                      FROM racecard_snapshots
+                     WHERE race_id = rc.race_id
+                     ORDER BY captured_at DESC
+                     LIMIT 1
+                  )
+                ORDER BY rc.horse_no
+                """,
+                [race_id],
+            ).fetchall()
+        return [dict(row) for row in rows]
+
+    def _load_recent_past_runs(self, horse_ids: list[str], target_date: str) -> dict[str, list[dict[str, Any]]]:
+        if not horse_ids:
+            return {}
+
+        result: dict[str, list[dict[str, Any]]] = {}
+        with sqlite_connection(self._db_path) as connection:
+            for horse_id in horse_ids:
+                rows = connection.execute(
+                    """
+                    SELECT
+                      s.horse_id,
+                      r.date AS race_date,
+                      r.course_name,
+                      r.surface,
+                      r.distance,
+                      r.track_condition,
+                      r.class_name,
+                      rr.finish_position,
+                      rr.margin,
+                      s.time_index_score
+                    FROM result_time_index_scores s
+                    INNER JOIN races r
+                      ON r.race_id = s.race_id
+                    LEFT JOIN results rr
+                      ON rr.race_id = s.race_id
+                     AND rr.horse_id = s.horse_id
+                    WHERE s.horse_id = ?
+                      AND r.date < ?
+                      AND s.time_index_score IS NOT NULL
+                      AND s.feature_version = (
+                        SELECT t.feature_version
+                          FROM result_time_index_scores t
+                         WHERE t.race_id = s.race_id
+                           AND t.horse_id = s.horse_id
+                         ORDER BY t.computed_at DESC
+                         LIMIT 1
+                      )
+                    ORDER BY r.date DESC, s.race_id DESC
+                    LIMIT 5
+                    """,
+                    [horse_id, target_date],
+                ).fetchall()
+
+                result[horse_id] = [
+                    {
+                        "date": _short_date(row["race_date"]),
+                        "rating": _short_class_name(row["class_name"]),
+                        "venue": format_course_name(row["course_name"]),
+                        "surface": format_surface(row["surface"]),
+                        "distance": row["distance"],
+                        "condition": format_track_condition(row["track_condition"]),
+                        "place": _place_label(row["finish_position"]),
+                        "margin": _margin_label(row["margin"]),
+                        "score": _round_or_none(row["time_index_score"]),
+                    }
+                    for row in rows
+                ]
+        return result
 
     def _build_mark_payload(self, row: dict[str, Any]) -> dict[str, Any]:
         return {
@@ -587,7 +699,8 @@ def _fallback_combination_bets(marked: list[dict[str, Any]]) -> list[dict[str, A
 
 
 def _entry_data_payload(row: dict[str, Any]) -> dict[str, Any]:
-    breakdown = _build_score_breakdown(row["metadata"])
+    metadata = row.get("metadata") if isinstance(row.get("metadata"), dict) else {}
+    breakdown = _build_score_breakdown(metadata)
     by_agent = {item["agent_id"]: item for item in breakdown}
     condition = by_agent.get("condition_agent_v0") or {}
     pedigree = by_agent.get("pedigree_agent_v0") or {}
@@ -598,20 +711,21 @@ def _entry_data_payload(row: dict[str, Any]) -> dict[str, Any]:
     ]
     suitability = round(sum(suitability_values) / len(suitability_values)) if suitability_values else None
     return {
-        "waku": row["frame_no"],
-        "num": row["horse_number"] or 0,
-        "symbol": row["mark"] or "",
-        "name": row["horse_name"],
-        "jockey": row["jockey_name"] or "",
-        "weight": "" if row["carried_weight"] is None else _format_number(row["carried_weight"]),
-        "odds": "" if row["win_odds"] is None else _format_number(row["win_odds"]),
-        "score": _round_or_none(row["score"]),
+        "waku": row.get("frame_no"),
+        "num": row.get("horse_number") or 0,
+        "symbol": row.get("mark") or "",
+        "name": row.get("horse_name") or "",
+        "jockey": row.get("jockey_name") or "",
+        "weight": "" if row.get("carried_weight") is None else _format_number(row.get("carried_weight")),
+        "odds": "" if row.get("win_odds") is None else _format_number(row.get("win_odds")),
+        "score": _round_or_none(row.get("score")),
         "speed": _round_or_none((by_agent.get("index_agent_v0") or {}).get("score")),
         "stamina": None,
         "spurt": _round_or_none((by_agent.get("pace_agent_v0") or {}).get("score")),
         "suitability": suitability,
         "jockey_compat": None,
         "score_breakdown": breakdown,
+        "past_performances": row.get("past_performances") or [],
     }
 
 
@@ -906,6 +1020,47 @@ def _format_number(value: Any) -> str:
     if parsed.is_integer():
         return str(int(parsed))
     return f"{parsed:.1f}"
+
+
+def _short_date(value: Any) -> str:
+    text = str(value or "").strip()
+    if not text:
+        return ""
+    parts = text[:10].replace("/", "-").split("-")
+    if len(parts) >= 3:
+        month = _to_int(parts[1])
+        day = _to_int(parts[2])
+        if month and day:
+            return f"{month}/{day}"
+    return text[:10]
+
+
+def _short_class_name(value: Any) -> str:
+    text = str(value or "").strip()
+    if not text:
+        return ""
+    upper = text.upper()
+    for label in ("G1", "G2", "G3"):
+        if label in upper:
+            return label
+    if "OPEN" in upper or "OP" in upper:
+        return "OP"
+    if "L" == upper or "LISTED" in upper:
+        return "L"
+    return text[:4]
+
+
+def _place_label(value: Any) -> str:
+    place = _to_int(value)
+    return "" if place is None or place <= 0 else f"{place}着"
+
+
+def _margin_label(value: Any) -> str:
+    margin = _to_float(value)
+    if margin is None:
+        return ""
+    sign = "+" if margin >= 0 else ""
+    return f"{sign}{margin:.1f}"
 
 
 def _parse_json(value: Any) -> dict[str, Any]:

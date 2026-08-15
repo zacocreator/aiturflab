@@ -425,6 +425,130 @@
   "pass_reason": "",
   "entries_data": [
     {
+      "waku": 1,
+      "num": 1,
+      "symbol": "",
+      "name": "プリュスエクラ",
+      "jockey": "団野大成",
+      "weight": "550",
+      "odds": "",
+      "score": null,
+      "speed": null,
+      "stamina": null,
+      "spurt": null,
+      "suitability": null,
+      "jockey_compat": null,
+      "score_breakdown": [],
+      "past_performances": [
+        {
+          "date": "7/5",
+          "rating": "未勝利",
+          "venue": "函館",
+          "surface": "芝",
+          "distance": 1200,
+          "condition": "良",
+          "place": "8着",
+          "margin": "+0.5",
+          "score": 70
+        },
+        {
+          "date": "6/6",
+          "rating": "未勝利",
+          "venue": "阪神",
+          "surface": "芝",
+          "distance": 1200,
+          "condition": "良",
+          "place": "6着",
+          "margin": "+0.5",
+          "score": 72
+        },
+        {
+          "date": "5/9",
+          "rating": "未勝利",
+          "venue": "京都",
+          "surface": "芝",
+          "distance": 1400,
+          "condition": "良",
+          "place": "4着",
+          "margin": "+0.4",
+          "score": 74
+        },
+        {
+          "date": "3/15",
+          "rating": "未勝利",
+          "venue": "阪神",
+          "surface": "ダート",
+          "distance": 1400,
+          "condition": "不明",
+          "place": "14着",
+          "margin": "+2.6",
+          "score": 49
+        },
+        {
+          "date": "2/7",
+          "rating": "未勝利",
+          "venue": "京都",
+          "surface": "芝",
+          "distance": 1600,
+          "condition": "良",
+          "place": "11着",
+          "margin": "+0.7",
+          "score": 64
+        }
+      ]
+    },
+    {
+      "waku": 1,
+      "num": 2,
+      "symbol": "",
+      "name": "ローズラフィネ",
+      "jockey": "西塚洸二",
+      "weight": "550",
+      "odds": "",
+      "score": null,
+      "speed": null,
+      "stamina": null,
+      "spurt": null,
+      "suitability": null,
+      "jockey_compat": null,
+      "score_breakdown": [],
+      "past_performances": [
+        {
+          "date": "6/21",
+          "rating": "未勝利",
+          "venue": "阪神",
+          "surface": "芝",
+          "distance": 1600,
+          "condition": "稍重",
+          "place": "10着",
+          "margin": "+1.1",
+          "score": 68
+        },
+        {
+          "date": "1/17",
+          "rating": "未勝利",
+          "venue": "京都",
+          "surface": "芝",
+          "distance": 2000,
+          "condition": "良",
+          "place": "9着",
+          "margin": "+0.6",
+          "score": 68
+        },
+        {
+          "date": "12/27",
+          "rating": "新馬",
+          "venue": "阪神",
+          "surface": "芝",
+          "distance": 2000,
+          "condition": "良",
+          "place": "2着",
+          "margin": "+0.3",
+          "score": 74
+        }
+      ]
+    },
+    {
       "waku": 2,
       "num": 3,
       "symbol": "△",
@@ -473,6 +597,227 @@
           "score": null,
           "rank": null,
           "confidence": 0.0
+        }
+      ],
+      "past_performances": [
+        {
+          "date": "6/6",
+          "rating": "未勝利",
+          "venue": "阪神",
+          "surface": "芝",
+          "distance": 1600,
+          "condition": "良",
+          "place": "4着",
+          "margin": "+0.2",
+          "score": 84
+        },
+        {
+          "date": "5/31",
+          "rating": "未勝利",
+          "venue": "京都",
+          "surface": "芝",
+          "distance": 1600,
+          "condition": "良",
+          "place": "2着",
+          "margin": "+0.1",
+          "score": 78
+        },
+        {
+          "date": "5/3",
+          "rating": "未勝利",
+          "venue": "新潟",
+          "surface": "芝",
+          "distance": 1800,
+          "condition": "良",
+          "place": "10着",
+          "margin": "+0.4",
+          "score": 56
+        },
+        {
+          "date": "4/4",
+          "rating": "未勝利",
+          "venue": "阪神",
+          "surface": "芝",
+          "distance": 1400,
+          "condition": "良",
+          "place": "4着",
+          "margin": "+0.3",
+          "score": 74
+        },
+        {
+          "date": "1/24",
+          "rating": "未勝利",
+          "venue": "京都",
+          "surface": "芝",
+          "distance": 1400,
+          "condition": "良",
+          "place": "6着",
+          "margin": "+0.7",
+          "score": 70
+        }
+      ]
+    },
+    {
+      "waku": 2,
+      "num": 4,
+      "symbol": "",
+      "name": "カステッロトゥーレ",
+      "jockey": "長岡禎仁",
+      "weight": "550",
+      "odds": "",
+      "score": null,
+      "speed": null,
+      "stamina": null,
+      "spurt": null,
+      "suitability": null,
+      "jockey_compat": null,
+      "score_breakdown": [],
+      "past_performances": [
+        {
+          "date": "6/13",
+          "rating": "未勝利",
+          "venue": "阪神",
+          "surface": "芝",
+          "distance": 1600,
+          "condition": "良",
+          "place": "7着",
+          "margin": "+0.7",
+          "score": 72
+        },
+        {
+          "date": "5/17",
+          "rating": "未勝利",
+          "venue": "京都",
+          "surface": "芝",
+          "distance": 1600,
+          "condition": "良",
+          "place": "3着",
+          "margin": "+0.2",
+          "score": 79
+        },
+        {
+          "date": "3/14",
+          "rating": "未勝利",
+          "venue": "阪神",
+          "surface": "芝",
+          "distance": 1400,
+          "condition": "良",
+          "place": "9着",
+          "margin": "+0.8",
+          "score": 74
+        },
+        {
+          "date": "12/28",
+          "rating": "新馬",
+          "venue": "阪神",
+          "surface": "芝",
+          "distance": 1600,
+          "condition": "良",
+          "place": "4着",
+          "margin": "+0.2",
+          "score": 73
+        }
+      ]
+    },
+    {
+      "waku": 3,
+      "num": 5,
+      "symbol": "",
+      "name": "ウォータールスール",
+      "jockey": "富田暁",
+      "weight": "570",
+      "odds": "",
+      "score": null,
+      "speed": null,
+      "stamina": null,
+      "spurt": null,
+      "suitability": null,
+      "jockey_compat": null,
+      "score_breakdown": [],
+      "past_performances": [
+        {
+          "date": "1/24",
+          "rating": "新馬",
+          "venue": "小倉",
+          "surface": "芝",
+          "distance": 2000,
+          "condition": "良",
+          "place": "11着",
+          "margin": "+1.4",
+          "score": 72
+        }
+      ]
+    },
+    {
+      "waku": 3,
+      "num": 6,
+      "symbol": "",
+      "name": "ジーティーウタマロ",
+      "jockey": "田口貫太",
+      "weight": "570",
+      "odds": "",
+      "score": null,
+      "speed": null,
+      "stamina": null,
+      "spurt": null,
+      "suitability": null,
+      "jockey_compat": null,
+      "score_breakdown": [],
+      "past_performances": [
+        {
+          "date": "6/13",
+          "rating": "未勝利",
+          "venue": "阪神",
+          "surface": "芝",
+          "distance": 1800,
+          "condition": "良",
+          "place": "13着",
+          "margin": "+2.4",
+          "score": 58
+        },
+        {
+          "date": "5/3",
+          "rating": "未勝利",
+          "venue": "京都",
+          "surface": "芝",
+          "distance": 1800,
+          "condition": "良",
+          "place": "10着",
+          "margin": "+1.4",
+          "score": 67
+        },
+        {
+          "date": "4/18",
+          "rating": "未勝利",
+          "venue": "阪神",
+          "surface": "芝",
+          "distance": 1800,
+          "condition": "良",
+          "place": "2着",
+          "margin": "+0.2",
+          "score": 80
+        },
+        {
+          "date": "1/18",
+          "rating": "未勝利",
+          "venue": "京都",
+          "surface": "芝",
+          "distance": 1600,
+          "condition": "良",
+          "place": "11着",
+          "margin": "+1.0",
+          "score": 68
+        },
+        {
+          "date": "11/2",
+          "rating": "新馬",
+          "venue": "京都",
+          "surface": "芝",
+          "distance": 1600,
+          "condition": "良",
+          "place": "8着",
+          "margin": "+1.1",
+          "score": 62
         }
       ]
     },
@@ -526,6 +871,136 @@
           "rank": null,
           "confidence": 0.0
         }
+      ],
+      "past_performances": [
+        {
+          "date": "7/4",
+          "rating": "未勝利",
+          "venue": "小倉",
+          "surface": "芝",
+          "distance": 1800,
+          "condition": "重",
+          "place": "3着",
+          "margin": "+0.5",
+          "score": 84
+        },
+        {
+          "date": "6/13",
+          "rating": "未勝利",
+          "venue": "阪神",
+          "surface": "芝",
+          "distance": 1600,
+          "condition": "良",
+          "place": "5着",
+          "margin": "+0.4",
+          "score": 76
+        },
+        {
+          "date": "1/12",
+          "rating": "未勝利",
+          "venue": "京都",
+          "surface": "芝",
+          "distance": 1400,
+          "condition": "良",
+          "place": "4着",
+          "margin": "+0.4",
+          "score": 70
+        },
+        {
+          "date": "12/28",
+          "rating": "未勝利",
+          "venue": "阪神",
+          "surface": "芝",
+          "distance": 1400,
+          "condition": "良",
+          "place": "2着",
+          "margin": "+0.0",
+          "score": 78
+        },
+        {
+          "date": "12/14",
+          "rating": "新馬",
+          "venue": "阪神",
+          "surface": "芝",
+          "distance": 1400,
+          "condition": "稍重",
+          "place": "2着",
+          "margin": "+0.4",
+          "score": 79
+        }
+      ]
+    },
+    {
+      "waku": 4,
+      "num": 8,
+      "symbol": "",
+      "name": "ヴェネラブル",
+      "jockey": "角田大和",
+      "weight": "550",
+      "odds": "",
+      "score": null,
+      "speed": null,
+      "stamina": null,
+      "spurt": null,
+      "suitability": null,
+      "jockey_compat": null,
+      "score_breakdown": [],
+      "past_performances": [
+        {
+          "date": "7/11",
+          "rating": "未勝利",
+          "venue": "小倉",
+          "surface": "芝",
+          "distance": 1200,
+          "condition": "良",
+          "place": "8着",
+          "margin": "+0.7",
+          "score": 70
+        },
+        {
+          "date": "6/28",
+          "rating": "未勝利",
+          "venue": "小倉",
+          "surface": "芝",
+          "distance": 1200,
+          "condition": "良",
+          "place": "8着",
+          "margin": "+0.7",
+          "score": 65
+        },
+        {
+          "date": "5/16",
+          "rating": "未勝利",
+          "venue": "京都",
+          "surface": "芝",
+          "distance": 1400,
+          "condition": "良",
+          "place": "10着",
+          "margin": "+0.9",
+          "score": 69
+        },
+        {
+          "date": "3/1",
+          "rating": "未勝利",
+          "venue": "小倉",
+          "surface": "芝",
+          "distance": 2000,
+          "condition": "良",
+          "place": "16着",
+          "margin": "+2.2",
+          "score": 39
+        },
+        {
+          "date": "12/28",
+          "rating": "新馬",
+          "venue": "阪神",
+          "surface": "芝",
+          "distance": 1600,
+          "condition": "良",
+          "place": "12着",
+          "margin": "+0.7",
+          "score": 70
+        }
       ]
     },
     {
@@ -577,6 +1052,63 @@
           "score": null,
           "rank": null,
           "confidence": 0.0
+        }
+      ],
+      "past_performances": [
+        {
+          "date": "7/18",
+          "rating": "未勝利",
+          "venue": "小倉",
+          "surface": "芝",
+          "distance": 1800,
+          "condition": "良",
+          "place": "3着",
+          "margin": "+0.7",
+          "score": 70
+        },
+        {
+          "date": "6/21",
+          "rating": "未勝利",
+          "venue": "阪神",
+          "surface": "芝",
+          "distance": 1400,
+          "condition": "稍重",
+          "place": "4着",
+          "margin": "+0.5",
+          "score": 80
+        },
+        {
+          "date": "6/6",
+          "rating": "未勝利",
+          "venue": "阪神",
+          "surface": "芝",
+          "distance": 1600,
+          "condition": "良",
+          "place": "5着",
+          "margin": "+0.3",
+          "score": 78
+        },
+        {
+          "date": "5/16",
+          "rating": "未勝利",
+          "venue": "新潟",
+          "surface": "芝",
+          "distance": 1600,
+          "condition": "良",
+          "place": "6着",
+          "margin": "+0.3",
+          "score": 68
+        },
+        {
+          "date": "2/21",
+          "rating": "未勝利",
+          "venue": "東京",
+          "surface": "ダート",
+          "distance": 1600,
+          "condition": "不明",
+          "place": "13着",
+          "margin": "+3.2",
+          "score": 48
         }
       ]
     },
@@ -630,6 +1162,63 @@
           "rank": null,
           "confidence": 0.0
         }
+      ],
+      "past_performances": [
+        {
+          "date": "7/12",
+          "rating": "未勝利",
+          "venue": "小倉",
+          "surface": "芝",
+          "distance": 1800,
+          "condition": "良",
+          "place": "3着",
+          "margin": "+0.5",
+          "score": 73
+        },
+        {
+          "date": "6/28",
+          "rating": "未勝利",
+          "venue": "小倉",
+          "surface": "芝",
+          "distance": 1800,
+          "condition": "良",
+          "place": "2着",
+          "margin": "+0.2",
+          "score": 77
+        },
+        {
+          "date": "6/13",
+          "rating": "未勝利",
+          "venue": "阪神",
+          "surface": "芝",
+          "distance": 1600,
+          "condition": "良",
+          "place": "4着",
+          "margin": "+0.3",
+          "score": 71
+        },
+        {
+          "date": "5/24",
+          "rating": "未勝利",
+          "venue": "京都",
+          "surface": "芝",
+          "distance": 1600,
+          "condition": "良",
+          "place": "3着",
+          "margin": "+0.4",
+          "score": 78
+        },
+        {
+          "date": "5/10",
+          "rating": "未勝利",
+          "venue": "京都",
+          "surface": "芝",
+          "distance": 1600,
+          "condition": "良",
+          "place": "3着",
+          "margin": "+0.1",
+          "score": 79
+        }
       ]
     },
     {
@@ -681,6 +1270,41 @@
           "score": null,
           "rank": null,
           "confidence": 0.0
+        }
+      ],
+      "past_performances": [
+        {
+          "date": "6/27",
+          "rating": "未勝利",
+          "venue": "小倉",
+          "surface": "芝",
+          "distance": 1800,
+          "condition": "重",
+          "place": "11着",
+          "margin": "+1.6",
+          "score": 76
+        },
+        {
+          "date": "4/19",
+          "rating": "未勝利",
+          "venue": "福島",
+          "surface": "ダート",
+          "distance": 1700,
+          "condition": "不明",
+          "place": "14着",
+          "margin": "+5.0",
+          "score": 44
+        },
+        {
+          "date": "11/29",
+          "rating": "新馬",
+          "venue": "京都",
+          "surface": "芝",
+          "distance": 1600,
+          "condition": "良",
+          "place": "10着",
+          "margin": "+0.9",
+          "score": 71
         }
       ]
     },
@@ -734,6 +1358,63 @@
           "rank": null,
           "confidence": 0.0
         }
+      ],
+      "past_performances": [
+        {
+          "date": "6/20",
+          "rating": "未勝利",
+          "venue": "阪神",
+          "surface": "ダート",
+          "distance": 1800,
+          "condition": "不明",
+          "place": "10着",
+          "margin": "+2.6",
+          "score": 56
+        },
+        {
+          "date": "5/3",
+          "rating": "未勝利",
+          "venue": "京都",
+          "surface": "芝",
+          "distance": 1800,
+          "condition": "良",
+          "place": "6着",
+          "margin": "+0.5",
+          "score": 78
+        },
+        {
+          "date": "4/4",
+          "rating": "未勝利",
+          "venue": "阪神",
+          "surface": "芝",
+          "distance": 1800,
+          "condition": "良",
+          "place": "7着",
+          "margin": "+1.0",
+          "score": 62
+        },
+        {
+          "date": "1/18",
+          "rating": "未勝利",
+          "venue": "京都",
+          "surface": "芝",
+          "distance": 1600,
+          "condition": "良",
+          "place": "17着",
+          "margin": "+1.7",
+          "score": 60
+        },
+        {
+          "date": "12/28",
+          "rating": "新馬",
+          "venue": "阪神",
+          "surface": "芝",
+          "distance": 1600,
+          "condition": "良",
+          "place": "7着",
+          "margin": "+0.4",
+          "score": 77
+        }
       ]
     },
     {
@@ -785,6 +1466,238 @@
           "score": null,
           "rank": null,
           "confidence": 0.0
+        }
+      ],
+      "past_performances": [
+        {
+          "date": "6/7",
+          "rating": "未勝利",
+          "venue": "阪神",
+          "surface": "ダート",
+          "distance": 1400,
+          "condition": "不明",
+          "place": "3着",
+          "margin": "+0.4",
+          "score": 74
+        },
+        {
+          "date": "5/10",
+          "rating": "未勝利",
+          "venue": "京都",
+          "surface": "芝",
+          "distance": 1600,
+          "condition": "良",
+          "place": "4着",
+          "margin": "+0.3",
+          "score": 77
+        },
+        {
+          "date": "3/22",
+          "rating": "未勝利",
+          "venue": "中京",
+          "surface": "芝",
+          "distance": 1600,
+          "condition": "良",
+          "place": "2着",
+          "margin": "+0.1",
+          "score": 79
+        },
+        {
+          "date": "2/28",
+          "rating": "未勝利",
+          "venue": "阪神",
+          "surface": "芝",
+          "distance": 1800,
+          "condition": "良",
+          "place": "3着",
+          "margin": "+0.6",
+          "score": 76
+        },
+        {
+          "date": "11/16",
+          "rating": "未勝利",
+          "venue": "東京",
+          "surface": "芝",
+          "distance": 1800,
+          "condition": "良",
+          "place": "2着",
+          "margin": "+0.1",
+          "score": 81
+        }
+      ]
+    },
+    {
+      "waku": 7,
+      "num": 14,
+      "symbol": "",
+      "name": "エングルマン",
+      "jockey": "川端海翼",
+      "weight": "520",
+      "odds": "",
+      "score": null,
+      "speed": null,
+      "stamina": null,
+      "spurt": null,
+      "suitability": null,
+      "jockey_compat": null,
+      "score_breakdown": [],
+      "past_performances": [
+        {
+          "date": "6/28",
+          "rating": "未勝利",
+          "venue": "小倉",
+          "surface": "芝",
+          "distance": 1800,
+          "condition": "良",
+          "place": "11着",
+          "margin": "+1.8",
+          "score": 64
+        },
+        {
+          "date": "5/16",
+          "rating": "未勝利",
+          "venue": "新潟",
+          "surface": "芝",
+          "distance": 1800,
+          "condition": "良",
+          "place": "7着",
+          "margin": "+1.2",
+          "score": 60
+        }
+      ]
+    },
+    {
+      "waku": 8,
+      "num": 15,
+      "symbol": "",
+      "name": "ルージュソムニウム",
+      "jockey": "松若風馬",
+      "weight": "550",
+      "odds": "",
+      "score": null,
+      "speed": null,
+      "stamina": null,
+      "spurt": null,
+      "suitability": null,
+      "jockey_compat": null,
+      "score_breakdown": [],
+      "past_performances": [
+        {
+          "date": "5/24",
+          "rating": "未勝利",
+          "venue": "京都",
+          "surface": "芝",
+          "distance": 1600,
+          "condition": "良",
+          "place": "8着",
+          "margin": "+0.9",
+          "score": 73
+        },
+        {
+          "date": "4/25",
+          "rating": "未勝利",
+          "venue": "京都",
+          "surface": "芝",
+          "distance": 1800,
+          "condition": "良",
+          "place": "11着",
+          "margin": "+1.1",
+          "score": 73
+        },
+        {
+          "date": "3/28",
+          "rating": "未勝利",
+          "venue": "阪神",
+          "surface": "芝",
+          "distance": 1600,
+          "condition": "良",
+          "place": "5着",
+          "margin": "+0.5",
+          "score": 73
+        },
+        {
+          "date": "11/15",
+          "rating": "新馬",
+          "venue": "京都",
+          "surface": "芝",
+          "distance": 1600,
+          "condition": "良",
+          "place": "13着",
+          "margin": "+1.7",
+          "score": 60
+        }
+      ]
+    },
+    {
+      "waku": 8,
+      "num": 16,
+      "symbol": "",
+      "name": "ビシェノ",
+      "jockey": "西村淳也",
+      "weight": "550",
+      "odds": "",
+      "score": null,
+      "speed": null,
+      "stamina": null,
+      "spurt": null,
+      "suitability": null,
+      "jockey_compat": null,
+      "score_breakdown": [],
+      "past_performances": [
+        {
+          "date": "7/11",
+          "rating": "未勝利",
+          "venue": "小倉",
+          "surface": "芝",
+          "distance": 2000,
+          "condition": "良",
+          "place": "4着",
+          "margin": "+0.3",
+          "score": 69
+        },
+        {
+          "date": "5/31",
+          "rating": "未勝利",
+          "venue": "京都",
+          "surface": "芝",
+          "distance": 1600,
+          "condition": "良",
+          "place": "9着",
+          "margin": "+0.5",
+          "score": 74
+        },
+        {
+          "date": "5/9",
+          "rating": "未勝利",
+          "venue": "京都",
+          "surface": "芝",
+          "distance": 2000,
+          "condition": "良",
+          "place": "5着",
+          "margin": "+0.4",
+          "score": 72
+        },
+        {
+          "date": "3/15",
+          "rating": "未勝利",
+          "venue": "阪神",
+          "surface": "芝",
+          "distance": 2000,
+          "condition": "良",
+          "place": "6着",
+          "margin": "+0.5",
+          "score": 70
+        },
+        {
+          "date": "12/27",
+          "rating": "新馬",
+          "venue": "中山",
+          "surface": "芝",
+          "distance": 1600,
+          "condition": "良",
+          "place": "8着",
+          "margin": "+0.6",
+          "score": 76
         }
       ]
     }

@@ -624,7 +624,7 @@ function aikl_race_pick_entries(int $post_id): array {
 				);
 			}
 
-			if (count(array_filter($scores)) < 5) {
+			if (! array_filter($scores)) {
 				$base   = aikl_race_confidence_to_percent($confidence, $index);
 				$scores = array(
 					$base,
@@ -686,6 +686,161 @@ function aikl_race_pick_entries(int $post_id): array {
 	}
 
 	return $entries;
+}
+
+function aikl_race_entry_table_entries(int $post_id): array {
+	$json    = aikl_get_json_meta($post_id, 'race_entries_json');
+	$entries = array();
+
+	if ($json) {
+		foreach ($json as $index => $row) {
+			if (! is_array($row)) {
+				continue;
+			}
+
+			$scores = is_array($row['scores'] ?? null) ? $row['scores'] : array();
+			$breakdown_scores = aikl_race_entry_score_breakdown_map($row['score_breakdown'] ?? array());
+			$past   = $row['past_performances'] ?? $row['past_runs'] ?? array();
+
+			$entries[] = array(
+				'mark'          => aikl_array_first_string($row, array('mark', 'symbol', 'prediction_mark', 'ai_mark'), '−'),
+				'frame_number'  => aikl_array_first_string($row, array('frame_number', 'frame_no', 'bracket_number', 'waku')),
+				'horse_number'  => aikl_array_first_string($row, array('horse_number', 'horse_no', 'number', 'num', 'umaban')),
+				'horse_name'    => aikl_array_first_string($row, array('horse_name', 'name')),
+				'jockey_name'   => aikl_array_first_string($row, array('jockey_name', 'jockey')),
+				'scores'        => array(
+					'total'     => aikl_array_first_int($scores, array('total', 'overall'), aikl_array_first_int($row, array('total_score', 'score'), 0)),
+					'index'     => aikl_array_first_int($scores, array('index', 'time_index'), aikl_array_first_int($breakdown_scores, array('index'), aikl_array_first_int($row, array('index_score', 'speed'), 0))),
+					'bloodline' => aikl_array_first_int($scores, array('bloodline', 'pedigree', 'axis'), aikl_array_first_int($breakdown_scores, array('bloodline'), aikl_array_first_int($row, array('bloodline_score', 'pedigree_score', 'suitability'), 0))),
+					'pace'      => aikl_array_first_int($scores, array('pace'), aikl_array_first_int($breakdown_scores, array('pace'), aikl_array_first_int($row, array('pace_score', 'spurt'), 0))),
+					'training'  => aikl_array_first_int($scores, array('training', 'workout', 'value'), aikl_array_first_int($breakdown_scores, array('training'), aikl_array_first_int($row, array('training_score', 'workout_score'), 0))),
+				),
+				'past_runs'     => aikl_normalize_race_entry_past_runs(is_array($past) ? $past : array()),
+				'sort'          => aikl_array_first_int($row, array('sort'), $index + 1),
+			);
+		}
+
+		usort(
+			$entries,
+			static function (array $a, array $b): int {
+				$a_number = (int) ($a['horse_number'] ?: 999);
+				$b_number = (int) ($b['horse_number'] ?: 999);
+
+				return ($a_number <=> $b_number) ?: ((int) $a['sort'] <=> (int) $b['sort']);
+			}
+		);
+
+		return $entries;
+	}
+
+	foreach (aikl_race_pick_entries($post_id) as $index => $pick) {
+		$horse_number = '';
+		$horse_name   = trim((string) ($pick['horse'] ?? ''));
+
+		if (preg_match('/^(\d+)\s*(.+)$/u', $horse_name, $matches)) {
+			$horse_number = $matches[1];
+			$horse_name   = trim($matches[2]);
+		}
+
+		$pick_scores = array_values($pick['scores'] ?? array());
+		$entries[]   = array(
+			'mark'          => (string) ($pick['mark'] ?? '−'),
+			'frame_number'  => '',
+			'horse_number'  => $horse_number,
+			'horse_name'    => $horse_name,
+			'jockey_name'   => '',
+			'scores'        => array(
+				'total'     => (int) ($pick_scores[0] ?? $pick['percent'] ?? 0),
+				'index'     => (int) ($pick_scores[1] ?? 0),
+				'bloodline' => (int) ($pick_scores[2] ?? 0),
+				'pace'      => (int) ($pick_scores[3] ?? 0),
+				'training'  => (int) ($pick_scores[4] ?? 0),
+			),
+			'past_runs'     => array(),
+			'sort'          => $index + 1,
+		);
+	}
+
+	return $entries;
+}
+
+function aikl_normalize_race_entry_past_runs(array $rows): array {
+	$runs = array();
+
+	foreach (array_slice($rows, 0, 5) as $row) {
+		if (! is_array($row)) {
+			continue;
+		}
+
+		$surface  = aikl_array_first_string($row, array('surface', 'track_type'));
+		$distance = aikl_array_first_string($row, array('distance'));
+		$condition = aikl_array_first_string($row, array('condition', 'track_condition', 'going'));
+		$detail   = trim($surface . $distance . ' ' . $condition);
+
+		$runs[] = array(
+			'date'      => aikl_array_first_string($row, array('date', 'race_date')),
+			'rating'    => aikl_array_first_string($row, array('rating', 'grade', 'class')),
+			'venue'     => aikl_array_first_string($row, array('venue', 'course')),
+			'detail'    => '' !== $detail ? $detail : aikl_array_first_string($row, array('detail', 'condition_text')),
+			'place'     => aikl_array_first_string($row, array('place', 'finish', 'finish_position')),
+			'margin'    => str_replace('秒', '', aikl_array_first_string($row, array('margin', 'difference', 'time_diff'))),
+			'score'     => aikl_array_first_string($row, array('score', 'index', 'time_index_score')),
+		);
+	}
+
+	return $runs;
+}
+
+function aikl_race_entry_score_breakdown_map($value): array {
+	if (! is_array($value)) {
+		return array();
+	}
+
+	$agent_key_map = array(
+		'index_agent_v0'     => 'index',
+		'pace_agent_v0'      => 'pace',
+		'pedigree_agent_v0'  => 'bloodline',
+		'condition_agent_v0' => 'bloodline',
+		'workout_agent_v0'   => 'training',
+	);
+	$result        = array();
+
+	foreach ($value as $item) {
+		if (! is_array($item)) {
+			continue;
+		}
+
+		$agent_id = (string) ($item['agent_id'] ?? '');
+		$key      = $agent_key_map[ $agent_id ] ?? '';
+
+		if ('bloodline' === $key && 'pedigree_agent_v0' === $agent_id && isset($item['score']) && is_numeric($item['score'])) {
+			$result[ $key ] = (int) round((float) $item['score']);
+		} elseif ('' !== $key && ! isset($result[ $key ]) && isset($item['score']) && is_numeric($item['score'])) {
+			$result[ $key ] = (int) round((float) $item['score']);
+		}
+	}
+
+	return $result;
+}
+
+function aikl_array_first_string(array $row, array $keys, string $default = ''): string {
+	foreach ($keys as $key) {
+		if (isset($row[ $key ]) && '' !== trim((string) $row[ $key ])) {
+			return trim((string) $row[ $key ]);
+		}
+	}
+
+	return $default;
+}
+
+function aikl_array_first_int(array $row, array $keys, int $default = 0): int {
+	foreach ($keys as $key) {
+		if (isset($row[ $key ]) && is_numeric($row[ $key ])) {
+			return (int) $row[ $key ];
+		}
+	}
+
+	return $default;
 }
 
 function aikl_race_results_entries(int $post_id): array {

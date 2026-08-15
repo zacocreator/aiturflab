@@ -45,6 +45,9 @@ function aikl_theme_setup(): void {
 add_action('after_setup_theme', 'aikl_theme_setup');
 
 function aikl_enqueue_assets(): void {
+	$theme_css_path = AIKL_THEME_DIR . '/assets/css/theme.css';
+	$theme_js_path  = AIKL_THEME_DIR . '/assets/js/theme.js';
+
 	wp_enqueue_style(
 		'aikl-fonts',
 		'https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;700;900&family=Outfit:wght@400;600;700;800;900&display=swap',
@@ -56,14 +59,14 @@ function aikl_enqueue_assets(): void {
 		'aikl-theme',
 		AIKL_THEME_URI . '/assets/css/theme.css',
 		array('aikl-fonts'),
-		AIKL_THEME_VERSION
+		file_exists($theme_css_path) ? (string) filemtime($theme_css_path) : AIKL_THEME_VERSION
 	);
 
 	wp_enqueue_script(
 		'aikl-theme',
 		AIKL_THEME_URI . '/assets/js/theme.js',
 		array(),
-		AIKL_THEME_VERSION,
+		file_exists($theme_js_path) ? (string) filemtime($theme_js_path) : AIKL_THEME_VERSION,
 		true
 	);
 }

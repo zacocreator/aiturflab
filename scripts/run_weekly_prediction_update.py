@@ -475,6 +475,53 @@ def verify_outputs(
             if len(highlight) > 260 or "最終予想印" in highlight or "1. レース基本情報" in highlight:
                 issues.append({"race_id": race_id, "issue": "bad_race_highlight", "value": highlight[:120]})
 
+    if expect_articles:
+        for race_id in race_ids:
+            path = PROJECT_ROOT / "docs" / "preview" / "structured_articles" / f"{race_id}_{agent_id}_structured_article.json"
+            if not path.exists():
+                continue
+            payload = json.loads(path.read_text(encoding="utf-8-sig"))
+            entries_data = payload.get("entries_data")
+            if not isinstance(entries_data, list) or not entries_data:
+                issues.append({"race_id": race_id, "issue": "entries_data_missing_or_empty"})
+                continue
+            field_size = payload.get("field_size")
+            if isinstance(field_size, int) and field_size > 0 and len(entries_data) != field_size:
+                issues.append(
+                    {
+                        "race_id": race_id,
+                        "issue": "entries_data_count_mismatch",
+                        "entries_data_count": len(entries_data),
+                        "field_size": field_size,
+                    }
+                )
+            for entry in entries_data:
+                if not isinstance(entry, dict):
+                    issues.append({"race_id": race_id, "issue": "entries_data_bad_row_type"})
+                    continue
+                missing_entry_keys = [
+                    key
+                    for key in ["num", "name", "score_breakdown", "past_performances"]
+                    if key not in entry
+                ]
+                if missing_entry_keys:
+                    issues.append(
+                        {
+                            "race_id": race_id,
+                            "issue": "entries_data_missing_keys",
+                            "horse_number": entry.get("num"),
+                            "missing": missing_entry_keys,
+                        }
+                    )
+                if not isinstance(entry.get("past_performances"), list):
+                    issues.append(
+                        {
+                            "race_id": race_id,
+                            "issue": "entries_data_bad_past_performances",
+                            "horse_number": entry.get("num"),
+                        }
+                    )
+
     return {
         "racecard": racecard,
         "odds": odds,

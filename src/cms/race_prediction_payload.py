@@ -116,6 +116,7 @@ def build_aikl_meta(
         "_aikl_race_review": _string(article_payload.get("review")),
         "_aikl_race_conclusion": _string(article_payload.get("summary")),
         "_aikl_race_picks_json": json.dumps(_build_picks(article_payload), ensure_ascii=False),
+        "_aikl_race_entries_json": json.dumps(_build_entries(article_payload), ensure_ascii=False),
         "_aikl_race_results_json": json.dumps(_build_results(article_payload), ensure_ascii=False),
         "_aikl_race_bets_json": json.dumps(_build_bets(article_payload), ensure_ascii=False),
     }
@@ -199,8 +200,10 @@ def validate_aikl_payload(payload: dict[str, Any]) -> list[str]:
     for key in required:
         if key not in meta or meta[key] in (None, ""):
             errors.append(f"meta.{key} is required.")
-    for key in ["_aikl_race_picks_json", "_aikl_race_results_json", "_aikl_race_bets_json"]:
+    for key in ["_aikl_race_picks_json", "_aikl_race_entries_json", "_aikl_race_results_json", "_aikl_race_bets_json"]:
         value = meta.get(key)
+        if value is None and key == "_aikl_race_entries_json":
+            continue
         if not isinstance(value, str):
             errors.append(f"meta.{key} must be a JSON string.")
             continue
@@ -267,10 +270,135 @@ def _build_pick_scores(mark: dict[str, Any]) -> dict[str, Any]:
     return {
         "total": get_score("total_score", "score", "normalized_score"),
         "index": get_score("index_score", "index", "index_agent_v0"),
+        "bloodline": get_score("bloodline_score", "bloodline", "pedigree_score", "pedigree", "pedigree_agent_v0", "condition_agent_v0"),
         "pace": get_score("pace_score", "pace", "pace_agent_v0"),
+        "training": get_score("training_score", "training", "workout_score", "workout", "workout_agent_v0"),
         "axis": get_score("axis_score", "axis"),
         "value": get_score("value_score", "value"),
     }
+
+
+def _build_entries(payload: dict[str, Any]) -> list[dict[str, Any]]:
+    rows = _first_list(payload, ["entries_data", "entries", "runners", "racecard_entries", "all_runners"])
+    if not rows:
+        return _build_entries_from_marks(payload)
+
+    mark_lookup = {
+        _entry_horse_number(row): row
+        for row in payload.get("marks", [])
+        if isinstance(row, dict) and _entry_horse_number(row)
+    }
+    result: list[dict[str, Any]] = []
+    for index, raw in enumerate(rows, start=1):
+        if not isinstance(raw, dict):
+            continue
+        horse_number = _entry_horse_number(raw)
+        mark_row = mark_lookup.get(horse_number, {})
+        scores = _build_entry_scores(raw, mark_row)
+        result.append(
+            {
+                "sort": _to_int(raw.get("sort") or raw.get("rank") or index),
+                "mark": _normalize_mark(raw.get("mark") or raw.get("symbol") or mark_row.get("mark")),
+                "frame_number": _string(raw.get("frame_number") or raw.get("frame_no") or raw.get("bracket_number") or raw.get("waku")),
+                "horse_number": horse_number,
+                "horse_name": _string(raw.get("horse_name") or raw.get("name")),
+                "jockey_name": _string(raw.get("jockey_name") or raw.get("jockey")),
+                "scores": scores,
+                "past_performances": _build_past_performances(raw),
+            }
+        )
+    return result
+
+
+def _build_entries_from_marks(payload: dict[str, Any]) -> list[dict[str, Any]]:
+    result: list[dict[str, Any]] = []
+    for index, raw in enumerate(payload.get("marks", []), start=1):
+        if not isinstance(raw, dict):
+            continue
+        result.append(
+            {
+                "sort": index,
+                "mark": _normalize_mark(raw.get("mark") or raw.get("symbol")),
+                "frame_number": _string(raw.get("frame_number") or raw.get("frame_no") or raw.get("bracket_number") or raw.get("waku")),
+                "horse_number": _entry_horse_number(raw),
+                "horse_name": _string(raw.get("horse_name") or raw.get("name")),
+                "jockey_name": _string(raw.get("jockey_name") or raw.get("jockey")),
+                "scores": _build_entry_scores(raw, {}),
+                "past_performances": _build_past_performances(raw),
+            }
+        )
+    return result
+
+
+def _build_entry_scores(row: dict[str, Any], mark_row: dict[str, Any]) -> dict[str, Any]:
+    scores = row.get("scores")
+    score_map = scores if isinstance(scores, dict) else {}
+    breakdown_score_map = _score_breakdown_map(row.get("score_breakdown"))
+    mark_scores = mark_row.get("scores")
+    mark_score_map = mark_scores if isinstance(mark_scores, dict) else {}
+    mark_breakdown_score_map = _score_breakdown_map(mark_row.get("score_breakdown"))
+    pick_scores = _build_pick_scores(mark_row) if mark_row else {}
+
+    def get_score(*keys: str) -> int | float | None:
+        for key in keys:
+            for source in [row, score_map, breakdown_score_map, mark_row, mark_score_map, mark_breakdown_score_map, pick_scores]:
+                if key in source and source[key] is not None:
+                    return _to_number_or_none(source[key])
+        return None
+
+    return {
+        "total": get_score("total", "total_score", "score", "normalized_score"),
+        "index": get_score("index", "index_score", "time_index", "time_index_score", "speed"),
+        "bloodline": get_score("bloodline", "bloodline_score", "pedigree", "pedigree_score", "axis", "axis_score", "suitability"),
+        "pace": get_score("pace", "pace_score", "spurt"),
+        "training": get_score("training", "training_score", "workout", "workout_score", "value", "value_score"),
+    }
+
+
+def _score_breakdown_map(value: Any) -> dict[str, Any]:
+    if not isinstance(value, list):
+        return {}
+    result: dict[str, Any] = {}
+    agent_key_map = {
+        "index_agent_v0": "index",
+        "pace_agent_v0": "pace",
+        "pedigree_agent_v0": "bloodline",
+        "condition_agent_v0": "bloodline",
+        "workout_agent_v0": "training",
+    }
+    for item in value:
+        if not isinstance(item, dict):
+            continue
+        score = item.get("score")
+        agent_id = _string(item.get("agent_id"))
+        mapped_key = agent_key_map.get(agent_id)
+        if mapped_key == "bloodline" and agent_id == "pedigree_agent_v0" and score is not None:
+            result[mapped_key] = score
+        elif mapped_key and score is not None and mapped_key not in result:
+            result[mapped_key] = score
+    return result
+
+
+def _build_past_performances(row: dict[str, Any]) -> list[dict[str, Any]]:
+    past_rows = _first_list(row, ["past_performances", "past_runs", "recent_runs", "form"])
+    result: list[dict[str, Any]] = []
+    for raw in past_rows[:5]:
+        if not isinstance(raw, dict):
+            continue
+        result.append(
+            {
+                "date": _string(raw.get("date") or raw.get("race_date")),
+                "rating": _string(raw.get("rating") or raw.get("grade") or raw.get("class")),
+                "venue": _string(raw.get("venue") or raw.get("course")),
+                "surface": _string(raw.get("surface") or raw.get("track_type")),
+                "distance": _distance_label(raw.get("distance")),
+                "condition": _string(raw.get("condition") or raw.get("track_condition") or raw.get("going")),
+                "place": _format_place(raw.get("place") or raw.get("finish") or raw.get("finish_position")),
+                "margin": _format_margin(raw.get("margin") or raw.get("difference") or raw.get("time_diff")),
+                "score": _string(raw.get("score") or raw.get("index") or raw.get("time_index_score")),
+            }
+        )
+    return result
 
 
 def _build_bets(payload: dict[str, Any]) -> list[dict[str, Any]]:
@@ -330,6 +458,35 @@ def _format_ticket(selections: Any) -> str:
         else:
             horse_numbers.append(_string(selection))
     return "-".join(item for item in horse_numbers if item)
+
+
+def _first_list(payload: dict[str, Any], keys: list[str]) -> list[Any]:
+    for key in keys:
+        value = payload.get(key)
+        if isinstance(value, list):
+            return value
+    return []
+
+
+def _entry_horse_number(row: dict[str, Any]) -> str:
+    return _string(row.get("horse_number") or row.get("horse_no") or row.get("number") or row.get("num"))
+
+
+def _format_place(value: Any) -> str:
+    text = _string(value).strip()
+    if not text:
+        return ""
+    if text.endswith("着"):
+        return text
+    number = _to_int(text)
+    return f"{number}着" if number > 0 else text
+
+
+def _format_margin(value: Any) -> str:
+    text = _string(value).strip()
+    if not text:
+        return ""
+    return text.replace("秒", "").strip()
 
 
 def _extract_race_pace(payload: dict[str, Any]) -> str:

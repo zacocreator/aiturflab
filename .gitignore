@@ -29,6 +29,7 @@ logs/
 # Build artifacts
 jvlink-batch/**/bin/
 jvlink-batch/**/obj/
+ui/WP/wp-content/themes/*.zip
 
 # Python cache
 __pycache__/

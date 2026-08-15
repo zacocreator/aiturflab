@@ -17,6 +17,7 @@ while (have_posts()) :
 	$confidence_summary = aikl_get_race_scalar_meta($post_id, 'race_confidence_summary', get_the_excerpt(), 'race_confidence');
 	$confidence_score   = max(0, min(100, (int) aikl_get_meta($post_id, 'race_confidence_score', '75')));
 	$picks              = aikl_race_pick_entries($post_id);
+	$entry_table_rows   = aikl_race_entry_table_entries($post_id);
 	$results            = aikl_race_results_entries($post_id);
 	$bets               = aikl_race_bet_entries($post_id);
 	$basic_items        = aikl_race_basic_info_items($post_id);
@@ -26,6 +27,7 @@ while (have_posts()) :
 	$is_finalized       = aikl_race_is_finalized($post_id);
 	$character_profile  = aikl_get_character_profile(aikl_get_prediction_character_id($post_id));
 	$score_labels       = array('総合', '指数', '血統', '展開', '調教');
+	$entry_score_labels = array('total' => '総合', 'index' => '指数', 'bloodline' => '血統', 'pace' => '展開', 'training' => '調教');
 	$hero_image         = get_the_post_thumbnail($post_id, 'large', array('class' => 'race-basic-hero__image'));
 	?>
 	<section class="race-single-hero">
@@ -94,10 +96,14 @@ while (have_posts()) :
 
 								<div class="race-pick-scores">
 									<?php foreach ($score_labels as $score_index => $score_label) : ?>
-										<?php $score_value = (int) ($pick['scores'][ $score_index ] ?? $pick['percent']); ?>
+										<?php
+										$score_value_raw = $pick['scores'][ $score_index ] ?? null;
+										$has_score_value = is_numeric($score_value_raw) && (float) $score_value_raw > 0;
+										$score_value     = $has_score_value ? (int) $score_value_raw : 0;
+										?>
 										<div class="race-score-pill race-score-pill--<?php echo esc_attr($pick['tone']); ?> race-score-pill--<?php echo esc_attr(aikl_race_score_tone($score_value)); ?>">
 											<span><?php echo esc_html($score_label); ?></span>
-											<strong><?php echo esc_html((string) $score_value); ?></strong>
+											<strong><?php echo esc_html($has_score_value ? (string) $score_value : '-'); ?></strong>
 										</div>
 									<?php endforeach; ?>
 								</div>
@@ -107,6 +113,102 @@ while (have_posts()) :
 						<div class="race-panel__empty"><?php esc_html_e('予想印は準備中です。', 'ai-keiba-lab'); ?></div>
 					<?php endif; ?>
 				</div>
+			</article>
+
+			<article class="race-entry-table-section" aria-labelledby="race-entry-table-title">
+				<div class="race-entry-table-section__head">
+					<div class="race-entry-table-section__label">
+						<span class="race-entry-table-section__bar" aria-hidden="true"></span>
+						<span>Entry Table</span>
+					</div>
+					<h2 id="race-entry-table-title">出馬表・各馬データ</h2>
+				</div>
+
+				<?php if ($entry_table_rows) : ?>
+					<div class="race-entry-table-scroll" tabindex="0" aria-label="出馬表・各馬データ">
+						<div class="race-entry-table" role="table">
+							<div class="race-entry-table__row race-entry-table__row--head" role="row">
+								<div role="columnheader">印</div>
+								<div role="columnheader">枠</div>
+								<div role="columnheader">馬番</div>
+								<div role="columnheader">馬名</div>
+								<div role="columnheader">騎手</div>
+								<?php foreach ($entry_score_labels as $entry_score_label) : ?>
+									<div role="columnheader"><?php echo esc_html($entry_score_label); ?></div>
+								<?php endforeach; ?>
+								<?php for ($past_index = 1; $past_index <= 5; $past_index++) : ?>
+									<div role="columnheader"><?php echo esc_html($past_index . '走前'); ?></div>
+								<?php endfor; ?>
+							</div>
+
+							<?php foreach ($entry_table_rows as $entry_row) : ?>
+								<div class="race-entry-table__row" role="row">
+									<div class="race-entry-table__mark" role="cell"><?php echo esc_html($entry_row['mark'] ?: '−'); ?></div>
+									<div role="cell">
+										<?php if (! empty($entry_row['frame_number'])) : ?>
+											<span class="race-entry-table__frame-number race-entry-table__frame-number--<?php echo esc_attr((string) min(8, max(1, (int) $entry_row['frame_number']))); ?>"><?php echo esc_html($entry_row['frame_number']); ?></span>
+										<?php else : ?>
+											<span class="race-entry-table__muted">−</span>
+										<?php endif; ?>
+									</div>
+									<div class="race-entry-table__horse-number" role="cell"><?php echo esc_html($entry_row['horse_number'] ?: '−'); ?></div>
+									<div class="race-entry-table__horse-name" role="cell"><?php echo esc_html($entry_row['horse_name'] ?: '−'); ?></div>
+									<div class="race-entry-table__jockey" role="cell"><?php echo esc_html($entry_row['jockey_name'] ?: '−'); ?></div>
+									<?php foreach (array_keys($entry_score_labels) as $entry_score_key) : ?>
+										<?php $entry_score = (int) ($entry_row['scores'][ $entry_score_key ] ?? 0); ?>
+										<div class="race-entry-table__score race-entry-table__score--<?php echo esc_attr(aikl_race_score_tone($entry_score)); ?>" role="cell">
+											<?php echo esc_html($entry_score > 0 ? (string) $entry_score : '−'); ?>
+										</div>
+									<?php endforeach; ?>
+									<?php for ($past_index = 0; $past_index < 5; $past_index++) : ?>
+										<?php $past_run = $entry_row['past_runs'][ $past_index ] ?? array(); ?>
+										<div class="race-entry-table-past" role="cell">
+											<?php if ($past_run) : ?>
+												<?php
+												$past_place = (string) ($past_run['place'] ?? '');
+												$past_place_number = '';
+												if (preg_match('/^(\d+)(着)?$/u', $past_place, $past_place_matches)) {
+													$past_place_number = $past_place_matches[1];
+												}
+												?>
+												<div class="race-entry-table-past__top">
+													<span><?php echo esc_html($past_run['date']); ?></span>
+													<?php if (! empty($past_run['rating'])) : ?>
+														<span class="race-entry-table-past__rating"><?php echo esc_html($past_run['rating']); ?></span>
+													<?php endif; ?>
+												</div>
+												<div class="race-entry-table-past__course">
+													<span><?php echo esc_html($past_run['venue']); ?></span>
+													<span><?php echo esc_html($past_run['detail']); ?></span>
+												</div>
+												<div class="race-entry-table-past__result">
+													<span class="race-entry-table-past__finish">
+														<?php if ('' !== $past_place_number) : ?>
+															<span class="race-entry-table-past__finish-number"><?php echo esc_html($past_place_number); ?></span><span class="race-entry-table-past__finish-unit">着</span>
+														<?php else : ?>
+															<span class="race-entry-table-past__finish-number"><?php echo esc_html($past_place); ?></span>
+														<?php endif; ?>
+													</span>
+													<span><?php echo esc_html(str_replace('秒', '', (string) $past_run['margin'])); ?></span>
+													<?php if ('' !== (string) $past_run['score']) : ?>
+														<span class="race-entry-table-past__score">
+															<span>指数</span>
+															<strong><?php echo esc_html($past_run['score']); ?></strong>
+														</span>
+													<?php endif; ?>
+												</div>
+											<?php else : ?>
+												<span class="race-entry-table__muted">−</span>
+											<?php endif; ?>
+										</div>
+									<?php endfor; ?>
+								</div>
+							<?php endforeach; ?>
+						</div>
+					</div>
+				<?php else : ?>
+					<div class="race-panel__empty">出馬表データは準備中です。</div>
+				<?php endif; ?>
 			</article>
 
 			<?php if ($is_finalized) : ?>

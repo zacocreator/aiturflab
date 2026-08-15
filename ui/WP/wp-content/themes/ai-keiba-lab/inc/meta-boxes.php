@@ -29,6 +29,7 @@ function aikl_register_race_prediction_meta(): void {
 		'race_review'               => array('type' => 'string', 'default' => ''),
 		'race_conclusion'           => array('type' => 'string', 'default' => ''),
 		'race_picks_json'           => array('type' => 'string', 'default' => '[]'),
+		'race_entries_json'         => array('type' => 'string', 'default' => '[]'),
 		'race_results_json'         => array('type' => 'string', 'default' => '[]'),
 		'race_bets_json'            => array('type' => 'string', 'default' => '[]'),
 	);
@@ -96,6 +97,7 @@ function aikl_render_race_meta_box(WP_Post $post): void {
 		'race_confidence_summary'   => '',
 		'race_confidence_score'     => '',
 		'race_picks_json'           => '[]',
+		'race_entries_json'         => '[]',
 		'race_results_json'         => '[]',
 		'race_bets_json'            => '[]',
 		'race_commentary'           => '',
@@ -185,6 +187,7 @@ function aikl_render_race_meta_box(WP_Post $post): void {
 	<p><label for="aikl_race_commentary"><?php esc_html_e('Memo / One Comment', 'ai-keiba-lab'); ?></label><br><textarea class="widefat" rows="4" id="aikl_race_commentary" name="aikl_race_commentary" placeholder="短めのひとことコメント"><?php echo esc_textarea((string) $fields['race_commentary']); ?></textarea></p>
 	<p><label for="aikl_race_review"><?php esc_html_e('Race Highlights', 'ai-keiba-lab'); ?></label><br><textarea class="widefat" rows="5" id="aikl_race_review" name="aikl_race_review" placeholder="見どころ、もしくは振り返り"><?php echo esc_textarea((string) $fields['race_review']); ?></textarea></p>
 	<p><label for="aikl_race_conclusion"><?php esc_html_e('Conclusion', 'ai-keiba-lab'); ?></label><br><textarea class="widefat" rows="5" id="aikl_race_conclusion" name="aikl_race_conclusion" placeholder="予想の結論、または結果の総括"><?php echo esc_textarea((string) $fields['race_conclusion']); ?></textarea></p>
+	<p><label for="aikl_race_entries_json"><?php esc_html_e('Race Entries JSON', 'ai-keiba-lab'); ?></label><br><textarea class="widefat" rows="12" id="aikl_race_entries_json" name="aikl_race_entries_json" placeholder='[{"waku":1,"num":1,"symbol":"◎","name":"サンプルホース","jockey":"武豊","score":82,"speed":75,"spurt":88,"suitability":68}]'><?php echo esc_textarea((string) $fields['race_entries_json']); ?></textarea></p>
 	<?php
 }
 
@@ -241,6 +244,7 @@ function aikl_save_post_meta(int $post_id): void {
 			'race_confidence_summary',
 			'race_confidence_score',
 			'race_picks_json',
+			'race_entries_json',
 			'race_results_json',
 			'race_bets_json',
 			'race_commentary',
@@ -249,6 +253,10 @@ function aikl_save_post_meta(int $post_id): void {
 		);
 
 		foreach ($race_fields as $field) {
+			if ('race_entries_json' === $field && ! isset($_POST['aikl_race_entries_json'])) {
+				continue;
+			}
+
 			$value = isset($_POST[ 'aikl_' . $field ]) ? wp_unslash($_POST[ 'aikl_' . $field ]) : '';
 
 			if ('linked_character_id' === $field) {
@@ -261,7 +269,7 @@ function aikl_save_post_meta(int $post_id): void {
 				continue;
 			}
 
-			if (in_array($field, array('race_picks_json', 'race_results_json', 'race_bets_json'), true)) {
+			if (in_array($field, array('race_picks_json', 'race_entries_json', 'race_results_json', 'race_bets_json'), true)) {
 				update_post_meta($post_id, '_aikl_' . $field, aikl_sanitize_json_meta_string((string) $value));
 				continue;
 			}
